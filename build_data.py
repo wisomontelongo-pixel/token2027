@@ -6,7 +6,7 @@ UA = {"User-Agent": "Mozilla/5.0"}
 def get(url, headers=None):
     return urllib.request.urlopen(urllib.request.Request(url, headers=headers or UA), timeout=40).read().decode("utf-8-sig")
 def api(path):
-    return json.loads(get("https://api.football-data.org/v4" + path, {"X-Auth-Token": TOKEN}))
+    return json.loads(get("https://api.football-data.org/v4" + path, {"X-Auth-Token": TOKEN.strip(), "User-Agent":"Mozilla/5.0"}))
 
 ALIAS = {"athmadrid": "atletico", "atleticomadrid": "atletico", "athbilbao": "athletic", "athleticclub": "athletic",
          "betis": "realbetis", "sociedad": "realsociedad", "vallecano": "rayovallecano", "celta": "celtavigo",
