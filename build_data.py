@@ -1,7 +1,7 @@
 """Descarga datos reales (football-data.org + football-data.co.uk) y genera data/matches.json"""
 import csv, io, json, os, re, math, difflib, unicodedata, urllib.request, datetime as dt
-print("longitud token:", len(TOKEN.strip()))
 TOKEN = os.environ.get("FOOTBALL_DATA_TOKEN", "")
+print("longitud token:", len(TOKEN.strip()))
 UA = {"User-Agent": "Mozilla/5.0"}
 
 def get(url, headers=None):
