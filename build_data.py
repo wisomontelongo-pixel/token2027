@@ -1,5 +1,6 @@
 """Descarga datos reales (football-data.org + football-data.co.uk) y genera data/matches.json"""
 import csv, io, json, os, re, math, difflib, unicodedata, urllib.request, datetime as dt
+print("longitud token:", len(TOKEN.strip()))
 TOKEN = os.environ.get("FOOTBALL_DATA_TOKEN", "")
 UA = {"User-Agent": "Mozilla/5.0"}
 
@@ -82,8 +83,6 @@ def model(lh, la):
             "xg_home": round(lh, 2), "xg_away": round(la, 2)}
 
 def main():
-        print("longitud token:" ,
-    len(TOKEN.strip()))
     today = dt.date.today(); frm, to = today - dt.timedelta(days=7), today + dt.timedelta(days=30)
     rows_by_season = [load_csv(c) for c in season_codes()]; cur = rows_by_season[0]; allrows = sum(rows_by_season, [])
     teams = {r["HomeTeam"] for r in cur} | {r["AwayTeam"] for r in cur}
