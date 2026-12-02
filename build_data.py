@@ -82,6 +82,8 @@ def model(lh, la):
             "xg_home": round(lh, 2), "xg_away": round(la, 2)}
 
 def main():
+        print("longitud token:" ,
+    len(TOKEN.strip()))
     today = dt.date.today(); frm, to = today - dt.timedelta(days=7), today + dt.timedelta(days=30)
     rows_by_season = [load_csv(c) for c in season_codes()]; cur = rows_by_season[0]; allrows = sum(rows_by_season, [])
     teams = {r["HomeTeam"] for r in cur} | {r["AwayTeam"] for r in cur}
