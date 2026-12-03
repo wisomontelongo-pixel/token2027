@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:25:19.208807Z",
+ "updated": "2026-12-03T14:05:12.168056Z",
  "matches": [
   {
    "id": 555108,
@@ -5324,7 +5324,7 @@
      "goalDifference": 3
     },
     "away": {
-     "position": 15,
+     "position": 16,
      "points": 44,
      "playedGames": 38,
      "goalDifference": -8
@@ -6993,7 +6993,7 @@
    },
    "table": {
     "home": {
-     "position": 15,
+     "position": 16,
      "points": 44,
      "playedGames": 38,
      "goalDifference": -8
