@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:06:28.581846Z",
+ "updated": "2026-12-06T12:57:38.032886Z",
  "matches": [
   {
    "id": 555101,
@@ -435,8 +435,8 @@
     "away": {
      "position": 5,
      "points": 27,
-     "playedGames": 14,
-     "goalDifference": 11
+     "playedGames": 15,
+     "goalDifference": 10
     }
    },
    "stats": {
@@ -5099,7 +5099,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 28,
@@ -5112,8 +5112,8 @@
     "crest": "https://crests.football-data.org/7.png"
    },
    "score": {
-    "home": 1,
-    "away": 2
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -5166,7 +5166,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 3,
@@ -5179,8 +5179,8 @@
     "crest": "https://crests.football-data.org/18.png"
    },
    "score": {
-    "home": 3,
-    "away": 1
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -5233,7 +5233,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 721,
@@ -5246,8 +5246,8 @@
     "crest": "https://crests.football-data.org/15.png"
    },
    "score": {
-    "home": 1,
-    "away": 3
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -5300,7 +5300,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 17,
@@ -5313,8 +5313,8 @@
     "crest": "https://crests.football-data.org/2.png"
    },
    "score": {
-    "home": 1,
-    "away": 1
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -5367,7 +5367,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 16,
@@ -5380,8 +5380,8 @@
     "crest": "https://crests.football-data.org/1.png"
    },
    "score": {
-    "home": 2,
-    "away": 0
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -6506,7 +6506,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T17:30:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 12,
    "home": {
     "id": 19,
@@ -6519,8 +6519,8 @@
     "crest": "https://crests.football-data.org/12.png"
    },
    "score": {
-    "home": 2,
-    "away": 1
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -7444,7 +7444,7 @@
    "comp_code": "DED",
    "area": "Netherlands",
    "date": "2026-12-06T11:15:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 15,
    "home": {
     "id": 673,
@@ -7457,21 +7457,21 @@
     "crest": "https://crests.football-data.org/1909.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "table": {
     "home": {
      "position": 5,
      "points": 27,
-     "playedGames": 14,
-     "goalDifference": 11
+     "playedGames": 15,
+     "goalDifference": 10
     },
     "away": {
      "position": 8,
-     "points": 19,
-     "playedGames": 14,
-     "goalDifference": -1
+     "points": 22,
+     "playedGames": 15,
+     "goalDifference": 0
     }
    },
    "stats": {
@@ -7511,7 +7511,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-06T11:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "home": {
     "id": 107,
@@ -7524,20 +7524,20 @@
     "crest": "https://crests.football-data.org/586.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
      "position": 11,
-     "points": 16,
-     "playedGames": 13,
+     "points": 17,
+     "playedGames": 14,
      "goalDifference": -7
     },
     "away": {
      "position": 13,
-     "points": 14,
-     "playedGames": 13,
+     "points": 15,
+     "playedGames": 14,
      "goalDifference": -4
     }
    },
@@ -7578,7 +7578,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-06T12:00:00Z",
-   "status": "SCHEDULED",
+   "status": "IN_PLAY",
    "matchday": 19,
    "home": {
     "id": 328,
@@ -7591,8 +7591,8 @@
     "crest": "https://crests.football-data.org/1081.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "table": {
     "home": {
@@ -13695,8 +13695,8 @@
     "home": {
      "position": 5,
      "points": 27,
-     "playedGames": 14,
-     "goalDifference": 11
+     "playedGames": 15,
+     "goalDifference": 10
     },
     "away": {
      "position": 11,
@@ -15040,8 +15040,8 @@
     },
     "away": {
      "position": 13,
-     "points": 14,
-     "playedGames": 13,
+     "points": 15,
+     "playedGames": 14,
      "goalDifference": -4
     }
    },
@@ -15978,9 +15978,9 @@
     },
     "away": {
      "position": 8,
-     "points": 19,
-     "playedGames": 14,
-     "goalDifference": -1
+     "points": 22,
+     "playedGames": 15,
+     "goalDifference": 0
     }
    },
    "stats": {
@@ -16313,8 +16313,8 @@
     },
     "away": {
      "position": 11,
-     "points": 16,
-     "playedGames": 13,
+     "points": 17,
+     "playedGames": 14,
      "goalDifference": -7
     }
    },
@@ -18994,8 +18994,8 @@
     "away": {
      "position": 5,
      "points": 27,
-     "playedGames": 14,
-     "goalDifference": 11
+     "playedGames": 15,
+     "goalDifference": 10
     }
    },
    "stats": {
@@ -19389,9 +19389,9 @@
    "table": {
     "home": {
      "position": 8,
-     "points": 19,
-     "playedGames": 14,
-     "goalDifference": -1
+     "points": 22,
+     "playedGames": 15,
+     "goalDifference": 0
     },
     "away": {
      "position": 9,
@@ -19724,8 +19724,8 @@
    "table": {
     "home": {
      "position": 13,
-     "points": 14,
-     "playedGames": 13,
+     "points": 15,
+     "playedGames": 14,
      "goalDifference": -4
     },
     "away": {
@@ -20260,8 +20260,8 @@
    "table": {
     "home": {
      "position": 11,
-     "points": 16,
-     "playedGames": 13,
+     "points": 17,
+     "playedGames": 14,
      "goalDifference": -7
     },
     "away": {
@@ -25559,8 +25559,8 @@
     },
     "away": {
      "position": 11,
-     "points": 16,
-     "playedGames": 13,
+     "points": 17,
+     "playedGames": 14,
      "goalDifference": -7
     }
    },
@@ -25754,8 +25754,8 @@
    "table": {
     "home": {
      "position": 13,
-     "points": 14,
-     "playedGames": 13,
+     "points": 15,
+     "playedGames": 14,
      "goalDifference": -4
     },
     "away": {
@@ -28367,8 +28367,8 @@
    "table": {
     "home": {
      "position": 11,
-     "points": 16,
-     "playedGames": 13,
+     "points": 17,
+     "playedGames": 14,
      "goalDifference": -7
     },
     "away": {
