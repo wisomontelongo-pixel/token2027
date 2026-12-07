@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:04:10.475568Z",
+ "updated": "2026-12-07T07:34:15.247108Z",
  "matches": [
   {
    "id": 558516,
@@ -2754,7 +2754,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 28,
@@ -2767,8 +2767,8 @@
     "crest": "https://crests.football-data.org/7.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "table": {
     "home": {
@@ -2821,7 +2821,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 3,
@@ -2834,8 +2834,8 @@
     "crest": "https://crests.football-data.org/18.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2888,7 +2888,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 721,
@@ -2901,8 +2901,8 @@
     "crest": "https://crests.football-data.org/15.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 3
    },
    "table": {
     "home": {
@@ -2955,7 +2955,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 17,
@@ -2968,8 +2968,8 @@
     "crest": "https://crests.football-data.org/2.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
@@ -3022,7 +3022,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 16,
@@ -3035,8 +3035,8 @@
     "crest": "https://crests.football-data.org/1.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    },
    "table": {
     "home": {
@@ -4161,7 +4161,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-05T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 19,
@@ -4174,8 +4174,8 @@
     "crest": "https://crests.football-data.org/12.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
@@ -5836,7 +5836,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-06T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 6,
@@ -5849,8 +5849,8 @@
     "crest": "https://crests.football-data.org/4.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "table": {
     "home": {
@@ -6238,7 +6238,7 @@
    "comp_code": "BL1",
    "area": "Germany",
    "date": "2026-12-06T16:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "home": {
     "id": 719,
@@ -6251,8 +6251,8 @@
     "crest": "https://crests.football-data.org/10.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 5,
+    "away": 2
    },
    "table": {
     "home": {
