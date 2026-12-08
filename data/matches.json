@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:15:12.399619Z",
+ "updated": "2026-12-08T19:00:40.648483Z",
  "matches": [
   {
    "id": 560668,
@@ -6707,7 +6707,7 @@
    "comp_code": "CL",
    "area": "Europe",
    "date": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "home": {
     "id": 94,
@@ -6720,8 +6720,8 @@
     "crest": "https://crests.football-data.org/10233.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
@@ -6774,7 +6774,7 @@
    "comp_code": "CL",
    "area": "Europe",
    "date": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "home": {
     "id": 5720,
@@ -6787,8 +6787,8 @@
     "crest": "https://crests.football-data.org/675.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
