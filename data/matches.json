@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:31:27.005048Z",
+ "updated": "2026-12-09T19:01:29.917710Z",
  "matches": [
   {
    "id": 564855,
@@ -7779,7 +7779,7 @@
    "comp_code": "CL",
    "area": "Europe",
    "date": "2026-12-09T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "home": {
     "id": 90,
@@ -7792,8 +7792,8 @@
     "crest": "https://crests.football-data.org/7397.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "table": {
     "home": {
@@ -7846,7 +7846,7 @@
    "comp_code": "CL",
    "area": "Europe",
    "date": "2026-12-09T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "home": {
     "id": 7509,
@@ -7859,8 +7859,8 @@
     "crest": "https://crests.football-data.org/1887.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "table": {
     "home": {
@@ -7913,7 +7913,7 @@
    "comp_code": "PD",
    "area": "Spain",
    "date": "2026-12-09T19:00:00Z",
-   "status": "TIMED",
+   "status": "CANCELLED",
    "matchday": 8,
    "home": {
     "id": 87,
