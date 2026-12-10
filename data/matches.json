@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:32:16.438033Z",
+ "updated": "2026-12-10T07:53:08.806533Z",
  "matches": [
   {
    "id": 555110,
@@ -7310,7 +7310,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-09T19:45:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 20,
    "home": {
     "id": 1081,
@@ -7323,8 +7323,8 @@
     "crest": "https://crests.football-data.org/325.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "table": {
     "home": {
@@ -7377,7 +7377,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-09T19:45:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 20,
    "home": {
     "id": 1126,
@@ -7390,8 +7390,8 @@
     "crest": "https://crests.football-data.org/70.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    },
    "table": {
     "home": {
@@ -7444,7 +7444,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-09T19:45:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 20,
    "home": {
     "id": 342,
@@ -7457,8 +7457,8 @@
     "crest": "https://crests.football-data.org/387.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 0
    },
    "table": {
     "home": {
@@ -7511,7 +7511,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-09T20:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 20,
    "home": {
     "id": 340,
@@ -7524,8 +7524,8 @@
     "crest": "https://crests.football-data.org/328.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
