@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:26:01.262161Z",
+ "updated": "2026-12-12T07:28:09.768786Z",
  "matches": [
   {
    "id": 561977,
@@ -106,12 +106,12 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "away": {
      "n": 10,
@@ -121,17 +121,17 @@
      "over25": 70,
      "form": "DWWLD"
     },
-    "form_home": "DLWWW",
+    "form_home": "LWWWW",
     "form_away": "DWWLD",
     "model": {
-     "home": 37,
-     "draw": 22,
-     "away": 40,
-     "btts": 67,
-     "over25": 67,
-     "over35": 45,
-     "xg_home": 1.69,
-     "xg_away": 1.75
+     "home": 38,
+     "draw": 23,
+     "away": 38,
+     "btts": 65,
+     "over25": 64,
+     "over35": 42,
+     "xg_home": 1.65,
+     "xg_away": 1.65
     }
    }
   },
@@ -918,24 +918,24 @@
      "form": "WDDDD"
     },
     "away": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "form_home": "WDDDD",
-    "form_away": "WDWDW",
+    "form_away": "DWDWL",
     "model": {
-     "home": 45,
+     "home": 46,
      "draw": 26,
-     "away": 29,
-     "btts": 50,
-     "over25": 46,
-     "over35": 25,
-     "xg_home": 1.43,
-     "xg_away": 1.09
+     "away": 27,
+     "btts": 49,
+     "over25": 45,
+     "over35": 24,
+     "xg_home": 1.44,
+     "xg_away": 1.04
     }
    }
   },
@@ -5064,12 +5064,12 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "away": {
      "n": 10,
@@ -5079,17 +5079,17 @@
      "over25": 70,
      "form": "LWLWL"
     },
-    "form_home": "WDWDW",
+    "form_home": "DWDWL",
     "form_away": "LWLWL",
     "model": {
-     "home": 44,
+     "home": 42,
      "draw": 29,
-     "away": 28,
+     "away": 29,
      "btts": 43,
-     "over25": 37,
-     "over35": 18,
-     "xg_home": 1.25,
-     "xg_away": 0.94
+     "over25": 36,
+     "over35": 17,
+     "xg_home": 1.2,
+     "xg_away": 0.95
     }
    }
   },
@@ -5206,24 +5206,24 @@
      "form": "DLWWL"
     },
     "away": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "form_home": "DLWWL",
-    "form_away": "DLWWW",
+    "form_away": "LWWWW",
     "model": {
-     "home": 43,
-     "draw": 21,
-     "away": 35,
-     "btts": 71,
-     "over25": 72,
-     "over35": 51,
-     "xg_home": 1.96,
-     "xg_away": 1.75
+     "home": 42,
+     "draw": 22,
+     "away": 36,
+     "btts": 69,
+     "over25": 69,
+     "over35": 48,
+     "xg_home": 1.86,
+     "xg_away": 1.71
     }
    }
   },
@@ -7074,32 +7074,32 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "away": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
-    "form_home": "DLWWW",
-    "form_away": "WDWDW",
+    "form_home": "LWWWW",
+    "form_away": "DWDWL",
     "model": {
-     "home": 30,
-     "draw": 25,
-     "away": 45,
-     "btts": 56,
-     "over25": 53,
-     "over35": 30,
-     "xg_home": 1.23,
-     "xg_away": 1.55
+     "home": 32,
+     "draw": 26,
+     "away": 42,
+     "btts": 53,
+     "over25": 48,
+     "over35": 26,
+     "xg_home": 1.2,
+     "xg_away": 1.4
     }
    }
   },
@@ -12643,24 +12643,24 @@
      "form": "LLDLD"
     },
     "away": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "form_home": "LLDLD",
-    "form_away": "DLWWW",
+    "form_away": "LWWWW",
     "model": {
-     "home": 33,
+     "home": 32,
      "draw": 24,
-     "away": 43,
-     "btts": 62,
-     "over25": 60,
-     "over35": 38,
-     "xg_home": 1.44,
-     "xg_away": 1.67
+     "away": 44,
+     "btts": 59,
+     "over25": 57,
+     "over35": 35,
+     "xg_home": 1.34,
+     "xg_away": 1.63
     }
    }
   },
@@ -13439,12 +13439,12 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "away": {
      "n": 9,
@@ -13454,17 +13454,17 @@
      "over25": 33,
      "form": "WDDLL"
     },
-    "form_home": "WDWDW",
+    "form_home": "DWDWL",
     "form_away": "WDDLL",
     "model": {
-     "home": 36,
-     "draw": 30,
-     "away": 33,
-     "btts": 41,
-     "over25": 34,
+     "home": 34,
+     "draw": 31,
+     "away": 35,
+     "btts": 40,
+     "over25": 33,
      "over35": 15,
-     "xg_home": 1.06,
-     "xg_away": 1.0
+     "xg_home": 1.01,
+     "xg_away": 1.02
     }
    }
   },
@@ -16655,12 +16655,12 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "away": {
      "n": 10,
@@ -16670,17 +16670,17 @@
      "over25": 30,
      "form": "DLWDD"
     },
-    "form_home": "DLWWW",
+    "form_home": "LWWWW",
     "form_away": "DLWDD",
     "model": {
-     "home": 40,
+     "home": 42,
      "draw": 23,
-     "away": 37,
-     "btts": 67,
-     "over25": 66,
-     "over35": 44,
-     "xg_home": 1.74,
-     "xg_away": 1.65
+     "away": 35,
+     "btts": 64,
+     "over25": 63,
+     "over35": 41,
+     "xg_home": 1.7,
+     "xg_away": 1.55
     }
    }
   },
@@ -17199,24 +17199,24 @@
      "form": "WWLWL"
     },
     "away": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "form_home": "WWLWL",
-    "form_away": "WDWDW",
+    "form_away": "DWDWL",
     "model": {
-     "home": 35,
+     "home": 36,
      "draw": 34,
-     "away": 32,
-     "btts": 33,
-     "over25": 25,
-     "over35": 10,
-     "xg_home": 0.89,
-     "xg_away": 0.83
+     "away": 30,
+     "btts": 32,
+     "over25": 24,
+     "over35": 9,
+     "xg_home": 0.91,
+     "xg_away": 0.79
     }
    }
   },
@@ -18397,12 +18397,12 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "away": {
      "n": 10,
@@ -18412,17 +18412,17 @@
      "over25": 70,
      "form": "DWWLD"
     },
-    "form_home": "WDWDW",
+    "form_home": "DWDWL",
     "form_away": "DWWLD",
     "model": {
-     "home": 43,
+     "home": 41,
      "draw": 28,
-     "away": 30,
-     "btts": 47,
-     "over25": 41,
-     "over35": 21,
-     "xg_home": 1.3,
-     "xg_away": 1.03
+     "away": 31,
+     "btts": 46,
+     "over25": 40,
+     "over35": 20,
+     "xg_home": 1.25,
+     "xg_away": 1.05
     }
    }
   },
@@ -19075,24 +19075,24 @@
      "form": "WWLDW"
     },
     "away": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
     "form_home": "WWLDW",
-    "form_away": "DLWWW",
+    "form_away": "LWWWW",
     "model": {
-     "home": 52,
-     "draw": 22,
-     "away": 26,
-     "btts": 61,
-     "over25": 61,
-     "over35": 39,
-     "xg_home": 1.89,
-     "xg_away": 1.28
+     "home": 50,
+     "draw": 23,
+     "away": 27,
+     "btts": 59,
+     "over25": 58,
+     "over35": 36,
+     "xg_home": 1.78,
+     "xg_away": 1.24
     }
    }
   },
@@ -20675,32 +20675,32 @@
    },
    "stats": {
     "home": {
-     "n": 9,
-     "gf": 1.0,
-     "ga": 0.67,
-     "btts": 33,
+     "n": 10,
+     "gf": 0.9,
+     "ga": 0.7,
+     "btts": 30,
      "over25": 0,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     "away": {
-     "n": 9,
-     "gf": 1.78,
-     "ga": 2.11,
-     "btts": 89,
-     "over25": 78,
-     "form": "DLWWW"
+     "n": 10,
+     "gf": 1.7,
+     "ga": 1.9,
+     "btts": 80,
+     "over25": 70,
+     "form": "LWWWW"
     },
-    "form_home": "WDWDW",
-    "form_away": "DLWWW",
+    "form_home": "DWDWL",
+    "form_away": "LWWWW",
     "model": {
-     "home": 45,
-     "draw": 25,
-     "away": 30,
-     "btts": 56,
-     "over25": 53,
-     "over35": 30,
-     "xg_home": 1.55,
-     "xg_away": 1.23
+     "home": 42,
+     "draw": 26,
+     "away": 32,
+     "btts": 53,
+     "over25": 48,
+     "over35": 26,
+     "xg_home": 1.4,
+     "xg_away": 1.2
     }
    }
   },
