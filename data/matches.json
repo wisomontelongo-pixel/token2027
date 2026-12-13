@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:36:25.816464Z",
+ "updated": "2026-12-13T07:56:23.783575Z",
  "matches": [
   {
    "id": 558810,
@@ -4161,7 +4161,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-11T19:45:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 15,
    "home": {
     "id": 115,
@@ -4174,8 +4174,8 @@
     "crest": "https://crests.football-data.org/470.png"
    },
    "score": {
-    "home": 2,
-    "away": 3
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -4697,7 +4697,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-12T14:00:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 15,
    "home": {
     "id": 104,
@@ -4710,8 +4710,8 @@
     "crest": "https://crests.football-data.org/454.png"
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -5970,7 +5970,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-12T17:00:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 15,
    "home": {
     "id": 5890,
@@ -5983,8 +5983,8 @@
     "crest": "https://crests.football-data.org/471.png"
    },
    "score": {
-    "home": 0,
-    "away": 1
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
@@ -6640,7 +6640,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-12T19:45:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 15,
    "home": {
     "id": 7397,
@@ -6653,8 +6653,8 @@
     "crest": "https://crests.football-data.org/103.png"
    },
    "score": {
-    "home": 2,
-    "away": 1
+    "home": null,
+    "away": null
    },
    "table": {
     "home": {
