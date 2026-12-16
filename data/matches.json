@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:50:53.831003Z",
+ "updated": "2026-12-16T18:42:48.767161Z",
  "matches": [
   {
    "id": 575422,
@@ -22916,6 +22916,73 @@
    }
   },
   {
+   "id": 558440,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-15T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "home": {
+    "id": 112,
+    "name": "Parma Calcio 1913",
+    "crest": "https://crests.football-data.org/112.png"
+   },
+   "away": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 18,
+     "points": 11,
+     "playedGames": 15,
+     "goalDifference": -15
+    },
+    "away": {
+     "position": 2,
+     "points": 34,
+     "playedGames": 15,
+     "goalDifference": 19
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 0.73,
+     "ga": 1.73,
+     "btts": 40,
+     "over25": 60,
+     "form": "LLLLW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 2.87,
+     "ga": 1.6,
+     "btts": 67,
+     "over25": 80,
+     "form": "WDWDD"
+    },
+    "form_home": "LLLLW",
+    "form_away": "WDWDD",
+    "model": {
+     "home": 18,
+     "draw": 19,
+     "away": 63,
+     "btts": 62,
+     "over25": 67,
+     "over35": 46,
+     "xg_home": 1.17,
+     "xg_away": 2.3
+    }
+   }
+  },
+  {
    "id": 558778,
    "comp": "Eredivisie",
    "comp_code": "DED",
@@ -23113,6 +23180,73 @@
      "over35": 29,
      "xg_home": 1.5,
      "xg_away": 1.21
+    }
+   }
+  },
+  {
+   "id": 558448,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-15T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "home": {
+    "id": 102,
+    "name": "Atalanta BC",
+    "crest": "https://crests.football-data.org/102.png"
+   },
+   "away": {
+    "id": 100,
+    "name": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 9,
+     "points": 22,
+     "playedGames": 15,
+     "goalDifference": 1
+    },
+    "away": {
+     "position": 4,
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 27
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.87,
+     "ga": 1.8,
+     "btts": 67,
+     "over25": 80,
+     "form": "WDWDW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 2.73,
+     "ga": 0.93,
+     "btts": 47,
+     "over25": 73,
+     "form": "WWWLL"
+    },
+    "form_home": "WDWDW",
+    "form_away": "WWWLL",
+    "model": {
+     "home": 23,
+     "draw": 20,
+     "away": 57,
+     "btts": 68,
+     "over25": 71,
+     "over35": 50,
+     "xg_home": 1.4,
+     "xg_away": 2.27
     }
    }
   },
