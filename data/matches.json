@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:48:33.120412Z",
+ "updated": "2026-12-18T18:44:03.273211Z",
  "matches": [
   {
    "id": 565888,
@@ -167,8 +167,8 @@
     "away": {
      "position": 6,
      "points": 27,
-     "playedGames": 15,
-     "goalDifference": 9
+     "playedGames": 16,
+     "goalDifference": 6
     }
    },
    "stats": {
@@ -2974,9 +2974,9 @@
    "table": {
     "home": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     },
     "away": {
      "position": 4,
@@ -5166,7 +5166,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2026-12-18T17:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 16,
    "home": {
     "id": 470,
@@ -5179,21 +5179,21 @@
     "crest": "https://crests.football-data.org/110.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 3
    },
    "table": {
     "home": {
      "position": 6,
      "points": 27,
-     "playedGames": 15,
-     "goalDifference": 9
+     "playedGames": 16,
+     "goalDifference": 6
     },
     "away": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     }
    },
    "stats": {
@@ -14370,9 +14370,9 @@
     },
     "away": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     }
    },
    "stats": {
@@ -14907,8 +14907,8 @@
     "away": {
      "position": 6,
      "points": 27,
-     "playedGames": 15,
-     "goalDifference": 9
+     "playedGames": 16,
+     "goalDifference": 6
     }
    },
    "stats": {
@@ -17514,8 +17514,8 @@
     "home": {
      "position": 6,
      "points": 27,
-     "playedGames": 15,
-     "goalDifference": 9
+     "playedGames": 16,
+     "goalDifference": 6
     },
     "away": {
      "position": 8,
@@ -17915,9 +17915,9 @@
    "table": {
     "home": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     },
     "away": {
      "position": 2,
@@ -18525,8 +18525,8 @@
     "away": {
      "position": 6,
      "points": 27,
-     "playedGames": 15,
-     "goalDifference": 9
+     "playedGames": 16,
+     "goalDifference": 6
     }
    },
    "stats": {
@@ -19931,9 +19931,9 @@
     },
     "away": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     }
    },
    "stats": {
@@ -21974,73 +21974,6 @@
      "over35": 46,
      "xg_home": 1.17,
      "xg_away": 2.3
-    }
-   }
-  },
-  {
-   "id": 558778,
-   "comp": "Eredivisie",
-   "comp_code": "DED",
-   "area": "Netherlands",
-   "date": "2027-01-15T19:00:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "home": {
-    "id": 673,
-    "name": "SC Heerenveen",
-    "crest": "https://crests.football-data.org/673.png"
-   },
-   "away": {
-    "id": 6806,
-    "name": "Sparta Rotterdam",
-    "crest": "https://crests.football-data.org/6806.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 3,
-     "points": 33,
-     "playedGames": 16,
-     "goalDifference": 15
-    },
-    "away": {
-     "position": 15,
-     "points": 13,
-     "playedGames": 15,
-     "goalDifference": -15
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 2.12,
-     "ga": 1.19,
-     "btts": 50,
-     "over25": 69,
-     "form": "WWWWW"
-    },
-    "away": {
-     "n": 15,
-     "gf": 1.6,
-     "ga": 2.6,
-     "btts": 80,
-     "over25": 93,
-     "form": "WLLDL"
-    },
-    "form_home": "WWWWW",
-    "form_away": "WLLDL",
-    "model": {
-     "home": 59,
-     "draw": 19,
-     "away": 22,
-     "btts": 68,
-     "over25": 72,
-     "over35": 52,
-     "xg_home": 2.36,
-     "xg_away": 1.4
     }
    }
   },
@@ -24146,9 +24079,9 @@
    "table": {
     "home": {
      "position": 1,
-     "points": 39,
-     "playedGames": 15,
-     "goalDifference": 21
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 24
     },
     "away": {
      "position": 8,
@@ -24386,6 +24319,73 @@
      "over35": 57,
      "xg_home": 1.61,
      "xg_away": 2.41
+    }
+   }
+  },
+  {
+   "id": 558778,
+   "comp": "Eredivisie",
+   "comp_code": "DED",
+   "area": "Netherlands",
+   "date": "2027-01-16T19:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 673,
+    "name": "SC Heerenveen",
+    "crest": "https://crests.football-data.org/673.png"
+   },
+   "away": {
+    "id": 6806,
+    "name": "Sparta Rotterdam",
+    "crest": "https://crests.football-data.org/6806.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 3,
+     "points": 33,
+     "playedGames": 16,
+     "goalDifference": 15
+    },
+    "away": {
+     "position": 15,
+     "points": 13,
+     "playedGames": 15,
+     "goalDifference": -15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 2.12,
+     "ga": 1.19,
+     "btts": 50,
+     "over25": 69,
+     "form": "WWWWW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.6,
+     "ga": 2.6,
+     "btts": 80,
+     "over25": 93,
+     "form": "WLLDL"
+    },
+    "form_home": "WWWWW",
+    "form_away": "WLLDL",
+    "model": {
+     "home": 59,
+     "draw": 19,
+     "away": 22,
+     "btts": 68,
+     "over25": 72,
+     "over35": 52,
+     "xg_home": 2.36,
+     "xg_away": 1.4
     }
    }
   },
