@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:47:33.259224Z",
+ "updated": "2026-12-23T00:53:40.503421Z",
  "matches": [
   {
    "id": 558482,
@@ -2242,7 +2242,7 @@
      "goalDifference": 0
     },
     "away": {
-     "position": 5,
+     "position": 6,
      "points": 24,
      "playedGames": 15,
      "goalDifference": 1
@@ -2504,7 +2504,7 @@
    },
    "table": {
     "home": {
-     "position": 6,
+     "position": 7,
      "points": 23,
      "playedGames": 15,
      "goalDifference": 4
@@ -4496,7 +4496,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-22T18:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "home": {
     "id": 5613,
@@ -4509,51 +4509,51 @@
     "crest": "https://crests.football-data.org/5527.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 2
    },
    "table": {
     "home": {
-     "position": 7,
-     "points": 21,
-     "playedGames": 14,
-     "goalDifference": 2
+     "position": 5,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 3
     },
     "away": {
      "position": 8,
      "points": 21,
-     "playedGames": 14,
-     "goalDifference": -1
+     "playedGames": 15,
+     "goalDifference": -2
     }
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 1.36,
-     "ga": 1.21,
-     "btts": 57,
-     "over25": 57,
-     "form": "WWDWL"
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.27,
+     "btts": 60,
+     "over25": 60,
+     "form": "WDWLW"
     },
     "away": {
-     "n": 14,
-     "gf": 1.29,
-     "ga": 1.36,
-     "btts": 64,
-     "over25": 64,
-     "form": "WLLLD"
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
     },
-    "form_home": "WWDWL",
-    "form_away": "WLLLD",
+    "form_home": "WDWLW",
+    "form_away": "LLLDL",
     "model": {
-     "home": 39,
-     "draw": 26,
-     "away": 34,
-     "btts": 53,
-     "over25": 48,
-     "over35": 27,
-     "xg_home": 1.36,
-     "xg_away": 1.25
+     "home": 41,
+     "draw": 25,
+     "away": 33,
+     "btts": 56,
+     "over25": 52,
+     "over35": 30,
+     "xg_home": 1.47,
+     "xg_away": 1.3
     }
    }
   },
@@ -4563,7 +4563,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-22T20:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "home": {
     "id": 498,
@@ -4576,51 +4576,51 @@
     "crest": "https://crests.football-data.org/582.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 1
    },
    "table": {
     "home": {
      "position": 3,
-     "points": 30,
-     "playedGames": 14,
-     "goalDifference": 16
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 18
     },
     "away": {
      "position": 18,
      "points": 6,
-     "playedGames": 13,
-     "goalDifference": -15
+     "playedGames": 14,
+     "goalDifference": -17
     }
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 2.21,
+     "n": 15,
+     "gf": 2.27,
      "ga": 1.07,
-     "btts": 57,
-     "over25": 64,
-     "form": "WWLWW"
+     "btts": 60,
+     "over25": 67,
+     "form": "WLWWW"
     },
     "away": {
-     "n": 13,
-     "gf": 0.62,
-     "ga": 1.77,
-     "btts": 46,
-     "over25": 46,
-     "form": "LLLDW"
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
     },
-    "form_home": "WWLWW",
-    "form_away": "LLLDW",
+    "form_home": "WLWWW",
+    "form_away": "LLDWL",
     "model": {
-     "home": 64,
-     "draw": 21,
+     "home": 65,
+     "draw": 20,
      "away": 15,
-     "btts": 49,
-     "over25": 54,
-     "over35": 32,
-     "xg_home": 1.99,
-     "xg_away": 0.84
+     "btts": 50,
+     "over25": 56,
+     "over35": 33,
+     "xg_home": 2.06,
+     "xg_away": 0.85
     }
    }
   },
@@ -6195,10 +6195,10 @@
      "goalDifference": -15
     },
     "away": {
-     "position": 7,
-     "points": 21,
-     "playedGames": 14,
-     "goalDifference": 2
+     "position": 5,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 3
     }
    },
    "stats": {
@@ -6211,24 +6211,24 @@
      "form": "LLLLD"
     },
     "away": {
-     "n": 14,
-     "gf": 1.36,
-     "ga": 1.21,
-     "btts": 57,
-     "over25": 57,
-     "form": "WWDWL"
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.27,
+     "btts": 60,
+     "over25": 60,
+     "form": "WDWLW"
     },
     "form_home": "LLLLD",
-    "form_away": "WWDWL",
+    "form_away": "WDWLW",
     "model": {
      "home": 24,
-     "draw": 24,
+     "draw": 23,
      "away": 52,
-     "btts": 55,
-     "over25": 54,
-     "over35": 31,
-     "xg_home": 1.1,
-     "xg_away": 1.71
+     "btts": 56,
+     "over25": 56,
+     "over35": 33,
+     "xg_home": 1.14,
+     "xg_away": 1.77
     }
    }
   },
@@ -6256,13 +6256,13 @@
    },
    "table": {
     "home": {
-     "position": 5,
+     "position": 6,
      "points": 24,
      "playedGames": 15,
      "goalDifference": 1
     },
     "away": {
-     "position": 6,
+     "position": 7,
      "points": 23,
      "playedGames": 15,
      "goalDifference": 4
@@ -7469,9 +7469,9 @@
     },
     "away": {
      "position": 3,
-     "points": 30,
-     "playedGames": 14,
-     "goalDifference": 16
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 18
     }
    },
    "stats": {
@@ -7484,24 +7484,24 @@
      "form": "WWWWW"
     },
     "away": {
-     "n": 14,
-     "gf": 2.21,
+     "n": 15,
+     "gf": 2.27,
      "ga": 1.07,
-     "btts": 57,
-     "over25": 64,
-     "form": "WWLWW"
+     "btts": 60,
+     "over25": 67,
+     "form": "WLWWW"
     },
     "form_home": "WWWWW",
-    "form_away": "WWLWW",
+    "form_away": "WLWWW",
     "model": {
      "home": 49,
      "draw": 21,
-     "away": 29,
-     "btts": 69,
-     "over25": 70,
-     "over35": 49,
+     "away": 30,
+     "btts": 70,
+     "over25": 71,
+     "over35": 50,
      "xg_home": 2.07,
-     "xg_away": 1.57
+     "xg_away": 1.6
     }
    }
   },
@@ -8000,8 +8000,8 @@
     "home": {
      "position": 18,
      "points": 6,
-     "playedGames": 13,
-     "goalDifference": -15
+     "playedGames": 14,
+     "goalDifference": -17
     },
     "away": {
      "position": 9,
@@ -8012,12 +8012,12 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 0.62,
-     "ga": 1.77,
-     "btts": 46,
-     "over25": 46,
-     "form": "LLLDW"
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
     },
     "away": {
      "n": 15,
@@ -8027,17 +8027,17 @@
      "over25": 53,
      "form": "DWWLL"
     },
-    "form_home": "LLLDW",
+    "form_home": "LLDWL",
     "form_away": "DWWLL",
     "model": {
      "home": 24,
      "draw": 25,
-     "away": 51,
+     "away": 52,
      "btts": 51,
-     "over25": 48,
-     "over35": 26,
-     "xg_home": 1.01,
-     "xg_away": 1.58
+     "over25": 49,
+     "over35": 27,
+     "xg_home": 1.02,
+     "xg_away": 1.63
     }
    }
   },
@@ -10344,9 +10344,9 @@
    "table": {
     "home": {
      "position": 3,
-     "points": 30,
-     "playedGames": 14,
-     "goalDifference": 16
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 18
     },
     "away": {
      "position": 4,
@@ -10357,12 +10357,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 2.21,
+     "n": 15,
+     "gf": 2.27,
      "ga": 1.07,
-     "btts": 57,
-     "over25": 64,
-     "form": "WWLWW"
+     "btts": 60,
+     "over25": 67,
+     "form": "WLWWW"
     },
     "away": {
      "n": 15,
@@ -10372,16 +10372,16 @@
      "over25": 40,
      "form": "LWDLD"
     },
-    "form_home": "WWLWW",
+    "form_home": "WLWWW",
     "form_away": "LWDLD",
     "model": {
-     "home": 44,
+     "home": 45,
      "draw": 25,
-     "away": 31,
+     "away": 30,
      "btts": 56,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.54,
+     "over25": 53,
+     "over35": 31,
+     "xg_home": 1.57,
      "xg_away": 1.23
     }
    }
@@ -10887,8 +10887,8 @@
     "away": {
      "position": 8,
      "points": 21,
-     "playedGames": 14,
-     "goalDifference": -1
+     "playedGames": 15,
+     "goalDifference": -2
     }
    },
    "stats": {
@@ -10901,24 +10901,24 @@
      "form": "LLLDD"
     },
     "away": {
-     "n": 14,
-     "gf": 1.29,
-     "ga": 1.36,
-     "btts": 64,
-     "over25": 64,
-     "form": "WLLLD"
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
     },
     "form_home": "LLLDD",
-    "form_away": "WLLLD",
+    "form_away": "LLLDL",
     "model": {
-     "home": 32,
+     "home": 33,
      "draw": 25,
-     "away": 44,
-     "btts": 57,
-     "over25": 54,
-     "over35": 31,
-     "xg_home": 1.28,
-     "xg_away": 1.54
+     "away": 43,
+     "btts": 58,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.33,
+     "xg_away": 1.56
     }
    }
   },
@@ -11685,8 +11685,8 @@
     "home": {
      "position": 18,
      "points": 6,
-     "playedGames": 13,
-     "goalDifference": -15
+     "playedGames": 14,
+     "goalDifference": -17
     },
     "away": {
      "position": 17,
@@ -11697,12 +11697,12 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 0.62,
-     "ga": 1.77,
-     "btts": 46,
-     "over25": 46,
-     "form": "LLLDW"
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
     },
     "away": {
      "n": 14,
@@ -11712,17 +11712,17 @@
      "over25": 71,
      "form": "LLLLD"
     },
-    "form_home": "LLLDW",
+    "form_home": "LLDWL",
     "form_away": "LLLLD",
     "model": {
      "home": 36,
-     "draw": 26,
-     "away": 38,
-     "btts": 55,
-     "over25": 51,
-     "over35": 29,
-     "xg_home": 1.34,
-     "xg_away": 1.39
+     "draw": 25,
+     "away": 39,
+     "btts": 56,
+     "over25": 53,
+     "over35": 30,
+     "xg_home": 1.35,
+     "xg_away": 1.43
     }
    }
   },
@@ -14005,6 +14005,73 @@
    }
   },
   {
+   "id": 564817,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-09T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 95,
+    "name": "Valencia CF",
+    "crest": "https://crests.football-data.org/95.png"
+   },
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "crest": "https://crests.football-data.org/84.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 15,
+     "points": 17,
+     "playedGames": 17,
+     "goalDifference": -10
+    },
+    "away": {
+     "position": 20,
+     "points": 5,
+     "playedGames": 17,
+     "goalDifference": -28
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 0.88,
+     "ga": 1.47,
+     "btts": 35,
+     "over25": 47,
+     "form": "WDWDL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 0.88,
+     "ga": 2.53,
+     "btts": 65,
+     "over25": 53,
+     "form": "LLLLL"
+    },
+    "form_home": "WDWDL",
+    "form_away": "LLLLL",
+    "model": {
+     "home": 50,
+     "draw": 24,
+     "away": 26,
+     "btts": 57,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.7,
+     "xg_away": 1.18
+    }
+   }
+  },
+  {
    "id": 558790,
    "comp": "Eredivisie",
    "comp_code": "DED",
@@ -14363,10 +14430,10 @@
    },
    "table": {
     "home": {
-     "position": 7,
-     "points": 21,
-     "playedGames": 14,
-     "goalDifference": 2
+     "position": 5,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 3
     },
     "away": {
      "position": 1,
@@ -14377,12 +14444,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 1.36,
-     "ga": 1.21,
-     "btts": 57,
-     "over25": 57,
-     "form": "WWDWL"
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.27,
+     "btts": 60,
+     "over25": 60,
+     "form": "WDWLW"
     },
     "away": {
      "n": 15,
@@ -14392,17 +14459,17 @@
      "over25": 67,
      "form": "WWDWW"
     },
-    "form_home": "WWDWL",
+    "form_home": "WDWLW",
     "form_away": "WWDWW",
     "model": {
      "home": 22,
-     "draw": 23,
-     "away": 56,
-     "btts": 56,
-     "over25": 57,
-     "over35": 34,
-     "xg_home": 1.08,
-     "xg_away": 1.87
+     "draw": 22,
+     "away": 55,
+     "btts": 58,
+     "over25": 58,
+     "over35": 36,
+     "xg_home": 1.14,
+     "xg_away": 1.9
     }
    }
   },
@@ -14497,7 +14564,7 @@
    },
    "table": {
     "home": {
-     "position": 6,
+     "position": 7,
      "points": 23,
      "playedGames": 15,
      "goalDifference": 4
@@ -14566,8 +14633,8 @@
     "home": {
      "position": 8,
      "points": 21,
-     "playedGames": 14,
-     "goalDifference": -1
+     "playedGames": 15,
+     "goalDifference": -2
     },
     "away": {
      "position": 16,
@@ -14578,12 +14645,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 1.29,
-     "ga": 1.36,
-     "btts": 64,
-     "over25": 64,
-     "form": "WLLLD"
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
     },
     "away": {
      "n": 15,
@@ -14593,17 +14660,17 @@
      "over25": 27,
      "form": "DDDLD"
     },
-    "form_home": "WLLLD",
+    "form_home": "LLLDL",
     "form_away": "DDDLD",
     "model": {
-     "home": 48,
+     "home": 47,
      "draw": 26,
-     "away": 26,
-     "btts": 49,
-     "over25": 45,
-     "over35": 24,
-     "xg_home": 1.48,
-     "xg_away": 1.02
+     "away": 27,
+     "btts": 51,
+     "over25": 47,
+     "over35": 26,
+     "xg_home": 1.5,
+     "xg_away": 1.07
     }
    }
   },
@@ -15211,73 +15278,6 @@
    }
   },
   {
-   "id": 564817,
-   "comp": "Primera Division",
-   "comp_code": "PD",
-   "area": "Spain",
-   "date": "2027-01-10T15:15:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "home": {
-    "id": 95,
-    "name": "Valencia CF",
-    "crest": "https://crests.football-data.org/95.png"
-   },
-   "away": {
-    "id": 84,
-    "name": "Málaga CF",
-    "crest": "https://crests.football-data.org/84.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 15,
-     "points": 17,
-     "playedGames": 17,
-     "goalDifference": -10
-    },
-    "away": {
-     "position": 20,
-     "points": 5,
-     "playedGames": 17,
-     "goalDifference": -28
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 17,
-     "gf": 0.88,
-     "ga": 1.47,
-     "btts": 35,
-     "over25": 47,
-     "form": "WDWDL"
-    },
-    "away": {
-     "n": 17,
-     "gf": 0.88,
-     "ga": 2.53,
-     "btts": 65,
-     "over25": 53,
-     "form": "LLLLL"
-    },
-    "form_home": "WDWDL",
-    "form_away": "LLLLL",
-    "model": {
-     "home": 50,
-     "draw": 24,
-     "away": 26,
-     "btts": 57,
-     "over25": 55,
-     "over35": 33,
-     "xg_home": 1.7,
-     "xg_away": 1.18
-    }
-   }
-  },
-  {
    "id": 567404,
    "comp": "Primeira Liga",
    "comp_code": "PPL",
@@ -15307,7 +15307,7 @@
      "goalDifference": -10
     },
     "away": {
-     "position": 5,
+     "position": 6,
      "points": 24,
      "playedGames": 15,
      "goalDifference": 1
@@ -15845,8 +15845,8 @@
     "away": {
      "position": 18,
      "points": 6,
-     "playedGames": 13,
-     "goalDifference": -15
+     "playedGames": 14,
+     "goalDifference": -17
     }
    },
    "stats": {
@@ -15859,24 +15859,24 @@
      "form": "LDWLD"
     },
     "away": {
-     "n": 13,
-     "gf": 0.62,
-     "ga": 1.77,
-     "btts": 46,
-     "over25": 46,
-     "form": "LLLDW"
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
     },
     "form_home": "LDWLD",
-    "form_away": "LLLDW",
+    "form_away": "LLDWL",
     "model": {
-     "home": 47,
-     "draw": 25,
-     "away": 29,
-     "btts": 56,
-     "over25": 54,
-     "over35": 31,
-     "xg_home": 1.62,
-     "xg_away": 1.21
+     "home": 48,
+     "draw": 24,
+     "away": 28,
+     "btts": 57,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.67,
+     "xg_away": 1.22
     }
    }
   },
@@ -17177,10 +17177,10 @@
    },
    "table": {
     "home": {
-     "position": 7,
-     "points": 21,
-     "playedGames": 14,
-     "goalDifference": 2
+     "position": 5,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 3
     },
     "away": {
      "position": 12,
@@ -17191,12 +17191,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 1.36,
-     "ga": 1.21,
-     "btts": 57,
-     "over25": 57,
-     "form": "WWDWL"
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.27,
+     "btts": 60,
+     "over25": 60,
+     "form": "WDWLW"
     },
     "away": {
      "n": 15,
@@ -17206,17 +17206,17 @@
      "over25": 60,
      "form": "LLLDD"
     },
-    "form_home": "WWDWL",
+    "form_home": "WDWLW",
     "form_away": "LLLDD",
     "model": {
-     "home": 46,
-     "draw": 25,
+     "home": 47,
+     "draw": 24,
      "away": 29,
-     "btts": 56,
-     "over25": 53,
-     "over35": 30,
-     "xg_home": 1.58,
-     "xg_away": 1.21
+     "btts": 57,
+     "over25": 55,
+     "over35": 32,
+     "xg_home": 1.64,
+     "xg_away": 1.23
     }
    }
   },
@@ -19724,9 +19724,9 @@
    "table": {
     "home": {
      "position": 3,
-     "points": 30,
-     "playedGames": 14,
-     "goalDifference": 16
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 18
     },
     "away": {
      "position": 14,
@@ -19737,12 +19737,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 2.21,
+     "n": 15,
+     "gf": 2.27,
      "ga": 1.07,
-     "btts": 57,
-     "over25": 64,
-     "form": "WWLWW"
+     "btts": 60,
+     "over25": 67,
+     "form": "WLWWW"
     },
     "away": {
      "n": 15,
@@ -19752,16 +19752,16 @@
      "over25": 60,
      "form": "LDWLD"
     },
-    "form_home": "WWLWW",
+    "form_home": "WLWWW",
     "form_away": "LDWLD",
     "model": {
-     "home": 54,
-     "draw": 22,
+     "home": 55,
+     "draw": 21,
      "away": 24,
-     "btts": 62,
+     "btts": 63,
      "over25": 64,
-     "over35": 41,
-     "xg_home": 2.0,
+     "over35": 42,
+     "xg_home": 2.04,
      "xg_away": 1.27
     }
    }
@@ -21467,8 +21467,8 @@
     "home": {
      "position": 8,
      "points": 21,
-     "playedGames": 14,
-     "goalDifference": -1
+     "playedGames": 15,
+     "goalDifference": -2
     },
     "away": {
      "position": 2,
@@ -21479,12 +21479,12 @@
    },
    "stats": {
     "home": {
-     "n": 14,
-     "gf": 1.29,
-     "ga": 1.36,
-     "btts": 64,
-     "over25": 64,
-     "form": "WLLLD"
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
     },
     "away": {
      "n": 15,
@@ -21494,17 +21494,17 @@
      "over25": 87,
      "form": "WWWWW"
     },
-    "form_home": "WLLLD",
+    "form_home": "LLLDL",
     "form_away": "WWWWW",
     "model": {
      "home": 18,
-     "draw": 20,
-     "away": 62,
-     "btts": 60,
-     "over25": 65,
-     "over35": 43,
-     "xg_home": 1.11,
-     "xg_away": 2.21
+     "draw": 19,
+     "away": 63,
+     "btts": 61,
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 1.13,
+     "xg_away": 2.27
     }
    }
   },
@@ -21672,7 +21672,7 @@
      "goalDifference": -17
     },
     "away": {
-     "position": 5,
+     "position": 6,
      "points": 24,
      "playedGames": 15,
      "goalDifference": 1
@@ -21741,8 +21741,8 @@
     "away": {
      "position": 18,
      "points": 6,
-     "playedGames": 13,
-     "goalDifference": -15
+     "playedGames": 14,
+     "goalDifference": -17
     }
    },
    "stats": {
@@ -21755,24 +21755,24 @@
      "form": "WLWDL"
     },
     "away": {
-     "n": 13,
-     "gf": 0.62,
-     "ga": 1.77,
-     "btts": 46,
-     "over25": 46,
-     "form": "LLLDW"
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
     },
     "form_home": "WLWDL",
-    "form_away": "LLLDW",
+    "form_away": "LLDWL",
     "model": {
-     "home": 49,
+     "home": 50,
      "draw": 24,
      "away": 26,
-     "btts": 55,
-     "over25": 53,
-     "over35": 31,
-     "xg_home": 1.65,
-     "xg_away": 1.15
+     "btts": 56,
+     "over25": 54,
+     "over35": 32,
+     "xg_home": 1.7,
+     "xg_away": 1.16
     }
    }
   },
@@ -21934,7 +21934,7 @@
    },
    "table": {
     "home": {
-     "position": 6,
+     "position": 7,
      "points": 23,
      "playedGames": 15,
      "goalDifference": 4
@@ -23180,6 +23180,341 @@
      "over35": 32,
      "xg_home": 1.17,
      "xg_away": 1.67
+    }
+   }
+  },
+  {
+   "id": 558770,
+   "comp": "Eredivisie",
+   "comp_code": "DED",
+   "area": "Netherlands",
+   "date": "2027-01-22T19:00:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "home": {
+    "id": 670,
+    "name": "SBV Excelsior",
+    "crest": "https://crests.football-data.org/670.png"
+   },
+   "away": {
+    "id": 1920,
+    "name": "Fortuna Sittard",
+    "crest": "https://crests.football-data.org/1920.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 11,
+     "points": 20,
+     "playedGames": 16,
+     "goalDifference": -11
+    },
+    "away": {
+     "position": 7,
+     "points": 24,
+     "playedGames": 17,
+     "goalDifference": -2
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.44,
+     "ga": 2.12,
+     "btts": 50,
+     "over25": 75,
+     "form": "LWWWL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.35,
+     "ga": 1.47,
+     "btts": 65,
+     "over25": 53,
+     "form": "WLDLL"
+    },
+    "form_home": "LWWWL",
+    "form_away": "WLDLL",
+    "model": {
+     "home": 32,
+     "draw": 23,
+     "away": 44,
+     "btts": 63,
+     "over25": 62,
+     "over35": 40,
+     "xg_home": 1.46,
+     "xg_away": 1.74
+    }
+   }
+  },
+  {
+   "id": 565929,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-22T19:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 12,
+    "name": "SV Werder Bremen",
+    "crest": "https://crests.football-data.org/12.png"
+   },
+   "away": {
+    "id": 17,
+    "name": "SC Freiburg",
+    "crest": "https://crests.football-data.org/17.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 9,
+     "points": 19,
+     "playedGames": 14,
+     "goalDifference": 0
+    },
+    "away": {
+     "position": 2,
+     "points": 30,
+     "playedGames": 14,
+     "goalDifference": 15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.79,
+     "ga": 1.79,
+     "btts": 64,
+     "over25": 71,
+     "form": "WDLLL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.07,
+     "btts": 71,
+     "over25": 71,
+     "form": "WDDWW"
+    },
+    "form_home": "WDLLL",
+    "form_away": "WDDWW",
+    "model": {
+     "home": 28,
+     "draw": 22,
+     "away": 50,
+     "btts": 65,
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 1.43,
+     "xg_away": 1.97
+    }
+   }
+  },
+  {
+   "id": 559572,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-22T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 531,
+    "name": "ES Troyes AC",
+    "crest": "https://crests.football-data.org/531.png"
+   },
+   "away": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "crest": "https://crests.football-data.org/548.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 14,
+     "points": 14,
+     "playedGames": 14,
+     "goalDifference": -11
+    },
+    "away": {
+     "position": 5,
+     "points": 23,
+     "playedGames": 14,
+     "goalDifference": 3
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 0.93,
+     "ga": 1.71,
+     "btts": 43,
+     "over25": 43,
+     "form": "LWLLW"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.5,
+     "ga": 1.29,
+     "btts": 79,
+     "over25": 50,
+     "form": "DDWWL"
+    },
+    "form_home": "LWLLW",
+    "form_away": "DDWWL",
+    "model": {
+     "home": 26,
+     "draw": 25,
+     "away": 49,
+     "btts": 54,
+     "over25": 51,
+     "over35": 29,
+     "xg_home": 1.11,
+     "xg_away": 1.6
+    }
+   }
+  },
+  {
+   "id": 558435,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-22T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 103,
+    "name": "Bologna FC 1909",
+    "crest": "https://crests.football-data.org/103.png"
+   },
+   "away": {
+    "id": 102,
+    "name": "Atalanta BC",
+    "crest": "https://crests.football-data.org/102.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 8,
+     "points": 25,
+     "playedGames": 16,
+     "goalDifference": 4
+    },
+    "away": {
+     "position": 9,
+     "points": 23,
+     "playedGames": 16,
+     "goalDifference": 1
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 1.12,
+     "btts": 62,
+     "over25": 50,
+     "form": "DDWLW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.88,
+     "ga": 1.81,
+     "btts": 69,
+     "over25": 81,
+     "form": "DWDWD"
+    },
+    "form_home": "DDWLW",
+    "form_away": "DWDWD",
+    "model": {
+     "home": 40,
+     "draw": 24,
+     "away": 36,
+     "btts": 62,
+     "over25": 60,
+     "over35": 37,
+     "xg_home": 1.59,
+     "xg_away": 1.5
+    }
+   }
+  },
+  {
+   "id": 562074,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-22T20:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 1081,
+    "name": "Preston North End FC",
+    "crest": "https://crests.football-data.org/1081.png"
+   },
+   "away": {
+    "id": 70,
+    "name": "Stoke City FC",
+    "crest": "https://crests.football-data.org/70.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 24,
+     "points": 15,
+     "playedGames": 22,
+     "goalDifference": -16
+    },
+    "away": {
+     "position": 4,
+     "points": 42,
+     "playedGames": 22,
+     "goalDifference": 7
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 11,
+     "gf": 1.18,
+     "ga": 1.27,
+     "btts": 64,
+     "over25": 27,
+     "form": "DDLLD"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.27,
+     "ga": 0.82,
+     "btts": 36,
+     "over25": 36,
+     "form": "LWLWD"
+    },
+    "form_home": "DDLLD",
+    "form_away": "LWLWD",
+    "model": {
+     "home": 29,
+     "draw": 28,
+     "away": 43,
+     "btts": 45,
+     "over25": 40,
+     "over35": 19,
+     "xg_home": 1.0,
+     "xg_away": 1.27
     }
    }
   }
