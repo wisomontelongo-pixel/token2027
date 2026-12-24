@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:47:28.964310Z",
+ "updated": "2026-12-24T00:52:18.236191Z",
  "matches": [
   {
    "id": 558482,
@@ -23515,6 +23515,3289 @@
      "over35": 19,
      "xg_home": 1.0,
      "xg_away": 1.27
+    }
+   }
+  },
+  {
+   "id": 562076,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T12:30:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 69,
+    "name": "Queens Park Rangers FC",
+    "crest": "https://crests.football-data.org/69.png"
+   },
+   "away": {
+    "id": 340,
+    "name": "Southampton FC",
+    "crest": "https://crests.football-data.org/340.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 11,
+     "points": 32,
+     "playedGames": 22,
+     "goalDifference": 5
+    },
+    "away": {
+     "position": 6,
+     "points": 35,
+     "playedGames": 22,
+     "goalDifference": 13
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 11,
+     "gf": 1.45,
+     "ga": 1.27,
+     "btts": 64,
+     "over25": 45,
+     "form": "DLLWL"
+    },
+    "away": {
+     "n": 12,
+     "gf": 1.67,
+     "ga": 1.5,
+     "btts": 75,
+     "over25": 42,
+     "form": "WLDLW"
+    },
+    "form_home": "DLLWL",
+    "form_away": "WLDLW",
+    "model": {
+     "home": 38,
+     "draw": 25,
+     "away": 38,
+     "btts": 59,
+     "over25": 56,
+     "over35": 34,
+     "xg_home": 1.48,
+     "xg_away": 1.47
+    }
+   }
+  },
+  {
+   "id": 562081,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T12:30:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 332,
+    "name": "Birmingham City FC",
+    "crest": "https://crests.football-data.org/332.png"
+   },
+   "away": {
+    "id": 1126,
+    "name": "Lincoln City FC",
+    "crest": "https://crests.football-data.org/1126.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 5,
+     "points": 36,
+     "playedGames": 22,
+     "goalDifference": 11
+    },
+    "away": {
+     "position": 19,
+     "points": 21,
+     "playedGames": 22,
+     "goalDifference": -15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 12,
+     "gf": 1.5,
+     "ga": 1.33,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.18,
+     "ga": 1.64,
+     "btts": 55,
+     "over25": 55,
+     "form": "DLWDD"
+    },
+    "form_home": "LLDWL",
+    "form_away": "DLWDD",
+    "model": {
+     "home": 45,
+     "draw": 25,
+     "away": 31,
+     "btts": 57,
+     "over25": 54,
+     "over35": 31,
+     "xg_home": 1.57,
+     "xg_away": 1.25
+    }
+   }
+  },
+  {
+   "id": 562083,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T12:30:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 74,
+    "name": "West Bromwich Albion FC",
+    "crest": "https://crests.football-data.org/74.png"
+   },
+   "away": {
+    "id": 563,
+    "name": "West Ham United FC",
+    "crest": "https://crests.football-data.org/563.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 3,
+     "points": 42,
+     "playedGames": 22,
+     "goalDifference": 14
+    },
+    "away": {
+     "position": 8,
+     "points": 34,
+     "playedGames": 22,
+     "goalDifference": 16
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 12,
+     "gf": 1.75,
+     "ga": 0.75,
+     "btts": 58,
+     "over25": 42,
+     "form": "WWDLW"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.27,
+     "ga": 1.45,
+     "btts": 55,
+     "over25": 36,
+     "form": "WDLWW"
+    },
+    "form_home": "WWDLW",
+    "form_away": "WDLWW",
+    "model": {
+     "home": 51,
+     "draw": 25,
+     "away": 24,
+     "btts": 51,
+     "over25": 48,
+     "over35": 27,
+     "xg_home": 1.6,
+     "xg_away": 1.01
+    }
+   }
+  },
+  {
+   "id": 558429,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-23T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 5890,
+    "name": "US Lecce",
+    "crest": "https://crests.football-data.org/5890.png"
+   },
+   "away": {
+    "id": 586,
+    "name": "Torino FC",
+    "crest": "https://crests.football-data.org/586.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 16,
+     "points": 13,
+     "playedGames": 16,
+     "goalDifference": -18
+    },
+    "away": {
+     "position": 11,
+     "points": 19,
+     "playedGames": 16,
+     "goalDifference": -3
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 0.94,
+     "ga": 2.06,
+     "btts": 44,
+     "over25": 62,
+     "form": "LLWLL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 1.56,
+     "btts": 69,
+     "over25": 62,
+     "form": "LLDDW"
+    },
+    "form_home": "LLWLL",
+    "form_away": "LLDDW",
+    "model": {
+     "home": 28,
+     "draw": 24,
+     "away": 48,
+     "btts": 59,
+     "over25": 57,
+     "over35": 35,
+     "xg_home": 1.25,
+     "xg_away": 1.72
+    }
+   }
+  },
+  {
+   "id": 558432,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-23T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "crest": "https://crests.football-data.org/99.png"
+   },
+   "away": {
+    "id": 471,
+    "name": "US Sassuolo Calcio",
+    "crest": "https://crests.football-data.org/471.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 17,
+     "points": 12,
+     "playedGames": 16,
+     "goalDifference": -13
+    },
+    "away": {
+     "position": 15,
+     "points": 15,
+     "playedGames": 16,
+     "goalDifference": -12
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.31,
+     "ga": 2.12,
+     "btts": 69,
+     "over25": 81,
+     "form": "LLWLL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 2.12,
+     "btts": 69,
+     "over25": 69,
+     "form": "LDLWW"
+    },
+    "form_home": "LLWLL",
+    "form_away": "LDLWW",
+    "model": {
+     "home": 38,
+     "draw": 22,
+     "away": 40,
+     "btts": 68,
+     "over25": 67,
+     "over35": 46,
+     "xg_home": 1.72,
+     "xg_away": 1.75
+    }
+   }
+  },
+  {
+   "id": 565931,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-23T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 29,
+    "name": "SC Paderborn 07",
+    "crest": "https://crests.football-data.org/29.png"
+   },
+   "away": {
+    "id": 15,
+    "name": "1. FSV Mainz 05",
+    "crest": "https://crests.football-data.org/15.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 15,
+     "points": 13,
+     "playedGames": 14,
+     "goalDifference": -5
+    },
+    "away": {
+     "position": 12,
+     "points": 17,
+     "playedGames": 14,
+     "goalDifference": -3
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.36,
+     "ga": 1.71,
+     "btts": 43,
+     "over25": 57,
+     "form": "LWLLL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.93,
+     "ga": 2.14,
+     "btts": 79,
+     "over25": 86,
+     "form": "LWWLD"
+    },
+    "form_home": "LWLLL",
+    "form_away": "LWWLD",
+    "model": {
+     "home": 38,
+     "draw": 22,
+     "away": 40,
+     "btts": 69,
+     "over25": 69,
+     "over35": 48,
+     "xg_home": 1.75,
+     "xg_away": 1.82
+    }
+   }
+  },
+  {
+   "id": 565932,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-23T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 6,
+    "name": "FC Schalke 04",
+    "crest": "https://crests.football-data.org/6.png"
+   },
+   "away": {
+    "id": 16,
+    "name": "FC Augsburg",
+    "crest": "https://crests.football-data.org/16.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 16,
+     "points": 13,
+     "playedGames": 14,
+     "goalDifference": -11
+    },
+    "away": {
+     "position": 6,
+     "points": 21,
+     "playedGames": 14,
+     "goalDifference": 7
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 0.79,
+     "ga": 1.57,
+     "btts": 43,
+     "over25": 50,
+     "form": "DLLWW"
+    },
+    "away": {
+     "n": 14,
+     "gf": 2.43,
+     "ga": 1.93,
+     "btts": 79,
+     "over25": 86,
+     "form": "WWWLW"
+    },
+    "form_home": "DLLWW",
+    "form_away": "WWWLW",
+    "model": {
+     "home": 26,
+     "draw": 22,
+     "away": 52,
+     "btts": 64,
+     "over25": 65,
+     "over35": 43,
+     "xg_home": 1.36,
+     "xg_away": 2.0
+    }
+   }
+  },
+  {
+   "id": 565934,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-23T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png"
+   },
+   "away": {
+    "id": 5,
+    "name": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 17,
+     "playedGames": 14,
+     "goalDifference": -3
+    },
+    "away": {
+     "position": 4,
+     "points": 29,
+     "playedGames": 14,
+     "goalDifference": 21
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.57,
+     "ga": 1.79,
+     "btts": 64,
+     "over25": 64,
+     "form": "DDLWL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 2.43,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 64,
+     "form": "DDWLW"
+    },
+    "form_home": "DDLWL",
+    "form_away": "DDWLW",
+    "model": {
+     "home": 22,
+     "draw": 21,
+     "away": 57,
+     "btts": 63,
+     "over25": 65,
+     "over35": 43,
+     "xg_home": 1.25,
+     "xg_away": 2.11
+    }
+   }
+  },
+  {
+   "id": 565935,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-23T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 18,
+    "name": "Borussia Mönchengladbach",
+    "crest": "https://crests.football-data.org/18.png"
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 18,
+     "points": 6,
+     "playedGames": 14,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 5,
+     "points": 25,
+     "playedGames": 14,
+     "goalDifference": 15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.36,
+     "ga": 2.57,
+     "btts": 71,
+     "over25": 86,
+     "form": "LDLDL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 2.71,
+     "ga": 1.64,
+     "btts": 50,
+     "over25": 79,
+     "form": "WDLLW"
+    },
+    "form_home": "LDLDL",
+    "form_away": "WDLLW",
+    "model": {
+     "home": 20,
+     "draw": 18,
+     "away": 62,
+     "btts": 72,
+     "over25": 78,
+     "over35": 59,
+     "xg_home": 1.5,
+     "xg_away": 2.64
+    }
+   }
+  },
+  {
+   "id": 562073,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 404,
+    "name": "Wrexham AFC",
+    "crest": "https://crests.football-data.org/404.png"
+   },
+   "away": {
+    "id": 356,
+    "name": "Sheffield United FC",
+    "crest": "https://crests.football-data.org/356.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 32,
+     "playedGames": 22,
+     "goalDifference": 2
+    },
+    "away": {
+     "position": 10,
+     "points": 32,
+     "playedGames": 22,
+     "goalDifference": 7
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 11,
+     "gf": 1.0,
+     "ga": 0.73,
+     "btts": 36,
+     "over25": 9,
+     "form": "WDWLW"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.64,
+     "ga": 1.09,
+     "btts": 64,
+     "over25": 45,
+     "form": "DDDWL"
+    },
+    "form_home": "WDWLW",
+    "form_away": "DDDWL",
+    "model": {
+     "home": 32,
+     "draw": 29,
+     "away": 39,
+     "btts": 45,
+     "over25": 39,
+     "over35": 19,
+     "xg_home": 1.04,
+     "xg_away": 1.19
+    }
+   }
+  },
+  {
+   "id": 562077,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 387,
+    "name": "Bristol City FC",
+    "crest": "https://crests.football-data.org/387.png"
+   },
+   "away": {
+    "id": 60,
+    "name": "Bolton Wanderers FC",
+    "crest": "https://crests.football-data.org/60.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 22,
+     "points": 19,
+     "playedGames": 22,
+     "goalDifference": -21
+    },
+    "away": {
+     "position": 13,
+     "points": 30,
+     "playedGames": 22,
+     "goalDifference": -6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 11,
+     "gf": 0.73,
+     "ga": 2.36,
+     "btts": 45,
+     "over25": 55,
+     "form": "LLLLL"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.73,
+     "ga": 2.0,
+     "btts": 82,
+     "over25": 73,
+     "form": "WWWWL"
+    },
+    "form_home": "LLLLL",
+    "form_away": "WWWWL",
+    "model": {
+     "home": 25,
+     "draw": 21,
+     "away": 53,
+     "btts": 65,
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 1.36,
+     "xg_away": 2.04
+    }
+   }
+  },
+  {
+   "id": 562078,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 342,
+    "name": "Derby County FC",
+    "crest": "https://crests.football-data.org/342.png"
+   },
+   "away": {
+    "id": 384,
+    "name": "Millwall FC",
+    "crest": "https://crests.football-data.org/384.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 21,
+     "points": 19,
+     "playedGames": 22,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 18,
+     "points": 24,
+     "playedGames": 22,
+     "goalDifference": -6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 13,
+     "gf": 1.0,
+     "ga": 1.54,
+     "btts": 54,
+     "over25": 46,
+     "form": "DDWWD"
+    },
+    "away": {
+     "n": 12,
+     "gf": 1.0,
+     "ga": 1.58,
+     "btts": 58,
+     "over25": 58,
+     "form": "LWDDD"
+    },
+    "form_home": "DDWWD",
+    "form_away": "LWDDD",
+    "model": {
+     "home": 37,
+     "draw": 27,
+     "away": 36,
+     "btts": 52,
+     "over25": 47,
+     "over35": 26,
+     "xg_home": 1.29,
+     "xg_away": 1.27
+    }
+   }
+  },
+  {
+   "id": 562079,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 325,
+    "name": "Portsmouth FC",
+    "crest": "https://crests.football-data.org/325.png"
+   },
+   "away": {
+    "id": 328,
+    "name": "Burnley FC",
+    "crest": "https://crests.football-data.org/328.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 14,
+     "points": 29,
+     "playedGames": 22,
+     "goalDifference": -1
+    },
+    "away": {
+     "position": 23,
+     "points": 17,
+     "playedGames": 22,
+     "goalDifference": -13
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 12,
+     "gf": 0.83,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 25,
+     "form": "LLWLL"
+    },
+    "away": {
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.92,
+     "btts": 67,
+     "over25": 42,
+     "form": "WDDLD"
+    },
+    "form_home": "LLWLL",
+    "form_away": "WDDLD",
+    "model": {
+     "home": 43,
+     "draw": 27,
+     "away": 30,
+     "btts": 49,
+     "over25": 45,
+     "over35": 23,
+     "xg_home": 1.38,
+     "xg_away": 1.08
+    }
+   }
+  },
+  {
+   "id": 562080,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 348,
+    "name": "Charlton Athletic FC",
+    "crest": "https://crests.football-data.org/348.png"
+   },
+   "away": {
+    "id": 343,
+    "name": "Middlesbrough FC",
+    "crest": "https://crests.football-data.org/343.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 17,
+     "points": 25,
+     "playedGames": 22,
+     "goalDifference": -9
+    },
+    "away": {
+     "position": 1,
+     "points": 45,
+     "playedGames": 22,
+     "goalDifference": 17
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 58,
+     "form": "LWLDD"
+    },
+    "away": {
+     "n": 11,
+     "gf": 1.73,
+     "ga": 0.73,
+     "btts": 36,
+     "over25": 36,
+     "form": "LDWWW"
+    },
+    "form_home": "LWLDD",
+    "form_away": "LDWWW",
+    "model": {
+     "home": 23,
+     "draw": 25,
+     "away": 52,
+     "btts": 49,
+     "over25": 46,
+     "over35": 25,
+     "xg_home": 0.95,
+     "xg_away": 1.57
+    }
+   }
+  },
+  {
+   "id": 562082,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 346,
+    "name": "Watford FC",
+    "crest": "https://crests.football-data.org/346.png"
+   },
+   "away": {
+    "id": 68,
+    "name": "Norwich City FC",
+    "crest": "https://crests.football-data.org/68.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 20,
+     "points": 20,
+     "playedGames": 22,
+     "goalDifference": -16
+    },
+    "away": {
+     "position": 9,
+     "points": 32,
+     "playedGames": 22,
+     "goalDifference": 11
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 11,
+     "gf": 1.09,
+     "ga": 1.73,
+     "btts": 45,
+     "over25": 55,
+     "form": "DLDLW"
+    },
+    "away": {
+     "n": 13,
+     "gf": 2.23,
+     "ga": 1.23,
+     "btts": 85,
+     "over25": 77,
+     "form": "DDDDW"
+    },
+    "form_home": "DLDLW",
+    "form_away": "DDDDW",
+    "model": {
+     "home": 22,
+     "draw": 22,
+     "away": 56,
+     "btts": 59,
+     "over25": 61,
+     "over35": 38,
+     "xg_home": 1.16,
+     "xg_away": 1.98
+    }
+   }
+  },
+  {
+   "id": 562084,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 27,
+   "home": {
+    "id": 59,
+    "name": "Blackburn Rovers FC",
+    "crest": "https://crests.football-data.org/59.png"
+   },
+   "away": {
+    "id": 72,
+    "name": "Swansea City AFC",
+    "crest": "https://crests.football-data.org/72.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 15,
+     "points": 29,
+     "playedGames": 22,
+     "goalDifference": -3
+    },
+    "away": {
+     "position": 7,
+     "points": 35,
+     "playedGames": 22,
+     "goalDifference": 7
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.67,
+     "btts": 58,
+     "over25": 67,
+     "form": "WLDLL"
+    },
+    "away": {
+     "n": 13,
+     "gf": 1.69,
+     "ga": 1.62,
+     "btts": 69,
+     "over25": 77,
+     "form": "WWLDD"
+    },
+    "form_home": "WLDLL",
+    "form_away": "WWLDD",
+    "model": {
+     "home": 34,
+     "draw": 23,
+     "away": 43,
+     "btts": 63,
+     "over25": 61,
+     "over35": 39,
+     "xg_home": 1.48,
+     "xg_away": 1.68
+    }
+   }
+  },
+  {
+   "id": 560752,
+   "comp": "Premier League",
+   "comp_code": "PL",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "home": {
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "crest": "https://crests.football-data.org/349.png"
+   },
+   "away": {
+    "id": 322,
+    "name": "Hull City AFC",
+    "crest": "https://crests.football-data.org/322.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 19,
+     "points": 12,
+     "playedGames": 16,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 9,
+     "points": 24,
+     "playedGames": 16,
+     "goalDifference": 6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.12,
+     "ga": 2.19,
+     "btts": 62,
+     "over25": 69,
+     "form": "DLLLL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 1.0,
+     "btts": 50,
+     "over25": 38,
+     "form": "WDWWL"
+    },
+    "form_home": "DLLLL",
+    "form_away": "WDWWL",
+    "model": {
+     "home": 22,
+     "draw": 23,
+     "away": 54,
+     "btts": 54,
+     "over25": 54,
+     "over35": 32,
+     "xg_home": 1.06,
+     "xg_away": 1.78
+    }
+   }
+  },
+  {
+   "id": 560758,
+   "comp": "Premier League",
+   "comp_code": "PL",
+   "area": "England",
+   "date": "2027-01-23T15:00:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "home": {
+    "id": 63,
+    "name": "Fulham FC",
+    "crest": "https://crests.football-data.org/63.png"
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 17,
+     "points": 13,
+     "playedGames": 16,
+     "goalDifference": -8
+    },
+    "away": {
+     "position": 7,
+     "points": 25,
+     "playedGames": 16,
+     "goalDifference": 6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 0.94,
+     "ga": 1.44,
+     "btts": 62,
+     "over25": 38,
+     "form": "LDDLL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.81,
+     "ga": 1.44,
+     "btts": 56,
+     "over25": 62,
+     "form": "DWDWW"
+    },
+    "form_home": "LDDLL",
+    "form_away": "DWDWW",
+    "model": {
+     "home": 28,
+     "draw": 25,
+     "away": 47,
+     "btts": 56,
+     "over25": 53,
+     "over35": 31,
+     "xg_home": 1.19,
+     "xg_away": 1.62
+    }
+   }
+  },
+  {
+   "id": 558768,
+   "comp": "Eredivisie",
+   "comp_code": "DED",
+   "area": "Netherlands",
+   "date": "2027-01-23T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "home": {
+    "id": 678,
+    "name": "AFC Ajax",
+    "crest": "https://crests.football-data.org/678.png"
+   },
+   "away": {
+    "id": 1912,
+    "name": "Telstar 1963",
+    "crest": "https://crests.football-data.org/1912.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 2,
+     "points": 36,
+     "playedGames": 17,
+     "goalDifference": 25
+    },
+    "away": {
+     "position": 16,
+     "points": 14,
+     "playedGames": 17,
+     "goalDifference": -11
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 2.47,
+     "ga": 1.0,
+     "btts": 65,
+     "over25": 71,
+     "form": "WDWWD"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.35,
+     "ga": 2.0,
+     "btts": 65,
+     "over25": 65,
+     "form": "LLDLW"
+    },
+    "form_home": "WDWWD",
+    "form_away": "LLDLW",
+    "model": {
+     "home": 61,
+     "draw": 20,
+     "away": 19,
+     "btts": 62,
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 2.24,
+     "xg_away": 1.18
+    }
+   }
+  },
+  {
+   "id": 559569,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-23T16:15:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 521,
+    "name": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png"
+   },
+   "away": {
+    "id": 1045,
+    "name": "Paris FC",
+    "crest": "https://crests.football-data.org/1045.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 7,
+     "points": 22,
+     "playedGames": 14,
+     "goalDifference": 3
+    },
+    "away": {
+     "position": 3,
+     "points": 24,
+     "playedGames": 14,
+     "goalDifference": 8
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.14,
+     "ga": 0.93,
+     "btts": 50,
+     "over25": 29,
+     "form": "WLLDL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.5,
+     "ga": 0.93,
+     "btts": 36,
+     "over25": 50,
+     "form": "WWLDL"
+    },
+    "form_home": "WLLDL",
+    "form_away": "WWLDL",
+    "model": {
+     "home": 31,
+     "draw": 29,
+     "away": 40,
+     "btts": 45,
+     "over25": 39,
+     "over35": 19,
+     "xg_home": 1.03,
+     "xg_away": 1.22
+    }
+   }
+  },
+  {
+   "id": 558431,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-23T17:00:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png"
+   },
+   "away": {
+    "id": 454,
+    "name": "Venezia FC",
+    "crest": "https://crests.football-data.org/454.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 2,
+     "points": 37,
+     "playedGames": 16,
+     "goalDifference": 23
+    },
+    "away": {
+     "position": 19,
+     "points": 11,
+     "playedGames": 16,
+     "goalDifference": -17
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 3.0,
+     "ga": 1.56,
+     "btts": 69,
+     "over25": 81,
+     "form": "DWDDW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 0.69,
+     "ga": 1.75,
+     "btts": 38,
+     "over25": 44,
+     "form": "LDWDL"
+    },
+    "form_home": "DWDDW",
+    "form_away": "LDWDL",
+    "model": {
+     "home": 65,
+     "draw": 18,
+     "away": 17,
+     "btts": 61,
+     "over25": 68,
+     "over35": 46,
+     "xg_home": 2.38,
+     "xg_away": 1.12
+    }
+   }
+  },
+  {
+   "id": 560756,
+   "comp": "Premier League",
+   "comp_code": "PL",
+   "area": "England",
+   "date": "2027-01-23T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "home": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png"
+   },
+   "away": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "crest": "https://crests.football-data.org/67.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 1,
+     "points": 37,
+     "playedGames": 16,
+     "goalDifference": 14
+    },
+    "away": {
+     "position": 8,
+     "points": 25,
+     "playedGames": 16,
+     "goalDifference": 4
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.75,
+     "ga": 0.88,
+     "btts": 50,
+     "over25": 50,
+     "form": "DDDWW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.56,
+     "ga": 1.31,
+     "btts": 56,
+     "over25": 56,
+     "form": "WWLWW"
+    },
+    "form_home": "DDDWW",
+    "form_away": "WWLWW",
+    "model": {
+     "home": 44,
+     "draw": 25,
+     "away": 30,
+     "btts": 55,
+     "over25": 52,
+     "over35": 30,
+     "xg_home": 1.53,
+     "xg_away": 1.22
+    }
+   }
+  },
+  {
+   "id": 565930,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-23T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "away": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 14,
+     "points": 17,
+     "playedGames": 14,
+     "goalDifference": -15
+    },
+    "away": {
+     "position": 3,
+     "points": 30,
+     "playedGames": 14,
+     "goalDifference": 10
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.0,
+     "ga": 2.07,
+     "btts": 50,
+     "over25": 64,
+     "form": "LDWLD"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.64,
+     "ga": 0.93,
+     "btts": 43,
+     "over25": 50,
+     "form": "WLWWL"
+    },
+    "form_home": "LDWLD",
+    "form_away": "WLWWL",
+    "model": {
+     "home": 19,
+     "draw": 22,
+     "away": 58,
+     "btts": 52,
+     "over25": 54,
+     "over35": 31,
+     "xg_home": 0.97,
+     "xg_away": 1.85
+    }
+   }
+  },
+  {
+   "id": 558766,
+   "comp": "Eredivisie",
+   "comp_code": "DED",
+   "area": "Netherlands",
+   "date": "2027-01-23T19:00:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "home": {
+    "id": 666,
+    "name": "FC Twente '65",
+    "crest": "https://crests.football-data.org/666.png"
+   },
+   "away": {
+    "id": 673,
+    "name": "SC Heerenveen",
+    "crest": "https://crests.football-data.org/673.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 4,
+     "points": 33,
+     "playedGames": 16,
+     "goalDifference": 22
+    },
+    "away": {
+     "position": 3,
+     "points": 34,
+     "playedGames": 17,
+     "goalDifference": 15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 2.44,
+     "ga": 1.06,
+     "btts": 62,
+     "over25": 62,
+     "form": "DWWLW"
+    },
+    "away": {
+     "n": 17,
+     "gf": 2.0,
+     "ga": 1.12,
+     "btts": 47,
+     "over25": 65,
+     "form": "WWWWD"
+    },
+    "form_home": "DWWLW",
+    "form_away": "WWWWD",
+    "model": {
+     "home": 44,
+     "draw": 23,
+     "away": 33,
+     "btts": 65,
+     "over25": 64,
+     "over35": 42,
+     "xg_home": 1.78,
+     "xg_away": 1.53
+    }
+   }
+  },
+  {
+   "id": 559570,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-23T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png"
+   },
+   "away": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "crest": "https://crests.football-data.org/512.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 10,
+     "points": 20,
+     "playedGames": 14,
+     "goalDifference": 5
+    },
+    "away": {
+     "position": 9,
+     "points": 21,
+     "playedGames": 14,
+     "goalDifference": 6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.79,
+     "ga": 1.43,
+     "btts": 79,
+     "over25": 71,
+     "form": "LDWLW"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.64,
+     "ga": 1.21,
+     "btts": 57,
+     "over25": 50,
+     "form": "WWWLL"
+    },
+    "form_home": "LDWLW",
+    "form_away": "WWWLL",
+    "model": {
+     "home": 37,
+     "draw": 24,
+     "away": 39,
+     "btts": 61,
+     "over25": 58,
+     "over35": 36,
+     "xg_home": 1.5,
+     "xg_away": 1.53
+    }
+   }
+  },
+  {
+   "id": 559571,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-23T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png"
+   },
+   "away": {
+    "id": 519,
+    "name": "AJ Auxerre",
+    "crest": "https://crests.football-data.org/519.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 1,
+     "points": 35,
+     "playedGames": 14,
+     "goalDifference": 19
+    },
+    "away": {
+     "position": 16,
+     "points": 13,
+     "playedGames": 14,
+     "goalDifference": -13
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 2.21,
+     "ga": 0.86,
+     "btts": 57,
+     "over25": 57,
+     "form": "WWWWW"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.14,
+     "ga": 2.07,
+     "btts": 79,
+     "over25": 50,
+     "form": "LDLDD"
+    },
+    "form_home": "WWWWW",
+    "form_away": "LDLDD",
+    "model": {
+     "home": 63,
+     "draw": 20,
+     "away": 17,
+     "btts": 56,
+     "over25": 61,
+     "over35": 38,
+     "xg_home": 2.14,
+     "xg_away": 1.0
+    }
+   }
+  },
+  {
+   "id": 559574,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-23T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 535,
+    "name": "Le Mans FC",
+    "crest": "https://crests.football-data.org/535.png"
+   },
+   "away": {
+    "id": 532,
+    "name": "Angers SCO",
+    "crest": "https://crests.football-data.org/532.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 15,
+     "playedGames": 14,
+     "goalDifference": -7
+    },
+    "away": {
+     "position": 17,
+     "points": 11,
+     "playedGames": 14,
+     "goalDifference": -17
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.21,
+     "ga": 1.71,
+     "btts": 71,
+     "over25": 57,
+     "form": "DWWDL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 0.93,
+     "ga": 2.14,
+     "btts": 43,
+     "over25": 50,
+     "form": "LLLLW"
+    },
+    "form_home": "DWWDL",
+    "form_away": "LLLLW",
+    "model": {
+     "home": 46,
+     "draw": 24,
+     "away": 30,
+     "btts": 60,
+     "over25": 58,
+     "over35": 35,
+     "xg_home": 1.68,
+     "xg_away": 1.32
+    }
+   }
+  },
+  {
+   "id": 559575,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-23T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "home": {
+    "id": 511,
+    "name": "Toulouse FC",
+    "crest": "https://crests.football-data.org/511.png"
+   },
+   "away": {
+    "id": 522,
+    "name": "OGC Nice",
+    "crest": "https://crests.football-data.org/522.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 18,
+     "playedGames": 14,
+     "goalDifference": 0
+    },
+    "away": {
+     "position": 11,
+     "points": 20,
+     "playedGames": 14,
+     "goalDifference": 3
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.43,
+     "ga": 1.43,
+     "btts": 57,
+     "over25": 50,
+     "form": "WDWLD"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.57,
+     "ga": 1.36,
+     "btts": 64,
+     "over25": 64,
+     "form": "WLWLL"
+    },
+    "form_home": "WDWLD",
+    "form_away": "WLWLL",
+    "model": {
+     "home": 35,
+     "draw": 25,
+     "away": 40,
+     "btts": 58,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.4,
+     "xg_away": 1.5
+    }
+   }
+  },
+  {
+   "id": 558434,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-23T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 100,
+    "name": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png"
+   },
+   "away": {
+    "id": 115,
+    "name": "Udinese Calcio",
+    "crest": "https://crests.football-data.org/115.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 4,
+     "points": 33,
+     "playedGames": 16,
+     "goalDifference": 24
+    },
+    "away": {
+     "position": 18,
+     "points": 12,
+     "playedGames": 16,
+     "goalDifference": -15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 2.56,
+     "ga": 1.06,
+     "btts": 44,
+     "over25": 75,
+     "form": "WWLLL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.12,
+     "ga": 2.06,
+     "btts": 56,
+     "over25": 56,
+     "form": "DWLLW"
+    },
+    "form_home": "WWLLL",
+    "form_away": "DWLLW",
+    "model": {
+     "home": 65,
+     "draw": 19,
+     "away": 17,
+     "btts": 60,
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 2.31,
+     "xg_away": 1.09
+    }
+   }
+  },
+  {
+   "id": 560760,
+   "comp": "Premier League",
+   "comp_code": "PL",
+   "area": "England",
+   "date": "2027-01-23T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "home": {
+    "id": 397,
+    "name": "Brighton & Hove Albion FC",
+    "crest": "https://crests.football-data.org/397.png"
+   },
+   "away": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 3,
+     "points": 30,
+     "playedGames": 16,
+     "goalDifference": 21
+    },
+    "away": {
+     "position": 2,
+     "points": 31,
+     "playedGames": 16,
+     "goalDifference": 11
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 2.0,
+     "ga": 0.69,
+     "btts": 19,
+     "over25": 44,
+     "form": "LDDWW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 2.0,
+     "ga": 1.31,
+     "btts": 69,
+     "over25": 62,
+     "form": "DWDDW"
+    },
+    "form_home": "LDDWW",
+    "form_away": "DWDDW",
+    "model": {
+     "home": 45,
+     "draw": 24,
+     "away": 31,
+     "btts": 60,
+     "over25": 58,
+     "over35": 35,
+     "xg_home": 1.66,
+     "xg_away": 1.34
+    }
+   }
+  },
+  {
+   "id": 567419,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 9136,
+    "name": "CF Estrela da Amadora",
+    "crest": "https://crests.football-data.org/9136.png"
+   },
+   "away": {
+    "id": 7822,
+    "name": "FC Alverca",
+    "crest": "https://crests.football-data.org/7822.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 14,
+     "points": 15,
+     "playedGames": 15,
+     "goalDifference": -5
+    },
+    "away": {
+     "position": 9,
+     "points": 18,
+     "playedGames": 15,
+     "goalDifference": 0
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.8,
+     "btts": 73,
+     "over25": 60,
+     "form": "LDWLD"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.4,
+     "ga": 1.4,
+     "btts": 67,
+     "over25": 53,
+     "form": "DWWLL"
+    },
+    "form_home": "LDWLD",
+    "form_away": "DWWLL",
+    "model": {
+     "home": 34,
+     "draw": 24,
+     "away": 42,
+     "btts": 61,
+     "over25": 58,
+     "over35": 36,
+     "xg_home": 1.44,
+     "xg_away": 1.6
+    }
+   }
+  },
+  {
+   "id": 567420,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 583,
+    "name": "Moreirense FC",
+    "crest": "https://crests.football-data.org/583.png"
+   },
+   "away": {
+    "id": 712,
+    "name": "FC Arouca",
+    "crest": "https://crests.football-data.org/712.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 16,
+     "playedGames": 15,
+     "goalDifference": -9
+    },
+    "away": {
+     "position": 7,
+     "points": 23,
+     "playedGames": 15,
+     "goalDifference": 4
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.2,
+     "ga": 1.8,
+     "btts": 60,
+     "over25": 60,
+     "form": "LLLDD"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.13,
+     "ga": 0.87,
+     "btts": 40,
+     "over25": 33,
+     "form": "LDLDD"
+    },
+    "form_home": "LLLDD",
+    "form_away": "LDLDD",
+    "model": {
+     "home": 27,
+     "draw": 26,
+     "away": 47,
+     "btts": 50,
+     "over25": 46,
+     "over35": 24,
+     "xg_home": 1.03,
+     "xg_away": 1.46
+    }
+   }
+  },
+  {
+   "id": 567421,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 582,
+    "name": "GD Estoril Praia",
+    "crest": "https://crests.football-data.org/582.png"
+   },
+   "away": {
+    "id": 5529,
+    "name": "CD Nacional",
+    "crest": "https://crests.football-data.org/5529.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 18,
+     "points": 6,
+     "playedGames": 14,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 11,
+     "points": 17,
+     "playedGames": 15,
+     "goalDifference": -10
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLDWL"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.0,
+     "ga": 1.67,
+     "btts": 40,
+     "over25": 47,
+     "form": "WWLWD"
+    },
+    "form_home": "LLDWL",
+    "form_away": "WWLWD",
+    "model": {
+     "home": 30,
+     "draw": 26,
+     "away": 43,
+     "btts": 52,
+     "over25": 48,
+     "over35": 26,
+     "xg_home": 1.16,
+     "xg_away": 1.43
+    }
+   }
+  },
+  {
+   "id": 567422,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 503,
+    "name": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png"
+   },
+   "away": {
+    "id": 496,
+    "name": "Rio Ave FC",
+    "crest": "https://crests.football-data.org/496.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 1,
+     "points": 43,
+     "playedGames": 15,
+     "goalDifference": 26
+    },
+    "away": {
+     "position": 15,
+     "points": 12,
+     "playedGames": 15,
+     "goalDifference": -17
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 2.53,
+     "ga": 0.8,
+     "btts": 53,
+     "over25": 67,
+     "form": "WWDWW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.0,
+     "ga": 2.13,
+     "btts": 40,
+     "over25": 60,
+     "form": "LDDWL"
+    },
+    "form_home": "WWDWW",
+    "form_away": "LDDWL",
+    "model": {
+     "home": 69,
+     "draw": 18,
+     "away": 13,
+     "btts": 54,
+     "over25": 63,
+     "over35": 40,
+     "xg_home": 2.33,
+     "xg_away": 0.9
+    }
+   }
+  },
+  {
+   "id": 567423,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 1903,
+    "name": "Sport Lisboa e Benfica",
+    "crest": "https://crests.football-data.org/1903.png"
+   },
+   "away": {
+    "id": 6618,
+    "name": "Casa Pia AC",
+    "crest": "https://crests.football-data.org/6618.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 2,
+     "points": 40,
+     "playedGames": 15,
+     "goalDifference": 32
+    },
+    "away": {
+     "position": 16,
+     "points": 11,
+     "playedGames": 15,
+     "goalDifference": -15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 3.07,
+     "ga": 0.93,
+     "btts": 53,
+     "over25": 87,
+     "form": "WWWWW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 0.67,
+     "ga": 1.67,
+     "btts": 40,
+     "over25": 27,
+     "form": "DDDLD"
+    },
+    "form_home": "WWWWW",
+    "form_away": "DDDLD",
+    "model": {
+     "home": 72,
+     "draw": 17,
+     "away": 11,
+     "btts": 50,
+     "over25": 61,
+     "over35": 39,
+     "xg_home": 2.37,
+     "xg_away": 0.8
+    }
+   }
+  },
+  {
+   "id": 567424,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 5530,
+    "name": "CD Santa Clara",
+    "crest": "https://crests.football-data.org/5530.png"
+   },
+   "away": {
+    "id": 5527,
+    "name": "Académico de Viseu FC",
+    "crest": "https://crests.football-data.org/5527.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 4,
+     "points": 26,
+     "playedGames": 15,
+     "goalDifference": 8
+    },
+    "away": {
+     "position": 8,
+     "points": 21,
+     "playedGames": 15,
+     "goalDifference": -2
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.4,
+     "ga": 0.87,
+     "btts": 47,
+     "over25": 40,
+     "form": "LWDLD"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
+    },
+    "form_home": "LWDLD",
+    "form_away": "LLLDL",
+    "model": {
+     "home": 45,
+     "draw": 26,
+     "away": 29,
+     "btts": 51,
+     "over25": 47,
+     "over35": 25,
+     "xg_home": 1.44,
+     "xg_away": 1.1
+    }
+   }
+  },
+  {
+   "id": 567425,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 5575,
+    "name": "CS Marítimo",
+    "crest": "https://crests.football-data.org/5575.png"
+   },
+   "away": {
+    "id": 5531,
+    "name": "FC Famalicão",
+    "crest": "https://crests.football-data.org/5531.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 17,
+     "points": 9,
+     "playedGames": 14,
+     "goalDifference": -15
+    },
+    "away": {
+     "position": 10,
+     "points": 17,
+     "playedGames": 15,
+     "goalDifference": -2
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.0,
+     "ga": 2.07,
+     "btts": 71,
+     "over25": 71,
+     "form": "LLLLD"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.53,
+     "ga": 1.67,
+     "btts": 53,
+     "over25": 67,
+     "form": "WLWDL"
+    },
+    "form_home": "LLLLD",
+    "form_away": "WLWDL",
+    "model": {
+     "home": 29,
+     "draw": 23,
+     "away": 48,
+     "btts": 62,
+     "over25": 61,
+     "over35": 38,
+     "xg_home": 1.33,
+     "xg_away": 1.8
+    }
+   }
+  },
+  {
+   "id": 567426,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 5533,
+    "name": "Gil Vicente FC",
+    "crest": "https://crests.football-data.org/5533.png"
+   },
+   "away": {
+    "id": 5613,
+    "name": "Sporting Clube de Braga",
+    "crest": "https://crests.football-data.org/5613.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 6,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 1
+    },
+    "away": {
+     "position": 5,
+     "points": 24,
+     "playedGames": 15,
+     "goalDifference": 3
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.0,
+     "ga": 0.93,
+     "btts": 33,
+     "over25": 33,
+     "form": "WWLLW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.47,
+     "ga": 1.27,
+     "btts": 60,
+     "over25": 60,
+     "form": "WDWLW"
+    },
+    "form_home": "WWLLW",
+    "form_away": "WDWLW",
+    "model": {
+     "home": 34,
+     "draw": 28,
+     "away": 38,
+     "btts": 47,
+     "over25": 41,
+     "over35": 21,
+     "xg_home": 1.14,
+     "xg_away": 1.2
+    }
+   }
+  },
+  {
+   "id": 567427,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 19,
+   "home": {
+    "id": 5543,
+    "name": "Vitória SC",
+    "crest": "https://crests.football-data.org/5543.png"
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 15,
+     "playedGames": 15,
+     "goalDifference": 0
+    },
+    "away": {
+     "position": 3,
+     "points": 33,
+     "playedGames": 15,
+     "goalDifference": 18
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.0,
+     "ga": 1.0,
+     "btts": 47,
+     "over25": 33,
+     "form": "LDDWD"
+    },
+    "away": {
+     "n": 15,
+     "gf": 2.27,
+     "ga": 1.07,
+     "btts": 60,
+     "over25": 67,
+     "form": "WLWWW"
+    },
+    "form_home": "LDDWD",
+    "form_away": "WLWWW",
+    "model": {
+     "home": 24,
+     "draw": 25,
+     "away": 51,
+     "btts": 52,
+     "over25": 50,
+     "over35": 28,
+     "xg_home": 1.04,
+     "xg_away": 1.64
+    }
+   }
+  },
+  {
+   "id": 564828,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png"
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 2,
+     "points": 43,
+     "playedGames": 18,
+     "goalDifference": 33
+    },
+    "away": {
+     "position": 4,
+     "points": 31,
+     "playedGames": 17,
+     "goalDifference": 4
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 18,
+     "gf": 2.61,
+     "ga": 0.78,
+     "btts": 56,
+     "over25": 83,
+     "form": "LWDWW"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.71,
+     "ga": 1.47,
+     "btts": 59,
+     "over25": 41,
+     "form": "DLWDL"
+    },
+    "form_home": "LWDWW",
+    "form_away": "DLWDL",
+    "model": {
+     "home": 56,
+     "draw": 21,
+     "away": 23,
+     "btts": 62,
+     "over25": 64,
+     "over35": 42,
+     "xg_home": 2.04,
+     "xg_away": 1.25
+    }
+   }
+  },
+  {
+   "id": 564829,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 82,
+    "name": "Getafe CF",
+    "crest": "https://crests.football-data.org/82.png"
+   },
+   "away": {
+    "id": 79,
+    "name": "CA Osasuna",
+    "crest": "https://crests.football-data.org/79.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 16,
+     "points": 16,
+     "playedGames": 17,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 14,
+     "points": 19,
+     "playedGames": 17,
+     "goalDifference": -15
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 0.53,
+     "ga": 1.53,
+     "btts": 24,
+     "over25": 35,
+     "form": "LDLLW"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.0,
+     "ga": 1.88,
+     "btts": 47,
+     "over25": 41,
+     "form": "WDWLL"
+    },
+    "form_home": "LDLLW",
+    "form_away": "WDWLL",
+    "model": {
+     "home": 35,
+     "draw": 27,
+     "away": 38,
+     "btts": 50,
+     "over25": 45,
+     "over35": 24,
+     "xg_home": 1.21,
+     "xg_away": 1.27
+    }
+   }
+  },
+  {
+   "id": 564830,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 95,
+    "name": "Valencia CF",
+    "crest": "https://crests.football-data.org/95.png"
+   },
+   "away": {
+    "id": 559,
+    "name": "Sevilla FC",
+    "crest": "https://crests.football-data.org/559.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 15,
+     "points": 17,
+     "playedGames": 17,
+     "goalDifference": -10
+    },
+    "away": {
+     "position": 5,
+     "points": 29,
+     "playedGames": 17,
+     "goalDifference": 9
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 0.88,
+     "ga": 1.47,
+     "btts": 35,
+     "over25": 47,
+     "form": "WDWDL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.88,
+     "ga": 1.35,
+     "btts": 65,
+     "over25": 59,
+     "form": "DWWDW"
+    },
+    "form_home": "WDWDL",
+    "form_away": "DWWDW",
+    "model": {
+     "home": 25,
+     "draw": 24,
+     "away": 50,
+     "btts": 55,
+     "over25": 53,
+     "over35": 31,
+     "xg_home": 1.11,
+     "xg_away": 1.67
+    }
+   }
+  },
+  {
+   "id": 564831,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 285,
+    "name": "Elche CF",
+    "crest": "https://crests.football-data.org/285.png"
+   },
+   "away": {
+    "id": 87,
+    "name": "Rayo Vallecano de Madrid",
+    "crest": "https://crests.football-data.org/87.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 19,
+     "points": 12,
+     "playedGames": 17,
+     "goalDifference": -11
+    },
+    "away": {
+     "position": 11,
+     "points": 21,
+     "playedGames": 17,
+     "goalDifference": -11
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.0,
+     "ga": 1.65,
+     "btts": 47,
+     "over25": 41,
+     "form": "DLLDL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.24,
+     "ga": 1.88,
+     "btts": 59,
+     "over25": 59,
+     "form": "WWLLW"
+    },
+    "form_home": "DLLDL",
+    "form_away": "WWLLW",
+    "model": {
+     "home": 37,
+     "draw": 25,
+     "away": 38,
+     "btts": 58,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.44,
+     "xg_away": 1.44
+    }
+   }
+  },
+  {
+   "id": 564832,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 263,
+    "name": "Deportivo Alavés",
+    "crest": "https://crests.football-data.org/263.png"
+   },
+   "away": {
+    "id": 81,
+    "name": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 9,
+     "points": 24,
+     "playedGames": 17,
+     "goalDifference": 3
+    },
+    "away": {
+     "position": 1,
+     "points": 51,
+     "playedGames": 18,
+     "goalDifference": 53
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.59,
+     "ga": 1.41,
+     "btts": 65,
+     "over25": 59,
+     "form": "WWDDW"
+    },
+    "away": {
+     "n": 18,
+     "gf": 3.94,
+     "ga": 1.0,
+     "btts": 67,
+     "over25": 94,
+     "form": "WWWWW"
+    },
+    "form_home": "WWDDW",
+    "form_away": "WWWWW",
+    "model": {
+     "home": 16,
+     "draw": 17,
+     "away": 67,
+     "btts": 68,
+     "over25": 76,
+     "over35": 56,
+     "xg_home": 1.29,
+     "xg_away": 2.67
+    }
+   }
+  },
+  {
+   "id": 564833,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 92,
+    "name": "Real Sociedad de Fútbol",
+    "crest": "https://crests.football-data.org/92.png"
+   },
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "crest": "https://crests.football-data.org/84.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 8,
+     "points": 25,
+     "playedGames": 18,
+     "goalDifference": -9
+    },
+    "away": {
+     "position": 20,
+     "points": 5,
+     "playedGames": 17,
+     "goalDifference": -28
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 18,
+     "gf": 1.56,
+     "ga": 2.06,
+     "btts": 61,
+     "over25": 78,
+     "form": "LLLWL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 0.88,
+     "ga": 2.53,
+     "btts": 65,
+     "over25": 53,
+     "form": "LLLLL"
+    },
+    "form_home": "LLLWL",
+    "form_away": "LLLLL",
+    "model": {
+     "home": 51,
+     "draw": 21,
+     "away": 28,
+     "btts": 67,
+     "over25": 68,
+     "over35": 47,
+     "xg_home": 2.04,
+     "xg_away": 1.47
+    }
+   }
+  },
+  {
+   "id": 564834,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 5335,
+    "name": "Real Racing Club de Santander",
+    "crest": "https://crests.football-data.org/5335.png"
+   },
+   "away": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "crest": "https://crests.football-data.org/558.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 21,
+     "playedGames": 17,
+     "goalDifference": -15
+    },
+    "away": {
+     "position": 17,
+     "points": 14,
+     "playedGames": 17,
+     "goalDifference": -7
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.47,
+     "ga": 2.35,
+     "btts": 71,
+     "over25": 82,
+     "form": "WWLDL"
+    },
+    "away": {
+     "n": 17,
+     "gf": 0.82,
+     "ga": 1.24,
+     "btts": 47,
+     "over25": 41,
+     "form": "LLLDL"
+    },
+    "form_home": "WWLDL",
+    "form_away": "LLLDL",
+    "model": {
+     "home": 33,
+     "draw": 24,
+     "away": 43,
+     "btts": 59,
+     "over25": 56,
+     "over35": 34,
+     "xg_home": 1.35,
+     "xg_away": 1.58
+    }
+   }
+  },
+  {
+   "id": 564835,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 77,
+    "name": "Athletic Club",
+    "crest": "https://crests.football-data.org/77.png"
+   },
+   "away": {
+    "id": 88,
+    "name": "Levante UD",
+    "crest": "https://crests.football-data.org/88.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 6,
+     "points": 27,
+     "playedGames": 17,
+     "goalDifference": 10
+    },
+    "away": {
+     "position": 18,
+     "points": 13,
+     "playedGames": 17,
+     "goalDifference": -9
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.65,
+     "ga": 1.06,
+     "btts": 53,
+     "over25": 47,
+     "form": "WDWDW"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.29,
+     "ga": 1.82,
+     "btts": 65,
+     "over25": 59,
+     "form": "DLLDL"
+    },
+    "form_home": "WDWDW",
+    "form_away": "DLLDL",
+    "model": {
+     "home": 50,
+     "draw": 24,
+     "away": 26,
+     "btts": 57,
+     "over25": 56,
+     "over35": 33,
+     "xg_home": 1.73,
+     "xg_away": 1.18
+    }
+   }
+  },
+  {
+   "id": 564836,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 80,
+    "name": "RCD Espanyol de Barcelona",
+    "crest": "https://crests.football-data.org/80.png"
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 10,
+     "points": 21,
+     "playedGames": 17,
+     "goalDifference": 2
+    },
+    "away": {
+     "position": 7,
+     "points": 27,
+     "playedGames": 17,
+     "goalDifference": 8
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.12,
+     "ga": 1.0,
+     "btts": 53,
+     "over25": 41,
+     "form": "WDDDW"
+    },
+    "away": {
+     "n": 17,
+     "gf": 1.71,
+     "ga": 1.24,
+     "btts": 65,
+     "over25": 65,
+     "form": "LWWWW"
+    },
+    "form_home": "WDDDW",
+    "form_away": "LWWWW",
+    "model": {
+     "home": 33,
+     "draw": 27,
+     "away": 41,
+     "btts": 51,
+     "over25": 47,
+     "over35": 25,
+     "xg_home": 1.18,
+     "xg_away": 1.35
+    }
+   }
+  },
+  {
+   "id": 564837,
+   "comp": "Primera Division",
+   "comp_code": "PD",
+   "area": "Spain",
+   "date": "2027-01-24T00:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "home": {
+    "id": 560,
+    "name": "RC Deportivo La Coruña",
+    "crest": "https://crests.football-data.org/560.png"
+   },
+   "away": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 19,
+     "playedGames": 17,
+     "goalDifference": -7
+    },
+    "away": {
+     "position": 3,
+     "points": 38,
+     "playedGames": 18,
+     "goalDifference": 17
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.18,
+     "ga": 1.59,
+     "btts": 76,
+     "over25": 47,
+     "form": "LLWDL"
+    },
+    "away": {
+     "n": 18,
+     "gf": 2.17,
+     "ga": 1.22,
+     "btts": 50,
+     "over25": 72,
+     "form": "WLLDW"
+    },
+    "form_home": "LLWDL",
+    "form_away": "WLLDW",
+    "model": {
+     "home": 24,
+     "draw": 23,
+     "away": 53,
+     "btts": 59,
+     "over25": 59,
+     "over35": 37,
+     "xg_home": 1.2,
+     "xg_away": 1.88
     }
    }
   }
