@@ -1,341 +1,6 @@
 {
- "updated": "2026-12-25T18:44:34.975869Z",
+ "updated": "2026-12-26T00:51:58.815252Z",
  "matches": [
-  {
-   "id": 558482,
-   "comp": "Serie A",
-   "comp_code": "SA",
-   "area": "Italy",
-   "date": "2026-12-18T17:30:00Z",
-   "status": "FINISHED",
-   "matchday": 16,
-   "home": {
-    "id": 470,
-    "name": "Frosinone Calcio",
-    "crest": "https://crests.football-data.org/470.png"
-   },
-   "away": {
-    "id": 110,
-    "name": "SS Lazio",
-    "crest": "https://crests.football-data.org/110.png"
-   },
-   "score": {
-    "home": 2,
-    "away": 6
-   },
-   "table": {
-    "home": {
-     "position": 7,
-     "points": 27,
-     "playedGames": 16,
-     "goalDifference": 5
-    },
-    "away": {
-     "position": 1,
-     "points": 42,
-     "playedGames": 16,
-     "goalDifference": 25
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 2.31,
-     "ga": 2.0,
-     "btts": 56,
-     "over25": 69,
-     "form": "LWDWL"
-    },
-    "away": {
-     "n": 16,
-     "gf": 2.5,
-     "ga": 0.94,
-     "btts": 69,
-     "over25": 75,
-     "form": "WWDWW"
-    },
-    "form_home": "LWDWL",
-    "form_away": "WWDWW",
-    "model": {
-     "home": 28,
-     "draw": 20,
-     "away": 52,
-     "btts": 72,
-     "over25": 74,
-     "over35": 54,
-     "xg_home": 1.62,
-     "xg_away": 2.25
-    }
-   }
-  },
-  {
-   "id": 558794,
-   "comp": "Eredivisie",
-   "comp_code": "DED",
-   "area": "Netherlands",
-   "date": "2026-12-18T19:00:00Z",
-   "status": "FINISHED",
-   "matchday": 17,
-   "home": {
-    "id": 1912,
-    "name": "Telstar 1963",
-    "crest": "https://crests.football-data.org/1912.png"
-   },
-   "away": {
-    "id": 672,
-    "name": "Willem II Tilburg",
-    "crest": "https://crests.football-data.org/672.png"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "table": {
-    "home": {
-     "position": 16,
-     "points": 14,
-     "playedGames": 17,
-     "goalDifference": -11
-    },
-    "away": {
-     "position": 18,
-     "points": 8,
-     "playedGames": 17,
-     "goalDifference": -31
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 17,
-     "gf": 1.35,
-     "ga": 2.0,
-     "btts": 65,
-     "over25": 65,
-     "form": "LLDLW"
-    },
-    "away": {
-     "n": 17,
-     "gf": 0.82,
-     "ga": 2.65,
-     "btts": 65,
-     "over25": 59,
-     "form": "LDWDL"
-    },
-    "form_home": "LLDLW",
-    "form_away": "LDWDL",
-    "model": {
-     "home": 51,
-     "draw": 22,
-     "away": 27,
-     "btts": 65,
-     "over25": 66,
-     "over35": 44,
-     "xg_home": 2.0,
-     "xg_away": 1.41
-    }
-   }
-  },
-  {
-   "id": 565894,
-   "comp": "Bundesliga",
-   "comp_code": "BL1",
-   "area": "Germany",
-   "date": "2026-12-18T19:30:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "home": {
-    "id": 5,
-    "name": "FC Bayern München",
-    "crest": "https://crests.football-data.org/5.png"
-   },
-   "away": {
-    "id": 12,
-    "name": "SV Werder Bremen",
-    "crest": "https://crests.football-data.org/12.png"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "table": {
-    "home": {
-     "position": 4,
-     "points": 29,
-     "playedGames": 14,
-     "goalDifference": 21
-    },
-    "away": {
-     "position": 9,
-     "points": 19,
-     "playedGames": 14,
-     "goalDifference": 0
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 14,
-     "gf": 2.43,
-     "ga": 0.93,
-     "btts": 64,
-     "over25": 64,
-     "form": "DDWLW"
-    },
-    "away": {
-     "n": 14,
-     "gf": 1.79,
-     "ga": 1.79,
-     "btts": 64,
-     "over25": 71,
-     "form": "WDLLL"
-    },
-    "form_home": "DDWLW",
-    "form_away": "WDLLL",
-    "model": {
-     "home": 55,
-     "draw": 21,
-     "away": 24,
-     "btts": 65,
-     "over25": 67,
-     "over35": 46,
-     "xg_home": 2.11,
-     "xg_away": 1.36
-    }
-   }
-  },
-  {
-   "id": 558486,
-   "comp": "Serie A",
-   "comp_code": "SA",
-   "area": "Italy",
-   "date": "2026-12-18T19:45:00Z",
-   "status": "FINISHED",
-   "matchday": 16,
-   "home": {
-    "id": 5890,
-    "name": "US Lecce",
-    "crest": "https://crests.football-data.org/5890.png"
-   },
-   "away": {
-    "id": 108,
-    "name": "FC Internazionale Milano",
-    "crest": "https://crests.football-data.org/108.png"
-   },
-   "score": {
-    "home": 1,
-    "away": 5
-   },
-   "table": {
-    "home": {
-     "position": 16,
-     "points": 13,
-     "playedGames": 16,
-     "goalDifference": -18
-    },
-    "away": {
-     "position": 2,
-     "points": 37,
-     "playedGames": 16,
-     "goalDifference": 23
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 0.94,
-     "ga": 2.06,
-     "btts": 44,
-     "over25": 62,
-     "form": "LLWLL"
-    },
-    "away": {
-     "n": 16,
-     "gf": 3.0,
-     "ga": 1.56,
-     "btts": 69,
-     "over25": 81,
-     "form": "DWDDW"
-    },
-    "form_home": "LLWLL",
-    "form_away": "DWDDW",
-    "model": {
-     "home": 17,
-     "draw": 18,
-     "away": 65,
-     "btts": 66,
-     "over25": 73,
-     "over35": 52,
-     "xg_home": 1.25,
-     "xg_away": 2.53
-    }
-   }
-  },
-  {
-   "id": 562021,
-   "comp": "Championship",
-   "comp_code": "ELC",
-   "area": "England",
-   "date": "2026-12-18T20:00:00Z",
-   "status": "FINISHED",
-   "matchday": 22,
-   "home": {
-    "id": 74,
-    "name": "West Bromwich Albion FC",
-    "crest": "https://crests.football-data.org/74.png"
-   },
-   "away": {
-    "id": 356,
-    "name": "Sheffield United FC",
-    "crest": "https://crests.football-data.org/356.png"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "table": {
-    "home": {
-     "position": 3,
-     "points": 42,
-     "playedGames": 22,
-     "goalDifference": 14
-    },
-    "away": {
-     "position": 10,
-     "points": 32,
-     "playedGames": 22,
-     "goalDifference": 7
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
-    },
-    "away": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
-    },
-    "form_home": "WWDLW",
-    "form_away": "DDDWL",
-    "model": {
-     "home": 42,
-     "draw": 26,
-     "away": 32,
-     "btts": 53,
-     "over25": 49,
-     "over35": 27,
-     "xg_home": 1.42,
-     "xg_away": 1.19
-    }
-   }
-  },
   {
    "id": 562014,
    "comp": "Championship",
@@ -28071,6 +27736,140 @@
      "over35": 22,
      "xg_home": 1.53,
      "xg_away": 0.88
+    }
+   }
+  },
+  {
+   "id": 558438,
+   "comp": "Serie A",
+   "comp_code": "SA",
+   "area": "Italy",
+   "date": "2027-01-25T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 5911,
+    "name": "AC Monza",
+    "crest": "https://crests.football-data.org/5911.png"
+   },
+   "away": {
+    "id": 110,
+    "name": "SS Lazio",
+    "crest": "https://crests.football-data.org/110.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 19,
+     "playedGames": 16,
+     "goalDifference": -5
+    },
+    "away": {
+     "position": 1,
+     "points": 42,
+     "playedGames": 16,
+     "goalDifference": 25
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.62,
+     "ga": 1.94,
+     "btts": 69,
+     "over25": 81,
+     "form": "WLWWW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 2.5,
+     "ga": 0.94,
+     "btts": 69,
+     "over25": 75,
+     "form": "WWDWW"
+    },
+    "form_home": "WLWWW",
+    "form_away": "WWDWW",
+    "model": {
+     "home": 21,
+     "draw": 20,
+     "away": 59,
+     "btts": 64,
+     "over25": 68,
+     "over35": 46,
+     "xg_home": 1.28,
+     "xg_away": 2.22
+    }
+   }
+  },
+  {
+   "id": 560757,
+   "comp": "Premier League",
+   "comp_code": "PL",
+   "area": "England",
+   "date": "2027-01-25T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "home": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "crest": "https://crests.football-data.org/341.png"
+   },
+   "away": {
+    "id": 61,
+    "name": "Chelsea FC",
+    "crest": "https://crests.football-data.org/61.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 5,
+     "points": 27,
+     "playedGames": 16,
+     "goalDifference": 10
+    },
+    "away": {
+     "position": 10,
+     "points": 23,
+     "playedGames": 16,
+     "goalDifference": 1
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 0.75,
+     "btts": 44,
+     "over25": 38,
+     "form": "WLWDW"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.88,
+     "ga": 1.81,
+     "btts": 56,
+     "over25": 69,
+     "form": "LWWDL"
+    },
+    "form_home": "WLWDW",
+    "form_away": "LWWDL",
+    "model": {
+     "home": 44,
+     "draw": 24,
+     "away": 32,
+     "btts": 58,
+     "over25": 56,
+     "over35": 33,
+     "xg_home": 1.59,
+     "xg_away": 1.31
     }
    }
   }
