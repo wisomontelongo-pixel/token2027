@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:49:17.138988Z",
+ "updated": "2026-12-27T06:50:23.808776Z",
  "matches": [
   {
    "id": 558798,
@@ -2084,7 +2084,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 60,
@@ -2097,8 +2097,8 @@
     "crest": "https://crests.football-data.org/328.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2116,32 +2116,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
-    "form_home": "WWWWL",
-    "form_away": "WDDLD",
+    "form_home": "WWWLW",
+    "form_away": "DDLDL",
     "model": {
-     "home": 43,
+     "home": 44,
      "draw": 22,
-     "away": 35,
+     "away": 33,
      "btts": 67,
-     "over25": 67,
-     "over35": 45,
-     "xg_home": 1.82,
-     "xg_away": 1.62
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 1.83,
+     "xg_away": 1.57
     }
    }
   },
@@ -2151,7 +2151,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 356,
@@ -2164,8 +2164,8 @@
     "crest": "https://crests.football-data.org/343.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "table": {
     "home": {
@@ -2183,32 +2183,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 36,
-     "form": "LDWWW"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 0.75,
+     "btts": 33,
+     "over25": 33,
+     "form": "DWWWL"
     },
-    "form_home": "DDDWL",
-    "form_away": "LDWWW",
+    "form_home": "DDWLW",
+    "form_away": "DWWWL",
     "model": {
-     "home": 32,
-     "draw": 26,
-     "away": 42,
-     "btts": 52,
-     "over25": 48,
-     "over35": 26,
-     "xg_home": 1.19,
-     "xg_away": 1.41
+     "home": 33,
+     "draw": 27,
+     "away": 39,
+     "btts": 50,
+     "over25": 44,
+     "over35": 23,
+     "xg_home": 1.17,
+     "xg_away": 1.29
     }
    }
   },
@@ -2285,7 +2285,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 325,
@@ -2298,8 +2298,8 @@
     "crest": "https://crests.football-data.org/346.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 4
    },
    "table": {
     "home": {
@@ -2317,32 +2317,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 0.83,
-     "ga": 0.92,
-     "btts": 42,
-     "over25": 25,
-     "form": "LLWLL"
+     "n": 13,
+     "gf": 1.08,
+     "ga": 1.15,
+     "btts": 46,
+     "over25": 31,
+     "form": "LWLLD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
-    "form_home": "LLWLL",
-    "form_away": "DLDLW",
+    "form_home": "LWLLD",
+    "form_away": "LDLWD",
     "model": {
      "home": 43,
-     "draw": 28,
-     "away": 29,
-     "btts": 46,
-     "over25": 40,
-     "over35": 20,
-     "xg_home": 1.28,
-     "xg_away": 1.01
+     "draw": 25,
+     "away": 31,
+     "btts": 55,
+     "over25": 52,
+     "over35": 29,
+     "xg_home": 1.5,
+     "xg_away": 1.24
     }
    }
   },
@@ -2352,7 +2352,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 59,
@@ -2365,8 +2365,8 @@
     "crest": "https://crests.football-data.org/332.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    },
    "table": {
     "home": {
@@ -2384,32 +2384,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
     "away": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
-    "form_home": "WLDLL",
-    "form_away": "LLDWL",
+    "form_home": "LDLLL",
+    "form_away": "LDWLW",
     "model": {
-     "home": 32,
-     "draw": 24,
-     "away": 43,
-     "btts": 58,
-     "over25": 56,
-     "over35": 33,
-     "xg_home": 1.33,
-     "xg_away": 1.58
+     "home": 29,
+     "draw": 25,
+     "away": 46,
+     "btts": 57,
+     "over25": 54,
+     "over35": 32,
+     "xg_home": 1.23,
+     "xg_away": 1.61
     }
    }
   },
@@ -2419,7 +2419,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 563,
@@ -2432,8 +2432,8 @@
     "crest": "https://crests.football-data.org/68.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2451,32 +2451,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 1.45,
-     "btts": 55,
-     "over25": 36,
-     "form": "WDLWW"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 33,
+     "form": "DLWWD"
     },
     "away": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
-    "form_home": "WDLWW",
-    "form_away": "DDDDW",
+    "form_home": "DLWWD",
+    "form_away": "DDDWD",
     "model": {
      "home": 26,
      "draw": 23,
-     "away": 51,
-     "btts": 60,
-     "over25": 60,
-     "over35": 37,
-     "xg_home": 1.25,
-     "xg_away": 1.84
+     "away": 50,
+     "btts": 59,
+     "over25": 58,
+     "over35": 36,
+     "xg_home": 1.23,
+     "xg_away": 1.78
     }
    }
   },
@@ -2486,7 +2486,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 76,
@@ -2499,8 +2499,8 @@
     "crest": "https://crests.football-data.org/72.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    },
    "table": {
     "home": {
@@ -2518,32 +2518,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 0.85,
-     "btts": 62,
-     "over25": 54,
-     "form": "DWWDL"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 57,
+     "form": "WWDLD"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 1.62,
-     "btts": 69,
-     "over25": 77,
-     "form": "WWLDD"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 1.64,
+     "btts": 71,
+     "over25": 79,
+     "form": "WLDDD"
     },
-    "form_home": "DWWDL",
-    "form_away": "WWLDD",
+    "form_home": "WWDLD",
+    "form_away": "WLDDD",
     "model": {
      "home": 46,
      "draw": 24,
-     "away": 29,
-     "btts": 58,
-     "over25": 56,
-     "over35": 34,
-     "xg_home": 1.66,
-     "xg_away": 1.27
+     "away": 30,
+     "btts": 60,
+     "over25": 58,
+     "over35": 35,
+     "xg_home": 1.67,
+     "xg_away": 1.32
     }
    }
   },
@@ -2553,7 +2553,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 69,
@@ -2566,8 +2566,8 @@
     "crest": "https://crests.football-data.org/387.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2585,31 +2585,31 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
     "away": {
-     "n": 11,
-     "gf": 0.73,
-     "ga": 2.36,
-     "btts": 45,
-     "over25": 55,
-     "form": "LLLLL"
+     "n": 12,
+     "gf": 0.75,
+     "ga": 2.25,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLLLD"
     },
-    "form_home": "DLLWL",
-    "form_away": "LLLLL",
+    "form_home": "LLWLD",
+    "form_away": "LLLLD",
     "model": {
-     "home": 59,
-     "draw": 22,
-     "away": 19,
-     "btts": 54,
-     "over25": 56,
-     "over35": 33,
-     "xg_home": 1.9,
+     "home": 57,
+     "draw": 23,
+     "away": 20,
+     "btts": 53,
+     "over25": 54,
+     "over35": 32,
+     "xg_home": 1.83,
      "xg_away": 1.0
     }
    }
@@ -2620,7 +2620,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 70,
@@ -2633,8 +2633,8 @@
     "crest": "https://crests.football-data.org/404.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "table": {
     "home": {
@@ -2652,32 +2652,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.0,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 9,
-     "form": "WDWLW"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 0.75,
+     "btts": 42,
+     "over25": 17,
+     "form": "DWLWW"
     },
-    "form_home": "LWLWD",
-    "form_away": "WDWLW",
+    "form_home": "WLWDL",
+    "form_away": "DWLWW",
     "model": {
-     "home": 37,
-     "draw": 32,
-     "away": 32,
-     "btts": 38,
-     "over25": 30,
-     "over35": 13,
+     "home": 35,
+     "draw": 31,
+     "away": 35,
+     "btts": 40,
+     "over25": 32,
+     "over35": 14,
      "xg_home": 1.0,
-     "xg_away": 0.91
+     "xg_away": 1.0
     }
    }
   },
@@ -2687,7 +2687,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 715,
@@ -2700,8 +2700,8 @@
     "crest": "https://crests.football-data.org/384.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2719,32 +2719,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 2.0,
-     "ga": 2.18,
-     "btts": 64,
-     "over25": 82,
-     "form": "LWDWW"
+     "n": 12,
+     "gf": 1.83,
+     "ga": 2.08,
+     "btts": 58,
+     "over25": 75,
+     "form": "WDWWL"
     },
     "away": {
-     "n": 12,
+     "n": 13,
      "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWDDD"
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
     },
-    "form_home": "LWDWW",
-    "form_away": "LWDDD",
+    "form_home": "WDWWL",
+    "form_away": "WDDDW",
     "model": {
-     "home": 43,
+     "home": 41,
      "draw": 23,
-     "away": 35,
-     "btts": 66,
-     "over25": 66,
-     "over35": 44,
-     "xg_home": 1.79,
-     "xg_away": 1.59
+     "away": 36,
+     "btts": 63,
+     "over25": 62,
+     "over35": 39,
+     "xg_home": 1.65,
+     "xg_away": 1.54
     }
    }
   },
@@ -2754,7 +2754,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 1126,
@@ -2767,8 +2767,8 @@
     "crest": "https://crests.football-data.org/74.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "table": {
     "home": {
@@ -2786,32 +2786,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
+     "form": "LWDDD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
-    "form_home": "DLWDD",
-    "form_away": "WWDLW",
+    "form_home": "LWDDD",
+    "form_away": "WDLWD",
     "model": {
      "home": 21,
-     "draw": 24,
-     "away": 55,
-     "btts": 51,
-     "over25": 50,
-     "over35": 28,
-     "xg_home": 0.96,
-     "xg_away": 1.69
+     "draw": 25,
+     "away": 53,
+     "btts": 46,
+     "over25": 44,
+     "over35": 23,
+     "xg_home": 0.89,
+     "xg_away": 1.56
     }
    }
   },
@@ -2821,7 +2821,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 1081,
@@ -2834,8 +2834,8 @@
     "crest": "https://crests.football-data.org/342.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2853,32 +2853,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
     "away": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
+     "ga": 1.5,
+     "btts": 57,
+     "over25": 43,
+     "form": "DWWDD"
     },
-    "form_home": "DDLLD",
-    "form_away": "DDWWD",
+    "form_home": "DLLDD",
+    "form_away": "DWWDD",
     "model": {
-     "home": 42,
+     "home": 41,
      "draw": 27,
      "away": 31,
      "btts": 50,
      "over25": 45,
-     "over35": 24,
-     "xg_home": 1.36,
-     "xg_away": 1.14
+     "over35": 23,
+     "xg_home": 1.33,
+     "xg_away": 1.12
     }
    }
   },
@@ -2888,7 +2888,7 @@
    "comp_code": "ELC",
    "area": "England",
    "date": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "home": {
     "id": 348,
@@ -2901,8 +2901,8 @@
     "crest": "https://crests.football-data.org/340.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
@@ -2920,32 +2920,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
-    "form_home": "LWLDD",
-    "form_away": "WLDLW",
+    "form_home": "WLDDW",
+    "form_away": "LDLWL",
     "model": {
-     "home": 33,
+     "home": 35,
      "draw": 25,
-     "away": 42,
+     "away": 40,
      "btts": 58,
      "over25": 55,
      "over35": 33,
-     "xg_home": 1.33,
-     "xg_away": 1.54
+     "xg_home": 1.39,
+     "xg_away": 1.5
     }
    }
   },
@@ -3858,32 +3858,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.0,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 9,
-     "form": "WDWLW"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 0.75,
+     "btts": 42,
+     "over25": 17,
+     "form": "DWLWW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
-    "form_home": "WDWLW",
-    "form_away": "WLDLL",
+    "form_home": "DWLWW",
+    "form_away": "LDLLL",
     "model": {
-     "home": 44,
+     "home": 46,
      "draw": 27,
-     "away": 29,
+     "away": 27,
      "btts": 47,
      "over25": 42,
-     "over35": 21,
-     "xg_home": 1.33,
-     "xg_away": 1.03
+     "over35": 22,
+     "xg_home": 1.39,
+     "xg_away": 0.99
     }
    }
   },
@@ -4126,32 +4126,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
-    "form_home": "WWDLW",
-    "form_away": "DDLLD",
+    "form_home": "WDLWD",
+    "form_away": "DLLDD",
     "model": {
-     "home": 50,
-     "draw": 26,
+     "home": 49,
+     "draw": 27,
      "away": 24,
-     "btts": 48,
-     "over25": 45,
-     "over35": 24,
-     "xg_home": 1.51,
-     "xg_away": 0.96
+     "btts": 46,
+     "over25": 42,
+     "over35": 21,
+     "xg_home": 1.44,
+     "xg_away": 0.93
     }
    }
   },
@@ -4193,32 +4193,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
+     "ga": 1.5,
+     "btts": 57,
+     "over25": 43,
+     "form": "DWWDD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
-    "form_home": "DDWWD",
-    "form_away": "DDDWL",
+    "form_home": "DWWDD",
+    "form_away": "DDWLW",
     "model": {
      "home": 25,
-     "draw": 25,
+     "draw": 26,
      "away": 50,
-     "btts": 52,
-     "over25": 49,
-     "over35": 27,
-     "xg_home": 1.04,
-     "xg_away": 1.59
+     "btts": 50,
+     "over25": 47,
+     "over35": 25,
+     "xg_home": 1.0,
+     "xg_away": 1.54
     }
    }
   },
@@ -4260,23 +4260,23 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 1.62,
-     "btts": 69,
-     "over25": 77,
-     "form": "WWLDD"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 1.64,
+     "btts": 71,
+     "over25": 79,
+     "form": "WLDDD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
-    "form_home": "WWLDD",
-    "form_away": "DLLWL",
+    "form_home": "WLDDD",
+    "form_away": "LLWLD",
     "model": {
      "home": 37,
      "draw": 24,
@@ -4285,7 +4285,7 @@
      "over25": 58,
      "over35": 36,
      "xg_home": 1.48,
-     "xg_away": 1.54
+     "xg_away": 1.53
     }
    }
   },
@@ -4327,32 +4327,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 0.85,
-     "btts": 62,
-     "over25": 54,
-     "form": "DWWDL"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 57,
+     "form": "WWDLD"
     },
-    "form_home": "DLDLW",
-    "form_away": "DWWDL",
+    "form_home": "LDLWD",
+    "form_away": "WWDLD",
     "model": {
-     "home": 21,
-     "draw": 24,
-     "away": 55,
-     "btts": 51,
-     "over25": 50,
-     "over35": 28,
-     "xg_home": 0.97,
-     "xg_away": 1.71
+     "home": 24,
+     "draw": 23,
+     "away": 53,
+     "btts": 57,
+     "over25": 56,
+     "over35": 34,
+     "xg_home": 1.13,
+     "xg_away": 1.81
     }
    }
   },
@@ -4394,32 +4394,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
-    "form_home": "DDDDW",
-    "form_away": "LWLDD",
+    "form_home": "DDDWD",
+    "form_away": "WLDDW",
     "model": {
-     "home": 52,
+     "home": 50,
      "draw": 23,
-     "away": 25,
-     "btts": 59,
-     "over25": 58,
-     "over35": 36,
-     "xg_home": 1.82,
-     "xg_away": 1.2
+     "away": 27,
+     "btts": 58,
+     "over25": 57,
+     "over35": 35,
+     "xg_home": 1.76,
+     "xg_away": 1.22
     }
    }
   },
@@ -4461,32 +4461,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
+     "form": "LWDDD"
     },
-    "form_home": "WDDLD",
-    "form_away": "DLWDD",
+    "form_home": "DDLDL",
+    "form_away": "LWDDD",
     "model": {
-     "home": 36,
-     "draw": 24,
-     "away": 40,
-     "btts": 60,
-     "over25": 58,
-     "over35": 35,
-     "xg_home": 1.44,
-     "xg_away": 1.55
+     "home": 35,
+     "draw": 25,
+     "away": 41,
+     "btts": 58,
+     "over25": 55,
+     "over35": 32,
+     "xg_home": 1.36,
+     "xg_away": 1.5
     }
    }
   },
@@ -4528,32 +4528,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 36,
-     "form": "LDWWW"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 0.75,
+     "btts": 33,
+     "over25": 33,
+     "form": "DWWWL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
-    "form_home": "LDWWW",
-    "form_away": "WWWWL",
+    "form_home": "DWWWL",
+    "form_away": "WWWLW",
     "model": {
-     "home": 52,
+     "home": 49,
      "draw": 23,
-     "away": 25,
-     "btts": 60,
-     "over25": 60,
-     "over35": 37,
-     "xg_home": 1.86,
-     "xg_away": 1.23
+     "away": 27,
+     "btts": 59,
+     "over25": 58,
+     "over35": 35,
+     "xg_home": 1.75,
+     "xg_away": 1.25
     }
    }
   },
@@ -4595,32 +4595,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 0.73,
-     "ga": 2.36,
-     "btts": 45,
-     "over25": 55,
-     "form": "LLLLL"
+     "n": 12,
+     "gf": 0.75,
+     "ga": 2.25,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLLLD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
-    "form_home": "LLLLL",
-    "form_away": "LWLWD",
+    "form_home": "LLLLD",
+    "form_away": "WLWDL",
     "model": {
-     "home": 15,
-     "draw": 22,
-     "away": 62,
-     "btts": 45,
+     "home": 18,
+     "draw": 23,
+     "away": 59,
+     "btts": 47,
      "over25": 48,
      "over35": 26,
-     "xg_home": 0.77,
-     "xg_away": 1.81
+     "xg_home": 0.83,
+     "xg_away": 1.75
     }
    }
   },
@@ -4662,32 +4662,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
+     "n": 13,
      "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWDDD"
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
     },
     "away": {
-     "n": 12,
-     "gf": 0.83,
-     "ga": 0.92,
-     "btts": 42,
-     "over25": 25,
-     "form": "LLWLL"
+     "n": 13,
+     "gf": 1.08,
+     "ga": 1.15,
+     "btts": 46,
+     "over25": 31,
+     "form": "LWLLD"
     },
-    "form_home": "LWDDD",
-    "form_away": "LLWLL",
+    "form_home": "WDDDW",
+    "form_away": "LWLLD",
     "model": {
-     "home": 29,
-     "draw": 29,
-     "away": 42,
-     "btts": 43,
-     "over25": 37,
-     "over35": 17,
-     "xg_home": 0.96,
-     "xg_away": 1.21
+     "home": 31,
+     "draw": 28,
+     "away": 41,
+     "btts": 47,
+     "over25": 42,
+     "over35": 21,
+     "xg_home": 1.07,
+     "xg_away": 1.27
     }
    }
   },
@@ -4729,32 +4729,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
     "away": {
-     "n": 11,
-     "gf": 2.0,
-     "ga": 2.18,
-     "btts": 64,
-     "over25": 82,
-     "form": "LWDWW"
+     "n": 12,
+     "gf": 1.83,
+     "ga": 2.08,
+     "btts": 58,
+     "over25": 75,
+     "form": "WDWWL"
     },
-    "form_home": "LLDWL",
-    "form_away": "LWDWW",
+    "form_home": "LDWLW",
+    "form_away": "WDWWL",
     "model": {
-     "home": 42,
-     "draw": 22,
-     "away": 35,
-     "btts": 68,
-     "over25": 68,
-     "over35": 46,
-     "xg_home": 1.84,
-     "xg_away": 1.67
+     "home": 45,
+     "draw": 23,
+     "away": 33,
+     "btts": 66,
+     "over25": 65,
+     "over35": 43,
+     "xg_home": 1.81,
+     "xg_away": 1.53
     }
    }
   },
@@ -4796,32 +4796,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 1.45,
-     "btts": 55,
-     "over25": 36,
-     "form": "WDLWW"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 33,
+     "form": "DLWWD"
     },
-    "form_home": "WLDLW",
-    "form_away": "WDLWW",
+    "form_home": "LDLWL",
+    "form_away": "DLWWD",
     "model": {
-     "home": 42,
-     "draw": 24,
-     "away": 34,
+     "home": 40,
+     "draw": 25,
+     "away": 35,
      "btts": 59,
      "over25": 56,
-     "over35": 34,
-     "xg_home": 1.56,
-     "xg_away": 1.39
+     "over35": 33,
+     "xg_home": 1.52,
+     "xg_away": 1.4
     }
    }
   },
@@ -5533,32 +5533,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
+     "n": 13,
      "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWDDD"
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 0.85,
-     "btts": 62,
-     "over25": 54,
-     "form": "DWWDL"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 57,
+     "form": "WWDLD"
     },
-    "form_home": "LWDDD",
-    "form_away": "DWWDL",
+    "form_home": "WDDDW",
+    "form_away": "WWDLD",
     "model": {
-     "home": 21,
+     "home": 23,
      "draw": 25,
-     "away": 54,
+     "away": 52,
      "btts": 49,
      "over25": 47,
-     "over35": 26,
-     "xg_home": 0.93,
-     "xg_away": 1.64
+     "over35": 25,
+     "xg_home": 0.97,
+     "xg_away": 1.58
     }
    }
   },
@@ -5600,32 +5600,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 36,
-     "form": "LDWWW"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 0.75,
+     "btts": 33,
+     "over25": 33,
+     "form": "DWWWL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
-    "form_home": "LDWWW",
-    "form_away": "DDLLD",
+    "form_home": "DWWWL",
+    "form_away": "DLLDD",
     "model": {
-     "home": 50,
-     "draw": 26,
-     "away": 24,
-     "btts": 48,
-     "over25": 44,
-     "over35": 23,
-     "xg_home": 1.5,
-     "xg_away": 0.95
+     "home": 48,
+     "draw": 27,
+     "away": 26,
+     "btts": 47,
+     "over25": 42,
+     "over35": 22,
+     "xg_home": 1.42,
+     "xg_away": 0.96
     }
    }
   },
@@ -5667,32 +5667,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
     "away": {
-     "n": 11,
-     "gf": 2.0,
-     "ga": 2.18,
-     "btts": 64,
-     "over25": 82,
-     "form": "LWDWW"
+     "n": 12,
+     "gf": 1.83,
+     "ga": 2.08,
+     "btts": 58,
+     "over25": 75,
+     "form": "WDWWL"
     },
-    "form_home": "WLDLW",
-    "form_away": "LWDWW",
+    "form_home": "LDLWL",
+    "form_away": "WDWWL",
     "model": {
-     "home": 43,
+     "home": 42,
      "draw": 22,
      "away": 36,
-     "btts": 71,
-     "over25": 71,
-     "over35": 50,
-     "xg_home": 1.93,
-     "xg_away": 1.75
+     "btts": 69,
+     "over25": 69,
+     "over35": 47,
+     "xg_home": 1.85,
+     "xg_away": 1.69
     }
    }
   },
@@ -5734,32 +5734,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
-    "form_home": "DLDLW",
-    "form_away": "DLLWL",
+    "form_home": "LDLWD",
+    "form_away": "LLWLD",
     "model": {
-     "home": 28,
-     "draw": 25,
-     "away": 47,
-     "btts": 55,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.18,
-     "xg_away": 1.59
+     "home": 30,
+     "draw": 24,
+     "away": 46,
+     "btts": 59,
+     "over25": 57,
+     "over35": 34,
+     "xg_home": 1.29,
+     "xg_away": 1.67
     }
    }
   },
@@ -5801,32 +5801,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
+     "ga": 1.5,
+     "btts": 57,
+     "over25": 43,
+     "form": "DWWDD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
-    "form_home": "DDWWD",
-    "form_away": "WLDLL",
+    "form_home": "DWWDD",
+    "form_away": "LDLLL",
     "model": {
-     "home": 35,
-     "draw": 25,
-     "away": 40,
-     "btts": 56,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.33,
-     "xg_away": 1.44
+     "home": 37,
+     "draw": 26,
+     "away": 38,
+     "btts": 55,
+     "over25": 51,
+     "over35": 29,
+     "xg_home": 1.34,
+     "xg_away": 1.36
     }
    }
   },
@@ -5868,32 +5868,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
     "away": {
-     "n": 12,
-     "gf": 0.83,
-     "ga": 0.92,
-     "btts": 42,
-     "over25": 25,
-     "form": "LLWLL"
-    },
-    "form_home": "LLDWL",
-    "form_away": "LLWLL",
-    "model": {
-     "home": 39,
-     "draw": 28,
-     "away": 33,
+     "n": 13,
+     "gf": 1.08,
+     "ga": 1.15,
      "btts": 46,
-     "over25": 40,
-     "over35": 20,
-     "xg_home": 1.21,
-     "xg_away": 1.08
+     "over25": 31,
+     "form": "LWLLD"
+    },
+    "form_home": "LDWLW",
+    "form_away": "LWLLD",
+    "model": {
+     "home": 41,
+     "draw": 27,
+     "away": 32,
+     "btts": 51,
+     "over25": 46,
+     "over35": 24,
+     "xg_home": 1.34,
+     "xg_away": 1.16
     }
    }
   },
@@ -5935,32 +5935,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
-    "form_home": "WWDLW",
-    "form_away": "LWLWD",
+    "form_home": "WDLWD",
+    "form_away": "WLWDL",
     "model": {
      "home": 43,
      "draw": 28,
-     "away": 29,
-     "btts": 46,
-     "over25": 40,
-     "over35": 20,
-     "xg_home": 1.28,
-     "xg_away": 1.01
+     "away": 28,
+     "btts": 45,
+     "over25": 39,
+     "over35": 19,
+     "xg_home": 1.27,
+     "xg_away": 0.97
     }
    }
   },
@@ -6002,32 +6002,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
+     "form": "LWDDD"
     },
-    "form_home": "DDDDW",
-    "form_away": "DLWDD",
+    "form_home": "DDDWD",
+    "form_away": "LWDDD",
     "model": {
-     "home": 54,
-     "draw": 22,
+     "home": 53,
+     "draw": 23,
      "away": 24,
-     "btts": 60,
-     "over25": 61,
-     "over35": 38,
-     "xg_home": 1.94,
-     "xg_away": 1.21
+     "btts": 57,
+     "over25": 57,
+     "over35": 34,
+     "xg_home": 1.82,
+     "xg_away": 1.15
     }
    }
   },
@@ -6069,32 +6069,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 1.62,
-     "btts": 69,
-     "over25": 77,
-     "form": "WWLDD"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 1.64,
+     "btts": 71,
+     "over25": 79,
+     "form": "WLDDD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
-    "form_home": "WWLDD",
-    "form_away": "LWLDD",
+    "form_home": "WLDDD",
+    "form_away": "WLDDW",
     "model": {
-     "home": 41,
+     "home": 40,
      "draw": 24,
-     "away": 34,
-     "btts": 59,
+     "away": 35,
+     "btts": 60,
      "over25": 57,
-     "over35": 34,
-     "xg_home": 1.55,
-     "xg_away": 1.4
+     "over35": 35,
+     "xg_home": 1.54,
+     "xg_away": 1.44
     }
    }
   },
@@ -6136,32 +6136,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.0,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 9,
-     "form": "WDWLW"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 0.75,
+     "btts": 42,
+     "over25": 17,
+     "form": "DWLWW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
-    "form_home": "WDWLW",
-    "form_away": "WWWWL",
+    "form_home": "DWLWW",
+    "form_away": "WWWLW",
     "model": {
      "home": 43,
      "draw": 25,
-     "away": 31,
+     "away": 32,
      "btts": 55,
-     "over25": 51,
-     "over35": 29,
+     "over25": 52,
+     "over35": 30,
      "xg_home": 1.5,
-     "xg_away": 1.23
+     "xg_away": 1.25
     }
    }
   },
@@ -6203,32 +6203,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 0.73,
-     "ga": 2.36,
-     "btts": 45,
-     "over25": 55,
-     "form": "LLLLL"
+     "n": 12,
+     "gf": 0.75,
+     "ga": 2.25,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLLLD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 1.45,
-     "btts": 55,
-     "over25": 36,
-     "form": "WDLWW"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 33,
+     "form": "DLWWD"
     },
-    "form_home": "LLLLL",
-    "form_away": "WDLWW",
+    "form_home": "LLLLD",
+    "form_away": "DLWWD",
     "model": {
      "home": 23,
-     "draw": 23,
-     "away": 54,
-     "btts": 56,
-     "over25": 56,
-     "over35": 33,
-     "xg_home": 1.09,
-     "xg_away": 1.81
+     "draw": 24,
+     "away": 53,
+     "btts": 55,
+     "over25": 54,
+     "over35": 32,
+     "xg_home": 1.08,
+     "xg_away": 1.75
     }
    }
   },
@@ -6270,32 +6270,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
-    "form_home": "WDDLD",
-    "form_away": "DDDWL",
+    "form_home": "DDLDL",
+    "form_away": "DDWLW",
     "model": {
-     "home": 25,
-     "draw": 23,
+     "home": 24,
+     "draw": 24,
      "away": 52,
-     "btts": 57,
-     "over25": 57,
-     "over35": 34,
-     "xg_home": 1.17,
-     "xg_away": 1.78
+     "btts": 56,
+     "over25": 55,
+     "over35": 32,
+     "xg_home": 1.11,
+     "xg_away": 1.75
     }
    }
   },
@@ -14511,32 +14511,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 1.45,
-     "btts": 55,
-     "over25": 36,
-     "form": "WDLWW"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 33,
+     "form": "DLWWD"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 1.62,
-     "btts": 69,
-     "over25": 77,
-     "form": "WWLDD"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 1.64,
+     "btts": 71,
+     "over25": 79,
+     "form": "WLDDD"
     },
-    "form_home": "WDLWW",
-    "form_away": "WWLDD",
+    "form_home": "DLWWD",
+    "form_away": "WLDDD",
     "model": {
      "home": 35,
      "draw": 24,
      "away": 41,
-     "btts": 61,
+     "btts": 60,
      "over25": 58,
      "over35": 36,
-     "xg_home": 1.45,
-     "xg_away": 1.57
+     "xg_home": 1.44,
+     "xg_away": 1.56
     }
    }
   },
@@ -14712,32 +14712,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
     "away": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
+     "ga": 1.5,
+     "btts": 57,
+     "over25": 43,
+     "form": "DWWDD"
     },
-    "form_home": "LWLWD",
-    "form_away": "DDWWD",
+    "form_home": "WLWDL",
+    "form_away": "DWWDD",
     "model": {
-     "home": 48,
+     "home": 46,
      "draw": 27,
-     "away": 24,
-     "btts": 45,
+     "away": 26,
+     "btts": 46,
      "over25": 41,
-     "over35": 20,
-     "xg_home": 1.41,
-     "xg_away": 0.91
+     "over35": 21,
+     "xg_home": 1.38,
+     "xg_away": 0.96
     }
    }
   },
@@ -14779,32 +14779,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 0.85,
-     "btts": 62,
-     "over25": 54,
-     "form": "DWWDL"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 57,
+     "form": "WWDLD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
-    "form_home": "DWWDL",
-    "form_away": "WDDLD",
+    "form_home": "WWDLD",
+    "form_away": "DDLDL",
     "model": {
      "home": 55,
      "draw": 23,
      "away": 22,
-     "btts": 54,
-     "over25": 54,
-     "over35": 32,
-     "xg_home": 1.8,
-     "xg_away": 1.05
+     "btts": 55,
+     "over25": 55,
+     "over35": 33,
+     "xg_home": 1.81,
+     "xg_away": 1.08
     }
    }
   },
@@ -14846,32 +14846,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
-    "form_home": "DLLWL",
-    "form_away": "LLDWL",
+    "form_home": "LLWLD",
+    "form_away": "LDWLW",
     "model": {
-     "home": 37,
-     "draw": 25,
-     "away": 37,
-     "btts": 56,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.39,
-     "xg_away": 1.39
+     "home": 36,
+     "draw": 26,
+     "away": 39,
+     "btts": 55,
+     "over25": 51,
+     "over35": 29,
+     "xg_home": 1.32,
+     "xg_away": 1.4
     }
    }
   },
@@ -15382,32 +15382,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.0,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 9,
-     "form": "WDWLW"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 0.75,
+     "btts": 42,
+     "over25": 17,
+     "form": "DWLWW"
     },
-    "form_home": "DDLLD",
-    "form_away": "WDWLW",
+    "form_home": "DLLDD",
+    "form_away": "DWLWW",
     "model": {
      "home": 30,
      "draw": 30,
      "away": 40,
      "btts": 42,
-     "over25": 35,
-     "over35": 16,
-     "xg_home": 0.95,
-     "xg_away": 1.14
+     "over25": 36,
+     "over35": 17,
+     "xg_home": 0.96,
+     "xg_away": 1.17
     }
    }
   },
@@ -15449,32 +15449,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 2.0,
-     "ga": 2.18,
-     "btts": 64,
-     "over25": 82,
-     "form": "LWDWW"
+     "n": 12,
+     "gf": 1.83,
+     "ga": 2.08,
+     "btts": 58,
+     "over25": 75,
+     "form": "WDWWL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 36,
-     "form": "LDWWW"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 0.75,
+     "btts": 33,
+     "over25": 33,
+     "form": "DWWWL"
     },
-    "form_home": "LWDWW",
-    "form_away": "LDWWW",
+    "form_home": "WDWWL",
+    "form_away": "DWWWL",
     "model": {
      "home": 27,
-     "draw": 22,
-     "away": 51,
-     "btts": 64,
-     "over25": 64,
-     "over35": 42,
-     "xg_home": 1.36,
-     "xg_away": 1.96
+     "draw": 23,
+     "away": 50,
+     "btts": 61,
+     "over25": 60,
+     "over35": 38,
+     "xg_home": 1.29,
+     "xg_away": 1.83
     }
    }
   },
@@ -15516,32 +15516,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
-    },
-    "away": {
      "n": 12,
-     "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
      "form": "LWDDD"
     },
-    "form_home": "DLWDD",
-    "form_away": "LWDDD",
+    "away": {
+     "n": 13,
+     "gf": 1.0,
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
+    },
+    "form_home": "LWDDD",
+    "form_away": "WDDDW",
     "model": {
-     "home": 38,
-     "draw": 26,
+     "home": 37,
+     "draw": 27,
      "away": 36,
-     "btts": 55,
-     "over25": 51,
-     "over35": 29,
-     "xg_home": 1.38,
-     "xg_away": 1.32
+     "btts": 51,
+     "over25": 46,
+     "over35": 25,
+     "xg_home": 1.27,
+     "xg_away": 1.25
     }
    }
   },
@@ -15583,32 +15583,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 0.83,
-     "ga": 0.92,
-     "btts": 42,
-     "over25": 25,
-     "form": "LLWLL"
+     "n": 13,
+     "gf": 1.08,
+     "ga": 1.15,
+     "btts": 46,
+     "over25": 31,
+     "form": "LWLLD"
     },
     "away": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
-    "form_home": "LLWLL",
-    "form_away": "DDDDW",
+    "form_home": "LWLLD",
+    "form_away": "DDDWD",
     "model": {
-     "home": 25,
-     "draw": 25,
-     "away": 50,
-     "btts": 51,
-     "over25": 48,
-     "over35": 27,
-     "xg_home": 1.03,
-     "xg_away": 1.57
+     "home": 27,
+     "draw": 24,
+     "away": 49,
+     "btts": 55,
+     "over25": 53,
+     "over35": 31,
+     "xg_home": 1.15,
+     "xg_away": 1.65
     }
    }
   },
@@ -15650,32 +15650,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
     "away": {
-     "n": 11,
-     "gf": 0.73,
-     "ga": 2.36,
-     "btts": 45,
-     "over25": 55,
-     "form": "LLLLL"
+     "n": 12,
+     "gf": 0.75,
+     "ga": 2.25,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLLLD"
     },
-    "form_home": "DDDWL",
-    "form_away": "LLLLL",
+    "form_home": "DDWLW",
+    "form_away": "LLLLD",
     "model": {
-     "home": 63,
-     "draw": 21,
-     "away": 16,
-     "btts": 52,
-     "over25": 56,
-     "over35": 33,
-     "xg_home": 2.0,
-     "xg_away": 0.91
+     "home": 62,
+     "draw": 22,
+     "away": 17,
+     "btts": 50,
+     "over25": 53,
+     "over35": 31,
+     "xg_home": 1.92,
+     "xg_away": 0.88
     }
    }
   },
@@ -15717,32 +15717,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
-    "form_home": "WWWWL",
-    "form_away": "WLDLW",
+    "form_home": "WWWLW",
+    "form_away": "LDLWL",
     "model": {
-     "home": 34,
-     "draw": 22,
-     "away": 43,
+     "home": 36,
+     "draw": 23,
+     "away": 41,
      "btts": 67,
-     "over25": 67,
-     "over35": 45,
-     "xg_home": 1.61,
-     "xg_away": 1.83
+     "over25": 66,
+     "over35": 44,
+     "xg_home": 1.65,
+     "xg_away": 1.77
     }
    }
   },
@@ -15784,32 +15784,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
     "away": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
-    "form_home": "WLDLL",
-    "form_away": "WWDLW",
+    "form_home": "LDLLL",
+    "form_away": "WDLWD",
     "model": {
-     "home": 23,
+     "home": 22,
      "draw": 24,
-     "away": 53,
-     "btts": 53,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.04,
-     "xg_away": 1.71
+     "away": 54,
+     "btts": 50,
+     "over25": 49,
+     "over35": 27,
+     "xg_home": 0.96,
+     "xg_away": 1.66
     }
    }
   },
@@ -18062,32 +18062,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
-    "form_home": "LWLDD",
-    "form_away": "DLDLW",
+    "form_home": "WLDDW",
+    "form_away": "LDLWD",
     "model": {
-     "home": 42,
-     "draw": 26,
+     "home": 43,
+     "draw": 24,
      "away": 33,
-     "btts": 55,
-     "over25": 51,
-     "over35": 29,
-     "xg_home": 1.45,
-     "xg_away": 1.25
+     "btts": 59,
+     "over25": 56,
+     "over35": 34,
+     "xg_home": 1.57,
+     "xg_away": 1.35
     }
    }
   },
@@ -20943,32 +20943,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
-    "form_home": "DDLLD",
-    "form_away": "LWLWD",
+    "form_home": "DLLDD",
+    "form_away": "WLWDL",
     "model": {
-     "home": 29,
+     "home": 31,
      "draw": 28,
-     "away": 43,
-     "btts": 45,
+     "away": 41,
+     "btts": 46,
      "over25": 40,
-     "over35": 19,
-     "xg_home": 1.0,
-     "xg_away": 1.27
+     "over35": 20,
+     "xg_home": 1.04,
+     "xg_away": 1.25
     }
    }
   },
@@ -21010,32 +21010,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
-    "form_home": "DLLWL",
-    "form_away": "WLDLW",
+    "form_home": "LLWLD",
+    "form_away": "LDLWL",
     "model": {
-     "home": 38,
+     "home": 39,
      "draw": 25,
-     "away": 38,
+     "away": 37,
      "btts": 59,
      "over25": 56,
-     "over35": 34,
+     "over35": 33,
      "xg_home": 1.48,
-     "xg_away": 1.47
+     "xg_away": 1.44
     }
    }
   },
@@ -21077,32 +21077,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
+     "form": "LWDDD"
     },
-    "form_home": "LLDWL",
-    "form_away": "DLWDD",
+    "form_home": "LDWLW",
+    "form_away": "LWDDD",
     "model": {
-     "home": 45,
+     "home": 46,
      "draw": 25,
-     "away": 31,
-     "btts": 57,
-     "over25": 54,
-     "over35": 31,
-     "xg_home": 1.57,
-     "xg_away": 1.25
+     "away": 29,
+     "btts": 54,
+     "over25": 50,
+     "over35": 28,
+     "xg_home": 1.52,
+     "xg_away": 1.16
     }
    }
   },
@@ -21144,32 +21144,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 1.45,
-     "btts": 55,
-     "over25": 36,
-     "form": "WDLWW"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 1.42,
+     "btts": 58,
+     "over25": 33,
+     "form": "DLWWD"
     },
-    "form_home": "WWDLW",
-    "form_away": "WDLWW",
+    "form_home": "WDLWD",
+    "form_away": "DLWWD",
     "model": {
-     "home": 51,
-     "draw": 25,
+     "home": 50,
+     "draw": 26,
      "away": 24,
-     "btts": 51,
-     "over25": 48,
-     "over35": 27,
-     "xg_home": 1.6,
-     "xg_away": 1.01
+     "btts": 49,
+     "over25": 45,
+     "over35": 24,
+     "xg_home": 1.52,
+     "xg_away": 0.97
     }
    }
   },
@@ -21613,32 +21613,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.0,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 9,
-     "form": "WDWLW"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 0.75,
+     "btts": 42,
+     "over25": 17,
+     "form": "DWLWW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
-    "form_home": "WDWLW",
-    "form_away": "DDDWL",
+    "form_home": "DWLWW",
+    "form_away": "DDWLW",
     "model": {
      "home": 32,
      "draw": 29,
      "away": 39,
-     "btts": 45,
-     "over25": 39,
-     "over35": 19,
+     "btts": 44,
+     "over25": 38,
+     "over35": 18,
      "xg_home": 1.04,
-     "xg_away": 1.19
+     "xg_away": 1.17
     }
    }
   },
@@ -21680,32 +21680,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 0.73,
-     "ga": 2.36,
-     "btts": 45,
-     "over25": 55,
-     "form": "LLLLL"
+     "n": 12,
+     "gf": 0.75,
+     "ga": 2.25,
+     "btts": 50,
+     "over25": 50,
+     "form": "LLLLD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
-    "form_home": "LLLLL",
-    "form_away": "WWWWL",
+    "form_home": "LLLLD",
+    "form_away": "WWWLW",
     "model": {
      "home": 25,
-     "draw": 21,
+     "draw": 22,
      "away": 53,
-     "btts": 65,
-     "over25": 66,
-     "over35": 44,
-     "xg_home": 1.36,
-     "xg_away": 2.04
+     "btts": 64,
+     "over25": 65,
+     "over35": 43,
+     "xg_home": 1.33,
+     "xg_away": 2.0
     }
    }
   },
@@ -21747,32 +21747,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
+     "ga": 1.5,
+     "btts": 57,
+     "over25": 43,
+     "form": "DWWDD"
     },
     "away": {
-     "n": 12,
+     "n": 13,
      "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWDDD"
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
     },
-    "form_home": "DDWWD",
-    "form_away": "LWDDD",
+    "form_home": "DWWDD",
+    "form_away": "WDDDW",
     "model": {
-     "home": 37,
+     "home": 36,
      "draw": 27,
-     "away": 36,
-     "btts": 52,
-     "over25": 47,
-     "over35": 26,
-     "xg_home": 1.29,
-     "xg_away": 1.27
+     "away": 37,
+     "btts": 50,
+     "over25": 45,
+     "over35": 24,
+     "xg_home": 1.23,
+     "xg_away": 1.25
     }
    }
   },
@@ -21814,32 +21814,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 0.83,
-     "ga": 0.92,
-     "btts": 42,
-     "over25": 25,
-     "form": "LLWLL"
+     "n": 13,
+     "gf": 1.08,
+     "ga": 1.15,
+     "btts": 46,
+     "over25": 31,
+     "form": "LWLLD"
     },
     "away": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
-    "form_home": "LLWLL",
-    "form_away": "WDDLD",
+    "form_home": "LWLLD",
+    "form_away": "DDLDL",
     "model": {
-     "home": 43,
-     "draw": 27,
+     "home": 44,
+     "draw": 26,
      "away": 30,
-     "btts": 49,
-     "over25": 45,
-     "over35": 23,
-     "xg_home": 1.38,
-     "xg_away": 1.08
+     "btts": 54,
+     "over25": 50,
+     "over35": 28,
+     "xg_home": 1.5,
+     "xg_away": 1.19
     }
    }
   },
@@ -21881,32 +21881,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 0.73,
-     "btts": 36,
-     "over25": 36,
-     "form": "LDWWW"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 0.75,
+     "btts": 33,
+     "over25": 33,
+     "form": "DWWWL"
     },
-    "form_home": "LWLDD",
-    "form_away": "LDWWW",
+    "form_home": "WLDDW",
+    "form_away": "DWWWL",
     "model": {
-     "home": 23,
-     "draw": 25,
-     "away": 52,
+     "home": 25,
+     "draw": 26,
+     "away": 49,
      "btts": 49,
-     "over25": 46,
-     "over35": 25,
-     "xg_home": 0.95,
-     "xg_away": 1.57
+     "over25": 45,
+     "over35": 24,
+     "xg_home": 0.99,
+     "xg_away": 1.48
     }
    }
   },
@@ -21948,32 +21948,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
     "away": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
-    "form_home": "DLDLW",
-    "form_away": "DDDDW",
+    "form_home": "LDLWD",
+    "form_away": "DDDWD",
     "model": {
-     "home": 22,
-     "draw": 22,
-     "away": 56,
-     "btts": 59,
-     "over25": 61,
-     "over35": 38,
-     "xg_home": 1.16,
-     "xg_away": 1.98
+     "home": 24,
+     "draw": 21,
+     "away": 55,
+     "btts": 62,
+     "over25": 64,
+     "over35": 42,
+     "xg_home": 1.27,
+     "xg_away": 2.03
     }
    }
   },
@@ -22015,32 +22015,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 1.62,
-     "btts": 69,
-     "over25": 77,
-     "form": "WWLDD"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 1.64,
+     "btts": 71,
+     "over25": 79,
+     "form": "WLDDD"
     },
-    "form_home": "WLDLL",
-    "form_away": "WWLDD",
+    "form_home": "LDLLL",
+    "form_away": "WLDDD",
     "model": {
-     "home": 34,
+     "home": 33,
      "draw": 23,
-     "away": 43,
-     "btts": 63,
+     "away": 44,
+     "btts": 62,
      "over25": 61,
-     "over35": 39,
-     "xg_home": 1.48,
-     "xg_away": 1.68
+     "over35": 38,
+     "xg_home": 1.44,
+     "xg_away": 1.7
     }
    }
   },
@@ -24427,32 +24427,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 2.0,
-     "ga": 2.18,
-     "btts": 64,
-     "over25": 82,
-     "form": "LWDWW"
+     "n": 12,
+     "gf": 1.83,
+     "ga": 2.08,
+     "btts": 58,
+     "over25": 75,
+     "form": "WDWWL"
     },
     "away": {
-     "n": 13,
-     "gf": 1.69,
-     "ga": 0.85,
-     "btts": 62,
-     "over25": 54,
-     "form": "DWWDL"
+     "n": 14,
+     "gf": 1.71,
+     "ga": 0.93,
+     "btts": 64,
+     "over25": 57,
+     "form": "WWDLD"
     },
-    "form_home": "LWDWW",
-    "form_away": "DWWDL",
+    "form_home": "WDWWL",
+    "form_away": "WWDLD",
     "model": {
      "home": 28,
      "draw": 22,
      "away": 50,
-     "btts": 65,
-     "over25": 65,
-     "over35": 43,
-     "xg_home": 1.43,
-     "xg_away": 1.94
+     "btts": 64,
+     "over25": 64,
+     "over35": 41,
+     "xg_home": 1.38,
+     "xg_away": 1.9
     }
    }
   },
@@ -25700,32 +25700,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.73,
-     "ga": 2.0,
-     "btts": 82,
-     "over25": 73,
-     "form": "WWWWL"
+     "n": 12,
+     "gf": 1.75,
+     "ga": 1.92,
+     "btts": 83,
+     "over25": 75,
+     "form": "WWWLW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.17,
-     "ga": 1.42,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWLDD"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.38,
+     "btts": 62,
+     "over25": 62,
+     "form": "WLDDW"
     },
-    "form_home": "WWWWL",
-    "form_away": "LWLDD",
+    "form_home": "WWWLW",
+    "form_away": "WLDDW",
     "model": {
      "home": 38,
      "draw": 24,
      "away": 38,
      "btts": 63,
      "over25": 61,
-     "over35": 39,
-     "xg_home": 1.57,
-     "xg_away": 1.58
+     "over35": 38,
+     "xg_home": 1.56,
+     "xg_away": 1.57
     }
    }
   },
@@ -25767,32 +25767,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.64,
-     "btts": 55,
-     "over25": 55,
-     "form": "DLWDD"
+     "n": 12,
+     "gf": 1.08,
+     "ga": 1.5,
+     "btts": 50,
+     "over25": 50,
+     "form": "LWDDD"
     },
     "away": {
-     "n": 11,
-     "gf": 1.09,
-     "ga": 1.73,
-     "btts": 45,
-     "over25": 55,
-     "form": "DLDLW"
+     "n": 12,
+     "gf": 1.33,
+     "ga": 1.92,
+     "btts": 50,
+     "over25": 58,
+     "form": "LDLWD"
     },
-    "form_home": "DLWDD",
-    "form_away": "DLDLW",
+    "form_home": "LWDDD",
+    "form_away": "LDLWD",
     "model": {
-     "home": 39,
+     "home": 40,
      "draw": 25,
-     "away": 35,
-     "btts": 57,
-     "over25": 54,
-     "over35": 31,
-     "xg_home": 1.46,
-     "xg_away": 1.36
+     "away": 36,
+     "btts": 59,
+     "over25": 56,
+     "over35": 33,
+     "xg_home": 1.5,
+     "xg_away": 1.42
     }
    }
   },
@@ -25834,32 +25834,32 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.64,
-     "ga": 1.09,
-     "btts": 64,
-     "over25": 45,
-     "form": "DDDWL"
+     "n": 12,
+     "gf": 1.58,
+     "ga": 1.0,
+     "btts": 58,
+     "over25": 42,
+     "form": "DDWLW"
     },
     "away": {
-     "n": 11,
-     "gf": 1.18,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 27,
-     "form": "DDLLD"
+     "n": 12,
+     "gf": 1.17,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 25,
+     "form": "DLLDD"
     },
-    "form_home": "DDDWL",
-    "form_away": "DDLLD",
+    "form_home": "DDWLW",
+    "form_away": "DLLDD",
     "model": {
-     "home": 44,
-     "draw": 26,
+     "home": 45,
+     "draw": 27,
      "away": 29,
-     "btts": 52,
-     "over25": 48,
-     "over35": 26,
-     "xg_home": 1.46,
-     "xg_away": 1.14
+     "btts": 50,
+     "over25": 46,
+     "over35": 24,
+     "xg_home": 1.42,
+     "xg_away": 1.08
     }
    }
   },
@@ -25901,32 +25901,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.67,
-     "ga": 1.5,
-     "btts": 75,
-     "over25": 42,
-     "form": "WLDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 1.54,
+     "btts": 77,
+     "over25": 46,
+     "form": "LDLWL"
     },
     "away": {
-     "n": 12,
-     "gf": 1.75,
-     "ga": 0.75,
-     "btts": 58,
-     "over25": 42,
-     "form": "WWDLW"
+     "n": 13,
+     "gf": 1.62,
+     "ga": 0.69,
+     "btts": 54,
+     "over25": 38,
+     "form": "WDLWD"
     },
-    "form_home": "WLDLW",
-    "form_away": "WWDLW",
+    "form_home": "LDLWL",
+    "form_away": "WDLWD",
     "model": {
      "home": 28,
-     "draw": 24,
+     "draw": 25,
      "away": 47,
-     "btts": 56,
-     "over25": 54,
-     "over35": 32,
-     "xg_home": 1.21,
-     "xg_away": 1.62
+     "btts": 54,
+     "over25": 51,
+     "over35": 29,
+     "xg_home": 1.16,
+     "xg_away": 1.58
     }
    }
   },
@@ -25968,32 +25968,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
+     "n": 13,
      "gf": 1.0,
-     "ga": 1.58,
-     "btts": 58,
-     "over25": 58,
-     "form": "LWDDD"
+     "ga": 1.46,
+     "btts": 54,
+     "over25": 54,
+     "form": "WDDDW"
     },
     "away": {
-     "n": 12,
-     "gf": 1.5,
-     "ga": 1.33,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
+     "n": 13,
+     "gf": 1.54,
+     "ga": 1.23,
+     "btts": 46,
+     "over25": 46,
+     "form": "LDWLW"
     },
-    "form_home": "LWDDD",
-    "form_away": "LLDWL",
+    "form_home": "WDDDW",
+    "form_away": "LDWLW",
     "model": {
-     "home": 29,
-     "draw": 25,
+     "home": 28,
+     "draw": 26,
      "away": 46,
-     "btts": 54,
-     "over25": 51,
-     "over35": 29,
-     "xg_home": 1.17,
-     "xg_away": 1.54
+     "btts": 52,
+     "over25": 49,
+     "over35": 27,
+     "xg_home": 1.11,
+     "xg_away": 1.5
     }
    }
   },
@@ -26035,23 +26035,23 @@
    },
    "stats": {
     "home": {
-     "n": 11,
-     "gf": 1.27,
-     "ga": 0.82,
-     "btts": 36,
-     "over25": 36,
-     "form": "LWLWD"
+     "n": 12,
+     "gf": 1.25,
+     "ga": 0.92,
+     "btts": 42,
+     "over25": 42,
+     "form": "WLWDL"
     },
     "away": {
-     "n": 12,
-     "gf": 1.33,
-     "ga": 1.67,
-     "btts": 58,
-     "over25": 67,
-     "form": "WLDLL"
+     "n": 13,
+     "gf": 1.23,
+     "ga": 1.69,
+     "btts": 54,
+     "over25": 62,
+     "form": "LDLLL"
     },
-    "form_home": "LWLWD",
-    "form_away": "WLDLL",
+    "form_home": "WLWDL",
+    "form_away": "LDLLL",
     "model": {
      "home": 46,
      "draw": 26,
@@ -26102,32 +26102,32 @@
    },
    "stats": {
     "home": {
-     "n": 12,
-     "gf": 1.25,
+     "n": 13,
+     "gf": 1.23,
      "ga": 1.92,
-     "btts": 67,
-     "over25": 42,
-     "form": "WDDLD"
+     "btts": 69,
+     "over25": 46,
+     "form": "DDLDL"
     },
     "away": {
-     "n": 11,
-     "gf": 1.45,
-     "ga": 1.27,
-     "btts": 64,
-     "over25": 45,
-     "form": "DLLWL"
+     "n": 12,
+     "gf": 1.42,
+     "ga": 1.25,
+     "btts": 67,
+     "over25": 42,
+     "form": "LLWLD"
     },
-    "form_home": "WDDLD",
-    "form_away": "DLLWL",
+    "form_home": "DDLDL",
+    "form_away": "LLWLD",
     "model": {
-     "home": 29,
+     "home": 28,
      "draw": 24,
      "away": 47,
      "btts": 58,
      "over25": 56,
-     "over35": 34,
-     "xg_home": 1.26,
-     "xg_away": 1.69
+     "over35": 33,
+     "xg_home": 1.24,
+     "xg_away": 1.67
     }
    }
   },
@@ -26169,32 +26169,32 @@
    },
    "stats": {
     "home": {
-     "n": 13,
-     "gf": 2.23,
-     "ga": 1.23,
-     "btts": 85,
-     "over25": 77,
-     "form": "DDDDW"
+     "n": 14,
+     "gf": 2.14,
+     "ga": 1.21,
+     "btts": 86,
+     "over25": 71,
+     "form": "DDDWD"
     },
     "away": {
-     "n": 13,
+     "n": 14,
      "gf": 1.0,
-     "ga": 1.54,
-     "btts": 54,
-     "over25": 46,
-     "form": "DDWWD"
-    },
-    "form_home": "DDDDW",
-    "form_away": "DDWWD",
-    "model": {
-     "home": 55,
-     "draw": 22,
-     "away": 22,
+     "ga": 1.5,
      "btts": 57,
-     "over25": 58,
-     "over35": 35,
-     "xg_home": 1.89,
-     "xg_away": 1.11
+     "over25": 43,
+     "form": "DWWDD"
+    },
+    "form_home": "DDDWD",
+    "form_away": "DWWDD",
+    "model": {
+     "home": 54,
+     "draw": 23,
+     "away": 23,
+     "btts": 56,
+     "over25": 56,
+     "over35": 34,
+     "xg_home": 1.82,
+     "xg_away": 1.1
     }
    }
   }
