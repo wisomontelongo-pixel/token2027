@@ -1,140 +1,6 @@
 {
- "updated": "2026-12-29T23:20:30.649270Z",
+ "updated": "2026-12-30T05:42:12.575104Z",
  "matches": [
-  {
-   "id": 567384,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2026-12-22T18:45:00Z",
-   "status": "FINISHED",
-   "matchday": 15,
-   "home": {
-    "id": 5613,
-    "name": "Sporting Clube de Braga",
-    "crest": "https://crests.football-data.org/5613.png"
-   },
-   "away": {
-    "id": 5527,
-    "name": "Académico de Viseu FC",
-    "crest": "https://crests.football-data.org/5527.png"
-   },
-   "score": {
-    "home": 3,
-    "away": 2
-   },
-   "table": {
-    "home": {
-     "position": 5,
-     "points": 27,
-     "playedGames": 16,
-     "goalDifference": 5
-    },
-    "away": {
-     "position": 8,
-     "points": 21,
-     "playedGames": 15,
-     "goalDifference": -2
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 1.5,
-     "ga": 1.19,
-     "btts": 56,
-     "over25": 56,
-     "form": "DWLWW"
-    },
-    "away": {
-     "n": 15,
-     "gf": 1.33,
-     "ga": 1.47,
-     "btts": 67,
-     "over25": 67,
-     "form": "LLLDL"
-    },
-    "form_home": "DWLWW",
-    "form_away": "LLLDL",
-    "model": {
-     "home": 42,
-     "draw": 25,
-     "away": 32,
-     "btts": 55,
-     "over25": 52,
-     "over35": 30,
-     "xg_home": 1.48,
-     "xg_away": 1.26
-    }
-   }
-  },
-  {
-   "id": 567385,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2026-12-22T20:45:00Z",
-   "status": "FINISHED",
-   "matchday": 15,
-   "home": {
-    "id": 498,
-    "name": "Sporting Clube de Portugal",
-    "crest": "https://crests.football-data.org/498.png"
-   },
-   "away": {
-    "id": 582,
-    "name": "GD Estoril Praia",
-    "crest": "https://crests.football-data.org/582.png"
-   },
-   "score": {
-    "home": 3,
-    "away": 1
-   },
-   "table": {
-    "home": {
-     "position": 3,
-     "points": 33,
-     "playedGames": 16,
-     "goalDifference": 16
-    },
-    "away": {
-     "position": 18,
-     "points": 6,
-     "playedGames": 14,
-     "goalDifference": -17
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 2.19,
-     "ga": 1.19,
-     "btts": 62,
-     "over25": 69,
-     "form": "LWWWL"
-    },
-    "away": {
-     "n": 14,
-     "gf": 0.64,
-     "ga": 1.86,
-     "btts": 50,
-     "over25": 50,
-     "form": "LLDWL"
-    },
-    "form_home": "LWWWL",
-    "form_away": "LLDWL",
-    "model": {
-     "home": 63,
-     "draw": 21,
-     "away": 16,
-     "btts": 52,
-     "over25": 56,
-     "over35": 34,
-     "xg_home": 2.02,
-     "xg_away": 0.92
-    }
-   }
-  },
   {
    "id": 562025,
    "comp": "Championship",
@@ -25726,6 +25592,274 @@
      "over35": 60,
      "xg_home": 2.0,
      "xg_away": 2.17
+    }
+   }
+  },
+  {
+   "id": 558763,
+   "comp": "Eredivisie",
+   "comp_code": "DED",
+   "area": "Netherlands",
+   "date": "2027-01-29T19:00:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "home": {
+    "id": 676,
+    "name": "FC Utrecht",
+    "crest": "https://crests.football-data.org/676.png"
+   },
+   "away": {
+    "id": 670,
+    "name": "SBV Excelsior",
+    "crest": "https://crests.football-data.org/670.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 19,
+     "playedGames": 17,
+     "goalDifference": -16
+    },
+    "away": {
+     "position": 11,
+     "points": 20,
+     "playedGames": 16,
+     "goalDifference": -11
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 17,
+     "gf": 1.65,
+     "ga": 2.59,
+     "btts": 76,
+     "over25": 82,
+     "form": "LWLWD"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.44,
+     "ga": 2.12,
+     "btts": 50,
+     "over25": 75,
+     "form": "LWWWL"
+    },
+    "form_home": "LWLWD",
+    "form_away": "LWWWL",
+    "model": {
+     "home": 37,
+     "draw": 21,
+     "away": 42,
+     "btts": 74,
+     "over25": 75,
+     "over35": 55,
+     "xg_home": 1.89,
+     "xg_away": 2.01
+    }
+   }
+  },
+  {
+   "id": 565939,
+   "comp": "Bundesliga",
+   "comp_code": "BL1",
+   "area": "Germany",
+   "date": "2027-01-29T19:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 16,
+    "name": "FC Augsburg",
+    "crest": "https://crests.football-data.org/16.png"
+   },
+   "away": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "crest": "https://crests.football-data.org/19.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 6,
+     "points": 21,
+     "playedGames": 14,
+     "goalDifference": 7
+    },
+    "away": {
+     "position": 8,
+     "points": 20,
+     "playedGames": 14,
+     "goalDifference": -6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 2.43,
+     "ga": 1.93,
+     "btts": 79,
+     "over25": 86,
+     "form": "WWWLW"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.64,
+     "ga": 2.07,
+     "btts": 71,
+     "over25": 79,
+     "form": "WDWDL"
+    },
+    "form_home": "WWWLW",
+    "form_away": "WDWDL",
+    "model": {
+     "home": 49,
+     "draw": 20,
+     "away": 31,
+     "btts": 74,
+     "over25": 77,
+     "over35": 57,
+     "xg_home": 2.25,
+     "xg_away": 1.78
+    }
+   }
+  },
+  {
+   "id": 559564,
+   "comp": "Ligue 1",
+   "comp_code": "FL1",
+   "area": "France",
+   "date": "2027-01-29T19:45:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "home": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "crest": "https://crests.football-data.org/512.png"
+   },
+   "away": {
+    "id": 576,
+    "name": "RC Strasbourg Alsace",
+    "crest": "https://crests.football-data.org/576.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 9,
+     "points": 21,
+     "playedGames": 14,
+     "goalDifference": 6
+    },
+    "away": {
+     "position": 15,
+     "points": 13,
+     "playedGames": 14,
+     "goalDifference": -6
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 14,
+     "gf": 1.64,
+     "ga": 1.21,
+     "btts": 57,
+     "over25": 50,
+     "form": "WWWLL"
+    },
+    "away": {
+     "n": 14,
+     "gf": 1.5,
+     "ga": 1.93,
+     "btts": 64,
+     "over25": 71,
+     "form": "LLWLL"
+    },
+    "form_home": "WWWLL",
+    "form_away": "LLWLL",
+    "model": {
+     "home": 48,
+     "draw": 23,
+     "away": 29,
+     "btts": 62,
+     "over25": 61,
+     "over35": 38,
+     "xg_home": 1.78,
+     "xg_away": 1.35
+    }
+   }
+  },
+  {
+   "id": 562102,
+   "comp": "Championship",
+   "comp_code": "ELC",
+   "area": "England",
+   "date": "2027-01-29T20:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 29,
+   "home": {
+    "id": 1126,
+    "name": "Lincoln City FC",
+    "crest": "https://crests.football-data.org/1126.png"
+   },
+   "away": {
+    "id": 69,
+    "name": "Queens Park Rangers FC",
+    "crest": "https://crests.football-data.org/69.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 20,
+     "points": 22,
+     "playedGames": 24,
+     "goalDifference": -16
+    },
+    "away": {
+     "position": 12,
+     "points": 34,
+     "playedGames": 24,
+     "goalDifference": 5
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 13,
+     "gf": 1.0,
+     "ga": 1.46,
+     "btts": 46,
+     "over25": 46,
+     "form": "WDDDL"
+    },
+    "away": {
+     "n": 13,
+     "gf": 1.46,
+     "ga": 1.31,
+     "btts": 69,
+     "over25": 46,
+     "form": "LWLDD"
+    },
+    "form_home": "WDDDL",
+    "form_away": "LWLDD",
+    "model": {
+     "home": 30,
+     "draw": 26,
+     "away": 44,
+     "btts": 53,
+     "over25": 49,
+     "over35": 27,
+     "xg_home": 1.16,
+     "xg_away": 1.46
     }
    }
   }
