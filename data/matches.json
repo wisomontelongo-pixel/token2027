@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:11:00.133349Z",
+ "updated": "2026-12-31T23:22:37.260119Z",
  "matches": [
   {
    "id": 562025,
@@ -20169,6 +20169,73 @@
    }
   },
   {
+   "id": 567424,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-23T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 5530,
+    "name": "CD Santa Clara",
+    "crest": "https://crests.football-data.org/5530.png"
+   },
+   "away": {
+    "id": 5527,
+    "name": "Académico de Viseu FC",
+    "crest": "https://crests.football-data.org/5527.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 4,
+     "points": 29,
+     "playedGames": 16,
+     "goalDifference": 12
+    },
+    "away": {
+     "position": 8,
+     "points": 21,
+     "playedGames": 15,
+     "goalDifference": -2
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.56,
+     "ga": 0.81,
+     "btts": 44,
+     "over25": 44,
+     "form": "WDLDW"
+    },
+    "away": {
+     "n": 15,
+     "gf": 1.33,
+     "ga": 1.47,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
+    },
+    "form_home": "WDLDW",
+    "form_away": "LLLDL",
+    "model": {
+     "home": 48,
+     "draw": 26,
+     "away": 27,
+     "btts": 51,
+     "over25": 48,
+     "over35": 26,
+     "xg_home": 1.52,
+     "xg_away": 1.07
+    }
+   }
+  },
+  {
    "id": 559569,
    "comp": "Ligue 1",
    "comp_code": "FL1",
@@ -20433,6 +20500,73 @@
      "over35": 31,
      "xg_home": 0.97,
      "xg_away": 1.85
+    }
+   }
+  },
+  {
+   "id": 567426,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-23T18:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 5533,
+    "name": "Gil Vicente FC",
+    "crest": "https://crests.football-data.org/5533.png"
+   },
+   "away": {
+    "id": 5613,
+    "name": "Sporting Clube de Braga",
+    "crest": "https://crests.football-data.org/5613.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 6,
+     "points": 25,
+     "playedGames": 16,
+     "goalDifference": 1
+    },
+    "away": {
+     "position": 5,
+     "points": 27,
+     "playedGames": 16,
+     "goalDifference": 5
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.0,
+     "ga": 0.94,
+     "btts": 38,
+     "over25": 31,
+     "form": "WLLWD"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.5,
+     "ga": 1.19,
+     "btts": 56,
+     "over25": 56,
+     "form": "DWLWW"
+    },
+    "form_home": "WLLWD",
+    "form_away": "DWLWW",
+    "model": {
+     "home": 33,
+     "draw": 28,
+     "away": 39,
+     "btts": 47,
+     "over25": 41,
+     "over35": 20,
+     "xg_home": 1.09,
+     "xg_away": 1.22
     }
    }
   },
@@ -20906,213 +21040,12 @@
    }
   },
   {
-   "id": 567419,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 9136,
-    "name": "CF Estrela da Amadora",
-    "crest": "https://crests.football-data.org/9136.png"
-   },
-   "away": {
-    "id": 7822,
-    "name": "FC Alverca",
-    "crest": "https://crests.football-data.org/7822.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 14,
-     "points": 15,
-     "playedGames": 16,
-     "goalDifference": -9
-    },
-    "away": {
-     "position": 9,
-     "points": 19,
-     "playedGames": 16,
-     "goalDifference": 0
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 1.38,
-     "ga": 1.94,
-     "btts": 69,
-     "over25": 62,
-     "form": "DWLDL"
-    },
-    "away": {
-     "n": 16,
-     "gf": 1.38,
-     "ga": 1.38,
-     "btts": 69,
-     "over25": 50,
-     "form": "WWLLD"
-    },
-    "form_home": "DWLDL",
-    "form_away": "WWLLD",
-    "model": {
-     "home": 32,
-     "draw": 24,
-     "away": 44,
-     "btts": 61,
-     "over25": 59,
-     "over35": 36,
-     "xg_home": 1.38,
-     "xg_away": 1.66
-    }
-   }
-  },
-  {
-   "id": 567420,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 583,
-    "name": "Moreirense FC",
-    "crest": "https://crests.football-data.org/583.png"
-   },
-   "away": {
-    "id": 712,
-    "name": "FC Arouca",
-    "crest": "https://crests.football-data.org/712.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 12,
-     "points": 16,
-     "playedGames": 15,
-     "goalDifference": -9
-    },
-    "away": {
-     "position": 7,
-     "points": 24,
-     "playedGames": 16,
-     "goalDifference": 4
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 15,
-     "gf": 1.2,
-     "ga": 1.8,
-     "btts": 60,
-     "over25": 60,
-     "form": "LLLDD"
-    },
-    "away": {
-     "n": 16,
-     "gf": 1.12,
-     "ga": 0.88,
-     "btts": 44,
-     "over25": 31,
-     "form": "DLDDD"
-    },
-    "form_home": "LLLDD",
-    "form_away": "DLDDD",
-    "model": {
-     "home": 27,
-     "draw": 26,
-     "away": 47,
-     "btts": 50,
-     "over25": 46,
-     "over35": 24,
-     "xg_home": 1.04,
-     "xg_away": 1.46
-    }
-   }
-  },
-  {
-   "id": 567421,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 582,
-    "name": "GD Estoril Praia",
-    "crest": "https://crests.football-data.org/582.png"
-   },
-   "away": {
-    "id": 5529,
-    "name": "CD Nacional",
-    "crest": "https://crests.football-data.org/5529.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 18,
-     "points": 7,
-     "playedGames": 15,
-     "goalDifference": -17
-    },
-    "away": {
-     "position": 11,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 15,
-     "gf": 0.67,
-     "ga": 1.8,
-     "btts": 53,
-     "over25": 47,
-     "form": "LDWLD"
-    },
-    "away": {
-     "n": 16,
-     "gf": 1.0,
-     "ga": 1.75,
-     "btts": 44,
-     "over25": 50,
-     "form": "WLWDL"
-    },
-    "form_home": "LDWLD",
-    "form_away": "WLWDL",
-    "model": {
-     "home": 32,
-     "draw": 26,
-     "away": 41,
-     "btts": 53,
-     "over25": 48,
-     "over35": 27,
-     "xg_home": 1.21,
-     "xg_away": 1.4
-    }
-   }
-  },
-  {
    "id": 567422,
    "comp": "Primeira Liga",
    "comp_code": "PPL",
    "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "date": "2027-01-23T20:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "home": {
     "id": 503,
@@ -21237,274 +21170,6 @@
      "over35": 40,
      "xg_home": 2.38,
      "xg_away": 0.84
-    }
-   }
-  },
-  {
-   "id": 567424,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 5530,
-    "name": "CD Santa Clara",
-    "crest": "https://crests.football-data.org/5530.png"
-   },
-   "away": {
-    "id": 5527,
-    "name": "Académico de Viseu FC",
-    "crest": "https://crests.football-data.org/5527.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 4,
-     "points": 29,
-     "playedGames": 16,
-     "goalDifference": 12
-    },
-    "away": {
-     "position": 8,
-     "points": 21,
-     "playedGames": 15,
-     "goalDifference": -2
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 1.56,
-     "ga": 0.81,
-     "btts": 44,
-     "over25": 44,
-     "form": "WDLDW"
-    },
-    "away": {
-     "n": 15,
-     "gf": 1.33,
-     "ga": 1.47,
-     "btts": 67,
-     "over25": 67,
-     "form": "LLLDL"
-    },
-    "form_home": "WDLDW",
-    "form_away": "LLLDL",
-    "model": {
-     "home": 48,
-     "draw": 26,
-     "away": 27,
-     "btts": 51,
-     "over25": 48,
-     "over35": 26,
-     "xg_home": 1.52,
-     "xg_away": 1.07
-    }
-   }
-  },
-  {
-   "id": 567425,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 5575,
-    "name": "CS Marítimo",
-    "crest": "https://crests.football-data.org/5575.png"
-   },
-   "away": {
-    "id": 5531,
-    "name": "FC Famalicão",
-    "crest": "https://crests.football-data.org/5531.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 17,
-     "points": 9,
-     "playedGames": 15,
-     "goalDifference": -17
-    },
-    "away": {
-     "position": 10,
-     "points": 18,
-     "playedGames": 16,
-     "goalDifference": -2
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 15,
-     "gf": 0.93,
-     "ga": 2.07,
-     "btts": 67,
-     "over25": 67,
-     "form": "LLLDL"
-    },
-    "away": {
-     "n": 16,
-     "gf": 1.56,
-     "ga": 1.69,
-     "btts": 56,
-     "over25": 69,
-     "form": "LWDLD"
-    },
-    "form_home": "LLLDL",
-    "form_away": "LWDLD",
-    "model": {
-     "home": 28,
-     "draw": 23,
-     "away": 49,
-     "btts": 61,
-     "over25": 60,
-     "over35": 38,
-     "xg_home": 1.31,
-     "xg_away": 1.81
-    }
-   }
-  },
-  {
-   "id": 567426,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 5533,
-    "name": "Gil Vicente FC",
-    "crest": "https://crests.football-data.org/5533.png"
-   },
-   "away": {
-    "id": 5613,
-    "name": "Sporting Clube de Braga",
-    "crest": "https://crests.football-data.org/5613.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 6,
-     "points": 25,
-     "playedGames": 16,
-     "goalDifference": 1
-    },
-    "away": {
-     "position": 5,
-     "points": 27,
-     "playedGames": 16,
-     "goalDifference": 5
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 16,
-     "gf": 1.0,
-     "ga": 0.94,
-     "btts": 38,
-     "over25": 31,
-     "form": "WLLWD"
-    },
-    "away": {
-     "n": 16,
-     "gf": 1.5,
-     "ga": 1.19,
-     "btts": 56,
-     "over25": 56,
-     "form": "DWLWW"
-    },
-    "form_home": "WLLWD",
-    "form_away": "DWLWW",
-    "model": {
-     "home": 33,
-     "draw": 28,
-     "away": 39,
-     "btts": 47,
-     "over25": 41,
-     "over35": 20,
-     "xg_home": 1.09,
-     "xg_away": 1.22
-    }
-   }
-  },
-  {
-   "id": 567427,
-   "comp": "Primeira Liga",
-   "comp_code": "PPL",
-   "area": "Portugal",
-   "date": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "home": {
-    "id": 5543,
-    "name": "Vitória SC",
-    "crest": "https://crests.football-data.org/5543.png"
-   },
-   "away": {
-    "id": 498,
-    "name": "Sporting Clube de Portugal",
-    "crest": "https://crests.football-data.org/498.png"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "table": {
-    "home": {
-     "position": 13,
-     "points": 15,
-     "playedGames": 15,
-     "goalDifference": 0
-    },
-    "away": {
-     "position": 3,
-     "points": 33,
-     "playedGames": 16,
-     "goalDifference": 16
-    }
-   },
-   "stats": {
-    "home": {
-     "n": 15,
-     "gf": 1.0,
-     "ga": 1.0,
-     "btts": 47,
-     "over25": 33,
-     "form": "LDDWD"
-    },
-    "away": {
-     "n": 16,
-     "gf": 2.19,
-     "ga": 1.19,
-     "btts": 62,
-     "over25": 69,
-     "form": "LWWWL"
-    },
-    "form_home": "LDDWD",
-    "form_away": "LWWWL",
-    "model": {
-     "home": 26,
-     "draw": 25,
-     "away": 49,
-     "btts": 53,
-     "over25": 50,
-     "over35": 28,
-     "xg_home": 1.09,
-     "xg_away": 1.59
     }
    }
   },
@@ -22916,6 +22581,207 @@
    }
   },
   {
+   "id": 567420,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 583,
+    "name": "Moreirense FC",
+    "crest": "https://crests.football-data.org/583.png"
+   },
+   "away": {
+    "id": 712,
+    "name": "FC Arouca",
+    "crest": "https://crests.football-data.org/712.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 12,
+     "points": 16,
+     "playedGames": 15,
+     "goalDifference": -9
+    },
+    "away": {
+     "position": 7,
+     "points": 24,
+     "playedGames": 16,
+     "goalDifference": 4
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.2,
+     "ga": 1.8,
+     "btts": 60,
+     "over25": 60,
+     "form": "LLLDD"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.12,
+     "ga": 0.88,
+     "btts": 44,
+     "over25": 31,
+     "form": "DLDDD"
+    },
+    "form_home": "LLLDD",
+    "form_away": "DLDDD",
+    "model": {
+     "home": 27,
+     "draw": 26,
+     "away": 47,
+     "btts": 50,
+     "over25": 46,
+     "over35": 24,
+     "xg_home": 1.04,
+     "xg_away": 1.46
+    }
+   }
+  },
+  {
+   "id": 567421,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 582,
+    "name": "GD Estoril Praia",
+    "crest": "https://crests.football-data.org/582.png"
+   },
+   "away": {
+    "id": 5529,
+    "name": "CD Nacional",
+    "crest": "https://crests.football-data.org/5529.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 18,
+     "points": 7,
+     "playedGames": 15,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 11,
+     "points": 17,
+     "playedGames": 16,
+     "goalDifference": -12
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 0.67,
+     "ga": 1.8,
+     "btts": 53,
+     "over25": 47,
+     "form": "LDWLD"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.0,
+     "ga": 1.75,
+     "btts": 44,
+     "over25": 50,
+     "form": "WLWDL"
+    },
+    "form_home": "LDWLD",
+    "form_away": "WLWDL",
+    "model": {
+     "home": 32,
+     "draw": 26,
+     "away": 41,
+     "btts": 53,
+     "over25": 48,
+     "over35": 27,
+     "xg_home": 1.21,
+     "xg_away": 1.4
+    }
+   }
+  },
+  {
+   "id": 567425,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 5575,
+    "name": "CS Marítimo",
+    "crest": "https://crests.football-data.org/5575.png"
+   },
+   "away": {
+    "id": 5531,
+    "name": "FC Famalicão",
+    "crest": "https://crests.football-data.org/5531.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 17,
+     "points": 9,
+     "playedGames": 15,
+     "goalDifference": -17
+    },
+    "away": {
+     "position": 10,
+     "points": 18,
+     "playedGames": 16,
+     "goalDifference": -2
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 0.93,
+     "ga": 2.07,
+     "btts": 67,
+     "over25": 67,
+     "form": "LLLDL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.56,
+     "ga": 1.69,
+     "btts": 56,
+     "over25": 69,
+     "form": "LWDLD"
+    },
+    "form_home": "LLLDL",
+    "form_away": "LWDLD",
+    "model": {
+     "home": 28,
+     "draw": 23,
+     "away": 49,
+     "btts": 61,
+     "over25": 60,
+     "over35": 38,
+     "xg_home": 1.31,
+     "xg_away": 1.81
+    }
+   }
+  },
+  {
    "id": 558765,
    "comp": "Eredivisie",
    "comp_code": "DED",
@@ -23251,6 +23117,73 @@
    }
   },
   {
+   "id": 567427,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T18:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 5543,
+    "name": "Vitória SC",
+    "crest": "https://crests.football-data.org/5543.png"
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 13,
+     "points": 15,
+     "playedGames": 15,
+     "goalDifference": 0
+    },
+    "away": {
+     "position": 3,
+     "points": 33,
+     "playedGames": 16,
+     "goalDifference": 16
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 15,
+     "gf": 1.0,
+     "ga": 1.0,
+     "btts": 47,
+     "over25": 33,
+     "form": "LDDWD"
+    },
+    "away": {
+     "n": 16,
+     "gf": 2.19,
+     "ga": 1.19,
+     "btts": 62,
+     "over25": 69,
+     "form": "LWWWL"
+    },
+    "form_home": "LDDWD",
+    "form_away": "LWWWL",
+    "model": {
+     "home": 26,
+     "draw": 25,
+     "away": 49,
+     "btts": 53,
+     "over25": 50,
+     "over35": 28,
+     "xg_home": 1.09,
+     "xg_away": 1.59
+    }
+   }
+  },
+  {
    "id": 565933,
    "comp": "Bundesliga",
    "comp_code": "BL1",
@@ -23448,6 +23381,73 @@
      "over35": 22,
      "xg_home": 1.53,
      "xg_away": 0.88
+    }
+   }
+  },
+  {
+   "id": 567419,
+   "comp": "Primeira Liga",
+   "comp_code": "PPL",
+   "area": "Portugal",
+   "date": "2027-01-24T20:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "home": {
+    "id": 9136,
+    "name": "CF Estrela da Amadora",
+    "crest": "https://crests.football-data.org/9136.png"
+   },
+   "away": {
+    "id": 7822,
+    "name": "FC Alverca",
+    "crest": "https://crests.football-data.org/7822.png"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "table": {
+    "home": {
+     "position": 14,
+     "points": 15,
+     "playedGames": 16,
+     "goalDifference": -9
+    },
+    "away": {
+     "position": 9,
+     "points": 19,
+     "playedGames": 16,
+     "goalDifference": 0
+    }
+   },
+   "stats": {
+    "home": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 1.94,
+     "btts": 69,
+     "over25": 62,
+     "form": "DWLDL"
+    },
+    "away": {
+     "n": 16,
+     "gf": 1.38,
+     "ga": 1.38,
+     "btts": 69,
+     "over25": 50,
+     "form": "WWLLD"
+    },
+    "form_home": "DWLDL",
+    "form_away": "WWLLD",
+    "model": {
+     "home": 32,
+     "draw": 24,
+     "away": 44,
+     "btts": 61,
+     "over25": 59,
+     "over35": 36,
+     "xg_home": 1.38,
+     "xg_away": 1.66
     }
    }
   },
