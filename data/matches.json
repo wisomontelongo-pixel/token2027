@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:32:41.203719Z",
+ "updated": "2027-01-02T13:21:23.466919Z",
  "matches": [
   {
    "id": 562025,
@@ -969,10 +969,10 @@
      "goalDifference": -13
     },
     "away": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     }
    },
    "stats": {
@@ -1237,7 +1237,7 @@
      "goalDifference": 3
     },
     "away": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -1434,8 +1434,8 @@
     "home": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     },
     "away": {
      "position": 13,
@@ -1548,7 +1548,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-28T18:00:00Z",
-   "status": "FINISHED",
+   "status": "POSTPONED",
    "matchday": 16,
    "home": {
     "id": 5575,
@@ -1615,7 +1615,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-28T18:45:00Z",
-   "status": "FINISHED",
+   "status": "POSTPONED",
    "matchday": 16,
    "home": {
     "id": 5533,
@@ -1682,7 +1682,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-28T20:45:00Z",
-   "status": "FINISHED",
+   "status": "POSTPONED",
    "matchday": 16,
    "home": {
     "id": 503,
@@ -1974,10 +1974,10 @@
      "goalDifference": 1
     },
     "away": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     }
    },
    "stats": {
@@ -2778,7 +2778,7 @@
      "goalDifference": -9
     },
     "away": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -3109,8 +3109,8 @@
     "home": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     },
     "away": {
      "position": 16,
@@ -3357,7 +3357,7 @@
    "comp_code": "PPL",
    "area": "Portugal",
    "date": "2026-12-30T20:15:00Z",
-   "status": "FINISHED",
+   "status": "POSTPONED",
    "matchday": 16,
    "home": {
     "id": 582,
@@ -4295,7 +4295,7 @@
    "comp_code": "SA",
    "area": "Italy",
    "date": "2027-01-02T11:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 17,
    "home": {
     "id": 104,
@@ -4308,21 +4308,21 @@
     "crest": "https://crests.football-data.org/107.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "table": {
     "home": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     },
     "away": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     }
    },
    "stats": {
@@ -4362,7 +4362,7 @@
    "comp_code": "PL",
    "area": "England",
    "date": "2027-01-02T12:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 19,
    "home": {
     "id": 397,
@@ -4375,21 +4375,21 @@
     "crest": "https://crests.football-data.org/66.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "table": {
     "home": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     },
     "away": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     }
    },
    "stats": {
@@ -4429,7 +4429,7 @@
    "comp_code": "PD",
    "area": "Spain",
    "date": "2027-01-02T13:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 18,
    "home": {
     "id": 87,
@@ -4442,20 +4442,20 @@
     "crest": "https://crests.football-data.org/78.png"
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "table": {
     "home": {
-     "position": 11,
-     "points": 21,
-     "playedGames": 17,
+     "position": 10,
+     "points": 22,
+     "playedGames": 18,
      "goalDifference": -11
     },
     "away": {
      "position": 3,
-     "points": 38,
-     "playedGames": 18,
+     "points": 39,
+     "playedGames": 19,
      "goalDifference": 17
     }
    },
@@ -4514,7 +4514,7 @@
    },
    "table": {
     "home": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -5318,7 +5318,7 @@
    },
    "table": {
     "home": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -5653,7 +5653,7 @@
    },
    "table": {
     "home": {
-     "position": 10,
+     "position": 11,
      "points": 21,
      "playedGames": 17,
      "goalDifference": 2
@@ -6457,7 +6457,7 @@
    },
    "table": {
     "home": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -7129,11 +7129,11 @@
     "home": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     },
     "away": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -7328,10 +7328,10 @@
    },
    "table": {
     "home": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     },
     "away": {
      "position": 10,
@@ -7669,7 +7669,7 @@
      "goalDifference": 10
     },
     "away": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -8205,7 +8205,7 @@
      "goalDifference": 15
     },
     "away": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -8339,10 +8339,10 @@
      "goalDifference": 4
     },
     "away": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     }
    },
    "stats": {
@@ -8402,8 +8402,8 @@
     "home": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     },
     "away": {
      "position": 9,
@@ -8669,8 +8669,8 @@
    "table": {
     "home": {
      "position": 3,
-     "points": 38,
-     "playedGames": 18,
+     "points": 39,
+     "playedGames": 19,
      "goalDifference": 17
     },
     "away": {
@@ -8735,7 +8735,7 @@
    },
    "table": {
     "home": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -9143,9 +9143,9 @@
      "goalDifference": -7
     },
     "away": {
-     "position": 11,
-     "points": 21,
-     "playedGames": 17,
+     "position": 10,
+     "points": 22,
+     "playedGames": 18,
      "goalDifference": -11
     }
    },
@@ -9547,8 +9547,8 @@
     "away": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     }
    },
    "stats": {
@@ -10276,7 +10276,7 @@
    },
    "table": {
     "home": {
-     "position": 10,
+     "position": 11,
      "points": 21,
      "playedGames": 17,
      "goalDifference": 2
@@ -10678,7 +10678,7 @@
    },
    "table": {
     "home": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -11214,10 +11214,10 @@
    },
    "table": {
     "home": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     },
     "away": {
      "position": 15,
@@ -12493,7 +12493,7 @@
      "goalDifference": -9
     },
     "away": {
-     "position": 10,
+     "position": 11,
      "points": 21,
      "playedGames": 17,
      "goalDifference": 2
@@ -12956,10 +12956,10 @@
    },
    "table": {
     "home": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     },
     "away": {
      "position": 5,
@@ -13827,7 +13827,7 @@
    },
    "table": {
     "home": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -14163,8 +14163,8 @@
    "table": {
     "home": {
      "position": 3,
-     "points": 38,
-     "playedGames": 18,
+     "points": 39,
+     "playedGames": 19,
      "goalDifference": 17
     },
     "away": {
@@ -14505,8 +14505,8 @@
     "away": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     }
    },
    "stats": {
@@ -16044,7 +16044,7 @@
      "goalDifference": -12
     },
     "away": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -16580,7 +16580,7 @@
      "goalDifference": 16
     },
     "away": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -16641,9 +16641,9 @@
    },
    "table": {
     "home": {
-     "position": 11,
-     "points": 21,
-     "playedGames": 17,
+     "position": 10,
+     "points": 22,
+     "playedGames": 18,
      "goalDifference": -11
     },
     "away": {
@@ -16850,8 +16850,8 @@
     "away": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     }
    },
    "stats": {
@@ -17183,10 +17183,10 @@
      "goalDifference": 14
     },
     "away": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     }
    },
    "stats": {
@@ -19126,7 +19126,7 @@
      "goalDifference": -18
     },
     "away": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -20996,13 +20996,13 @@
    },
    "table": {
     "home": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     },
     "away": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -21337,9 +21337,9 @@
      "goalDifference": -11
     },
     "away": {
-     "position": 11,
-     "points": 21,
-     "playedGames": 17,
+     "position": 10,
+     "points": 22,
+     "playedGames": 18,
      "goalDifference": -11
     }
    },
@@ -21666,7 +21666,7 @@
    },
    "table": {
     "home": {
-     "position": 10,
+     "position": 11,
      "points": 21,
      "playedGames": 17,
      "goalDifference": 2
@@ -21740,8 +21740,8 @@
     },
     "away": {
      "position": 3,
-     "points": 38,
-     "playedGames": 18,
+     "points": 39,
+     "playedGames": 19,
      "goalDifference": 17
     }
    },
@@ -21869,8 +21869,8 @@
     "home": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     },
     "away": {
      "position": 20,
@@ -22874,8 +22874,8 @@
     "home": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     },
     "away": {
      "position": 5,
@@ -23280,10 +23280,10 @@
      "goalDifference": 10
     },
     "away": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     }
    },
    "stats": {
@@ -23408,7 +23408,7 @@
    },
    "table": {
     "home": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -27368,10 +27368,10 @@
      "goalDifference": 3
     },
     "away": {
-     "position": 3,
-     "points": 34,
-     "playedGames": 18,
-     "goalDifference": 25
+     "position": 2,
+     "points": 37,
+     "playedGames": 19,
+     "goalDifference": 26
     }
    },
    "stats": {
@@ -28300,7 +28300,7 @@
    },
    "table": {
     "home": {
-     "position": 12,
+     "position": 13,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -5
@@ -28367,7 +28367,7 @@
    },
    "table": {
     "home": {
-     "position": 11,
+     "position": 12,
      "points": 19,
      "playedGames": 16,
      "goalDifference": -3
@@ -28570,8 +28570,8 @@
     "home": {
      "position": 14,
      "points": 17,
-     "playedGames": 16,
-     "goalDifference": -12
+     "playedGames": 17,
+     "goalDifference": -13
     },
     "away": {
      "position": 16,
@@ -28635,10 +28635,10 @@
    },
    "table": {
     "home": {
-     "position": 13,
-     "points": 17,
-     "playedGames": 16,
-     "goalDifference": -11
+     "position": 11,
+     "points": 20,
+     "playedGames": 17,
+     "goalDifference": -10
     },
     "away": {
      "position": 20,
@@ -29573,9 +29573,9 @@
    },
    "table": {
     "home": {
-     "position": 11,
-     "points": 21,
-     "playedGames": 17,
+     "position": 10,
+     "points": 22,
+     "playedGames": 18,
      "goalDifference": -11
     },
     "away": {
@@ -29641,12 +29641,12 @@
    "table": {
     "home": {
      "position": 3,
-     "points": 38,
-     "playedGames": 18,
+     "points": 39,
+     "playedGames": 19,
      "goalDifference": 17
     },
     "away": {
-     "position": 10,
+     "position": 11,
      "points": 21,
      "playedGames": 17,
      "goalDifference": 2
@@ -30980,7 +30980,7 @@
    },
    "table": {
     "home": {
-     "position": 2,
+     "position": 3,
      "points": 35,
      "playedGames": 18,
      "goalDifference": 12
@@ -31256,8 +31256,8 @@
     "away": {
      "position": 15,
      "points": 17,
-     "playedGames": 18,
-     "goalDifference": -10
+     "playedGames": 19,
+     "goalDifference": -11
     }
    },
    "stats": {
